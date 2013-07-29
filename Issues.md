@@ -275,3 +275,29 @@ open (M : S)
 
 (* Only M.x has been added to the environment as x *)
 ```
+
+### Add Nick Benton's exception syntax ###
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: None
+* Mentor: Leo
+* What needs to be done: Add the following construct
+```ocaml
+try x = expr1 in
+  expr2
+with Exn -> expr3
+```
+The semantics of this is that if expr1 raises Exn then expr3 is evaluated. Otherwise the value of expr1 is bound to x and expr2 is evaluated. Note that this allows calls in expr2 to be tail calls, which can be very useful.
+
+### Add a "with" syntax for or-patterns
+* Expertise: ★★★★☆
+* Time: ★★★★☆
+* Mantis: None
+* Mentor: Jeremy/Leo
+* What needs to be done: Add the following construct
+```ocaml
+match x with
+  Foo(y, z)
+| Bar y with z = 3 -> y + z
+```
+The `with z = 3` binds `z` to `3` if the Bar clause in the or-pattern matches.
