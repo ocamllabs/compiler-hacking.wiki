@@ -48,3 +48,16 @@ Error: Integer literal exceeds the range of representable integers of type int
 ```
 
 See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302) for why this is not entirely trivial.
+
+
+### Improve "class should be virtual" message
+* Expertise: ★★☆☆☆
+* Time: ★☆☆☆☆
+* Mantis: None
+* Mentor: Leo
+* What needs to be done: Give a more sensible error message for the case that a method is declared virtual within an immediate object. E.g.
+```ocaml
+# let o = object method virtual foo : int end;;
+Error: This class should be virtual.
+       The following methods are undefined : foo
+```
