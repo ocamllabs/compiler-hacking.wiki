@@ -319,3 +319,10 @@ $ ocamldoc w.ml
 Warning: Element bear not found
 ```
 The ocamldoc code needs to be updated to propagate location information and include it in warning messages.
+
+### Camlp4FoldGenerator has inadequate support for abstract types
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* [Mantis: 5650](http://caml.inria.fr/mantis/view.php?id=5650)
+* Mentor: ???
+* What needs to be done: Camlp4FoldGenerator generates traversal/visitor objects from type definitions, with one method for each type.  However, it doesn't support the case where some of the types used are abstract.  The generator should be updated to generate a virtual method for each abstract type.
