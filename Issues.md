@@ -139,3 +139,10 @@ Perhaps we need to store the full executable name at startup time to ensure that
 * [Mantis: 1956](http://caml.inria.fr/mantis/view.php?id=1956)
 * Mentor: ???
 * What needs to be done: Check all external names have a "caml_" prefix and add C macros for backwards compatibility.
+
+### Error-enabled warnings are always on line 1 ###
+* Expertise: ★★☆☆☆
+* Time: ★☆☆☆☆
+* [Mantis: 4737](http://caml.inria.fr/mantis/view.php?id=4737)
+* Mentor: Leo
+* What needs to be done: Remove the line number from error enabled warnings, or better yet, use the location of the warning itself.
