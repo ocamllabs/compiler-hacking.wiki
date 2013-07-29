@@ -113,3 +113,21 @@ Fatal error: exception Failure("???")
 (Program not linked with -g, cannot print stack backtrace)
 ```
 Perhaps we need to store the full executable name at startup time to ensure that the executable can be located during backtrace printing.
+
+
+### Improve time printing and parsing functions ###
+* Expertise: ★★★★☆
+* Time: ★★★★☆
+* [Mantis: 3849](http://caml.inria.fr/mantis/view.php?id=3849)
+* Mentor: ???
+* What needs to be done: investigate supporting the printf/scanf-like functions [strftime](http://pubs.opengroup.org/onlinepubs/009695399/functions/strftime.html) and [strptime](http://pubs.opengroup.org/onlinepubs/009695399/functions/strptime.html).  It may be worth investigating Benoit Vaugon's [new implementation of format strings based on GADTs](http://caml.inria.fr/mantis/view.php?id=6017) for inspiration.
+
+
+### Fix documentation of printf's treatment of width specifiers
+* Expertise: ★☆☆☆☆
+* Time: ★★☆☆☆
+* [Mantis: 4799](http://caml.inria.fr/mantis/view.php?id=4799)
+* Mentor: ???
+* What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
+
+
