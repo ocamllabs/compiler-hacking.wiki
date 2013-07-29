@@ -20,3 +20,31 @@ Some bugs and features to work on:
 * Mantis: [Mantis: 4919](http://caml.inria.fr/mantis/view.php?id=4919)
 * Mentor: Jeremy
 * What needs to be done: add an inverse of the `unix_error_of_code` function to [unixsupport.c](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/unix/unixsupport.c), [unixsupport.h](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/unix/unixsupport.h) and the corresponding Windows files ([unixsupport.c](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/win32unix/unixsupport.c), [unixsupport.h](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/win32unix/unixsupport.h)).
+
+### Properly handle integer literals that are too large
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: [Mantis: 3582](http://caml.inria.fr/mantis/view.php?id=3582)
+* Mentor: ???
+* What needs to be done: currently the literal denoting the integer following the highest representable value at a particular type is treated as a negative value:
+
+```ocaml
+# 4611686018427387904;;
+- : int = -4611686018427387904
+# 9223372036854775808L;;
+- : int64 = -9223372036854775808L
+# 2147483648l;;
+- : int32 = -2147483648l
+```
+
+Instead all out-of-range integer literals should be treated as errors:
+
+```ocaml
+# 4611686018427387904;;
+Characters 0-19:
+  4611686018427387904;;
+  ^^^^^^^^^^^^^^^^^^^
+Error: Integer literal exceeds the range of representable integers of type int
+```
+
+See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302) for why this is not entirely trivial.
