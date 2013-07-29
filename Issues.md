@@ -146,6 +146,18 @@ Perhaps we need to store the full executable name at startup time to ensure that
 * Mantis: None
 * Mentor: Leo
 * What needs to be done: Remove the line number from error enabled warnings, or better yet, use the location of the warning itself.
+```
+$ cat error.ml
+
+let a () = 3
+let b () = 4
+let c () = a(); b()
+$ ocamlc -warn-error A error.ml
+File "error.ml", line 4, characters 11-14:
+Warning 10: this expression should have type unit.
+File "error.ml", line 1:
+Error: Error-enabled warnings (1 occurrences)
+```
 
 ### Value printer should detect cycles ###
 * Expertise: ★★☆☆☆
