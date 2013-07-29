@@ -301,3 +301,21 @@ match x with
 | Bar y with z = 3 -> y + z
 ```
 The `with z = 3` binds `z` to `3` if the `Bar` clause in the or-pattern matches.
+
+### Give location information for warnings in ocamldoc
+* Expertise: ★☆☆☆☆
+* Time: ★★★☆☆
+* [Mantis: 5901](http://caml.inria.fr/mantis/view.php?id=5901) 
+* Mentor: ???
+* What needs to be done: Currently ocamldoc reports warnings for problems such as unresolved cross-references, but does not report the location in the source where the problem occurred:
+```
+$ cat w.ml
+(** the function {!bar} is called by {!foo} *)
+let bar x = x + 1
+
+(** the function {!foo} calls {!bear} *)
+let foo x = bar x
+$ ocamldoc w.ml
+Warning: Element bear not found
+```
+The ocamldoc code needs to be updated to propagate location information and include it in warning messages.
