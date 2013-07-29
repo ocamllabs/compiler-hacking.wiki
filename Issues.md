@@ -77,3 +77,39 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * [Mantis: 5350](http://caml.inria.fr/mantis/view.php?id=5350)
 * Mentor: ???
 * What needs to be done: check the return code of `lseek` in the [`read_trailer`](https://github.com/ocaml/ocaml/blob/trunk/byterun/startup.c#L91) function and report a suitable error.
+
+### Highly misleading error message when printing backtrace after chdir
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* [Mantis: 4788](http://caml.inria.fr/mantis/view.php?id=4788)
+* Mentor: ???
+* What needs to be done: 
+Here's what normally happens (and the behaviour we want) when a program terminates with an uncaught exception:
+
+```
+$ cat foo.ml
+let g () =
+  raise (Failure "???")
+
+let () = g ()
+$ ocamlc -g foo.ml -o foo
+$ OCAMLRUNPARAM=b ./foo
+Fatal error: exception Failure("???")
+Raised at file "foo.ml", line 2, characters 8-23
+Called from file "foo.ml", line 4, characters 9-13
+```
+
+Here's what happens if the program changes directory before the exception is raised:
+
+```
+$ cat bar.ml
+let g () =
+  Sys.chdir "/var";
+  raise (Failure "???")
+
+let () = g ()
+$ ocamlc -g bar.ml -o bar$ OCAMLRUNPARAM=b ./bar
+Fatal error: exception Failure("???")
+(Program not linked with -g, cannot print stack backtrace)
+```
+Perhaps we need to store the full executable name at startup time to ensure that the executable can be located during backtrace printing.
