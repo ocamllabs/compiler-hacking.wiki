@@ -259,5 +259,18 @@ val x : [> `Foo of 'a ] as 'a =
                                                                     (`Foo
                                                                     ...))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 ```
+### Signatured open command ###
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: None
+* Mentor: Leo
+* What needs to be done: Add a version of `open` which accepts a path and a signature, and only adds the members of the module that are in the signature into the environement.
+```ocaml
+module type S = sig val x : int end
 
+module M = struct let x = 3 let y = 4 end
 
+open (M : S)
+
+(* Only M.x has been added to the environment as x *)
+```
