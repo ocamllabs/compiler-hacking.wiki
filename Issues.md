@@ -70,3 +70,10 @@ Error: This class should be virtual.
 * What needs to be done:  various functions in the Array module report ```Invalid_argument "Array.make"``` when the arguments are invalid.  Instead they should report the function that was actually called by the user.  Files: [array.c](https://github.com/ocaml/ocaml/blob/trunk/byterun/array.c), [array.ml](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.ml), [array.mli](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.mli)
 
 This may involve factoring out the tests for negative array sizes etc. that currently appear in several places in the OCaml and C code.
+
+### Check the return code of lseek ####
+* Expertise: ★☆☆☆☆
+* Time: ★☆☆☆☆
+* [Mantis: 5350](http://caml.inria.fr/mantis/view.php?id=5350)
+* Mentor: ???
+* What needs to be done: check the return code of `lseek` in the [`read_trailer`](https://github.com/ocaml/ocaml/blob/trunk/byterun/startup.c#L91) function and report a suitable error.
