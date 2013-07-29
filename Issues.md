@@ -328,3 +328,10 @@ The ocamldoc code needs to be updated to propagate location information and incl
 * [Mantis: 5650](http://caml.inria.fr/mantis/view.php?id=5650)
 * Mentor: ???
 * What needs to be done: Camlp4FoldGenerator generates traversal/visitor objects from type definitions, with one method for each type.  However, it doesn't support the case where some of the types used are abstract.  The generator should be updated to generate a virtual method for each abstract type.
+
+### OCamldoc error location format improvements
+* Expertise: ★☆☆☆☆
+* Time: ★★☆☆☆
+* [Mantis: 4518](http://caml.inria.fr/mantis/view.php?id=4518)
+* Mentor: Daniel Buenzli
+* What needs to be done: The format in which ocamldoc reports error locations is inconvenient for tools such as Emacs, which parse error messages and navigate to the reported source location.  See the [Mantis bug](http://caml.inria.fr/mantis/view.php?id=4518) for more details.
