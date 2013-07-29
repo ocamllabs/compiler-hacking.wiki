@@ -61,3 +61,12 @@ See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302
 Error: This class should be virtual.
        The following methods are undefined : foo
 ```
+
+### Fix the function reported in the Invalid_argument exception in the Array module
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: [Mantis: 4950](http://caml.inria.fr/mantis/view.php?id=4950)
+* Mentor: Jeremy
+* What needs to be done:  various functions in the Array module report ```Invalid_argument "Array.make"``` when the arguments are invalid.  Instead they should report the function that was actually called by the user.  Files: [array.c](https://github.com/ocaml/ocaml/blob/trunk/byterun/array.c), [array.ml](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.ml), [array.mli](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.mli)
+
+This may involve factoring out the tests for negative array sizes etc. that currently appear in several places in the OCaml and C code.
