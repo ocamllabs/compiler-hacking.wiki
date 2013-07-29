@@ -154,21 +154,110 @@ Perhaps we need to store the full executable name at startup time to ensure that
 * Mentor: Leo
 * What needs to be done: Stop the value printer (i.e. the part of the toplevel that prints values) from looping dozens of times on recursive values.
 ```ocaml
-# let rec x = 1 :: x;;
-val x : int list =
-  [1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1;
-   1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1;
-   1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1;
-   1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1;
-   1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1;
-   1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1;
-   1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1;
-   1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1;
-   1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1;
-   1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1;
-   1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1;
-   1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1; 1;
-   ...]
+# let rec x = `Foo x;;
+val x : [> `Foo of 'a ] as 'a =
+  `Foo
+    (`Foo
+       (`Foo
+          (`Foo
+             (`Foo
+                (`Foo
+                   (`Foo
+                      (`Foo
+                         (`Foo
+                            (`Foo
+                               (`Foo
+                                  (`Foo
+                                     (`Foo
+                                        (`Foo
+                                           (`Foo
+                                              (`Foo
+                                                 (`Foo
+                                                    (`Foo
+                                                       (`Foo
+                                                          (`Foo
+                                                             (`Foo
+                                                                (`Foo
+                                                                   (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    ...))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 ```
 
 
