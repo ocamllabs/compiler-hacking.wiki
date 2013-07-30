@@ -403,7 +403,7 @@ Exception: Failure "invalid digit".
 * Time: ★☆☆☆☆
 * [Mantis: 3725](http://caml.inria.fr/mantis/view.php?id=3725)
 * Mentor: ???
-* Who is working on this: ???
+* Who is working on this: vbmithr
 * What needs to be done: Add "-impl-suffix" and "-intf-suffix" options to ocamldep that specify additional file extensions to be treated as ".ml" and ".mli" files respectively. This would make it much easier for ocamldep to handle generated source files. "-impl-suffix" should probably also be added to the compiler.
 
 ### Add "Filename.get_extension"
