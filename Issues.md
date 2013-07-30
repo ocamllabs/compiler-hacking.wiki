@@ -359,3 +359,11 @@ The ocamldoc code needs to be updated to propagate location information and incl
 # Big_int.big_int_of_string "0x44";;
 Exception: Failure "invalid digit".
 ```
+
+### Add command-line options to stop the compiler at certain stages
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* [Mantis: 6102](http://caml.inria.fr/mantis/view.php?id=6102)
+* Mentor: ???
+* What needs to be done: It would be occasionally useful to stop compilation just after parsing, or just after type-checking but without outputting anything unless there are errors, etc. A regular way to support this would be to allow stopping after any phase of the compiler (or at least: parsing, typing, lambda and cmm).
+
