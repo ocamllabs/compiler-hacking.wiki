@@ -285,7 +285,7 @@ val x : [> `Foo of 'a ] as 'a =
 * Time: ★★★☆☆
 * Mantis: None
 * Mentor: Leo
-* Who is working on this: ???
+* Who is working on this: Stephen
 * What needs to be done: Add a version of `open` which accepts a path and a signature, and only adds the members of the module that are in the signature into the environement.
 ```ocaml
 module type S = sig val x : int end
