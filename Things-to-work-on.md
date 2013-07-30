@@ -419,5 +419,5 @@ Exception: Failure "invalid digit".
 * Time: ★★★☆☆
 * no mantis
 * Mentor: ???
-* Who is working on this: ???
+* Who is working on this: Raphael
 * It is possible to write `{ Foo.a; b; c; }` in pattern thus omitting the repetition of `Foo`. It would be useful to be able to write `match x with Foo.A -> … | B -> … | C -> …` thus omiting the repetition of `Foo`.
