@@ -368,10 +368,15 @@ Exception: Failure "invalid digit".
 * What needs to be done: It would be occasionally useful to stop compilation just after parsing, or just after type-checking but without outputting anything unless there are errors, etc. A regular way to support this would be to allow stopping after any phase of the compiler (or at least: parsing, typing, lambda and cmm).
 
 ### The toplevel should have a -no-init option
-* Expertise: ★☆☆☆☆
+* Expertise: ★★☆☆☆
 * Time: ★☆☆☆☆
 * [Mantis: 6071](http://caml.inria.fr/mantis/view.php?id=6071)
 * Mentor: ???
 * What needs to be done: Add a "-no-init" option to the toplevel that prevents loading a ".ocamlinit" file.
 
-
+### Add "-impl-suffix" and "-intf-suffix" options to ocamldep
+* Expertise: ★★☆☆☆
+* Time: ★☆☆☆☆
+* [Mantis: 3725](http://caml.inria.fr/mantis/view.php?id=3725)
+* Mentor: ???
+* What needs to be done: Add "-impl-suffix" and "-intf-suffix" options to ocamldep that specify additional file extensions to be treated as ".ml" and ".mli" files respectively. This would make it much easier for ocamldep to handle generated source files. "-impl-suffix" should probably also be added to the compiler.
