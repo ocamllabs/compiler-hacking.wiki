@@ -77,7 +77,7 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Time: ★☆☆☆☆
 * [Mantis: 5350](http://caml.inria.fr/mantis/view.php?id=5350)
 * Mentor: ???
-* Who is working on this:
+* Who is working on this: dsheets
 * What needs to be done: check the return code of `lseek` in the [`read_trailer`](https://github.com/ocaml/ocaml/blob/trunk/byterun/startup.c#L91) function and report a suitable error.
 
 ### Highly misleading error message when printing backtrace after chdir
