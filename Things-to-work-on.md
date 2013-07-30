@@ -54,7 +54,7 @@ See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302
 * Time: ★☆☆☆☆
 * Mantis: None
 * Mentor: Leo
-* Who is working on this: ???
+* Who is working on this: Stephen
 * What needs to be done: Give a more sensible error message for the case that a method is declared virtual within an immediate object. E.g.
 ```ocaml
 # let o = object method virtual foo : int end;;
