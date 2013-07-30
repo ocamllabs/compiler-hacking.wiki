@@ -1,7 +1,7 @@
 This wiki is for keeping information realted to the OCaml Compiler Hacking Sessions at OcamlLabs.
 
 ### [[ Getting started ]]
-### [[ Issues ]]
+### [[ Things to work on ]]
 
 ### Sessions
 
