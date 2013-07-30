@@ -2,7 +2,7 @@ This wiki contains information related to the OCaml Compiler Hacking Sessions at
 
 ### [[ Getting started ]]
 ### [[ Things to work on ]]
-### [[ Documenting the compiler ]]
+### [[ Documenting compiler internals ]]
 
 ### Sessions
 
