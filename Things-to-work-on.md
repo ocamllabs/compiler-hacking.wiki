@@ -413,3 +413,11 @@ Exception: Failure "invalid digit".
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: The is a Filename.chop_extension function that returns the part of the filename without the extension (e.g. "foo" from "foo.mli"). A function that returned the extension would also be useful.
+
+### Allow omission of some module name in patterns
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* no mantis
+* Mentor: ???
+* Who is working on this: ???
+* It is possible to write `{ Foo.a; b; c; }` in pattern thus omitting the repetition of `Foo`. It would be useful to be able to write `match x with Foo.A -> … | B -> … | C -> …` thus omiting the repetition of `Foo`.
