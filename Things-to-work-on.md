@@ -8,7 +8,7 @@ Some bugs and features to work on:
 * Mantis: None
 * Mentor: Leo
 * Who is working on this: ???
-* What needs to be done: add support for user-defined infix constructors like (::!) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
+* What needs to be done: add support for user-defined infix constructors like (::+) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
 
 
 ### Add code_of_unix_error() to C interface of Unix module
