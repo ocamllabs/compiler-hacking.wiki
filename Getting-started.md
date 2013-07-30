@@ -9,7 +9,7 @@
 The recommended approach is to use the [GitHub mirror of the OCaml SVN tree](https://github.com/ocaml/ocaml/).  The `git clone` command will give you a local copy of the tree:
 
 ```
-   $ git clone https://github.com/ocaml/ocaml.org.git
+   $ git clone https://github.com/ocaml/ocaml.git
 ```
 
 For significant chunks of work, forking the repository on GitHub will make it easier to share patches, merge changes, etc.
