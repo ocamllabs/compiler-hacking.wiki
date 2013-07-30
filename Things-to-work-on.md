@@ -16,7 +16,7 @@ Some bugs and features to work on:
 * Time: ★★☆☆☆
 * Mantis: [Mantis: 4919](http://caml.inria.fr/mantis/view.php?id=4919)
 * Mentor: Jeremy
-* Who is working on this: vbmithr
+* Who is working on this: vbmithr (DONE: Extended goswin's patch to the win32 version of unixsupport.{c,h}, wrote a simple test program for it and updated the issue on Mantis.)
 * What needs to be done: add an inverse of the `unix_error_of_code` function to [unixsupport.c](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/unix/unixsupport.c), [unixsupport.h](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/unix/unixsupport.h) and the corresponding Windows files ([unixsupport.c](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/win32unix/unixsupport.c), [unixsupport.h](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/win32unix/unixsupport.h)).
 
 ### Properly handle integer literals that are too large
