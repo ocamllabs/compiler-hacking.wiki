@@ -411,7 +411,7 @@ Exception: Failure "invalid digit".
 * Time: ★☆☆☆☆
 * [Mantis: 5807](http://caml.inria.fr/mantis/view.php?id=5807)
 * Mentor: ???
-* Who is working on this: ???
+* Who is working on this: Jon Ludlam / Euan Harris
 * What needs to be done: The is a Filename.chop_extension function that returns the part of the filename without the extension (e.g. "foo" from "foo.mli"). A function that returned the extension would also be useful.
 
 ### Allow omission of some module name in patterns
