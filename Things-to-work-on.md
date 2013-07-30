@@ -405,3 +405,11 @@ Exception: Failure "invalid digit".
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: Add "-impl-suffix" and "-intf-suffix" options to ocamldep that specify additional file extensions to be treated as ".ml" and ".mli" files respectively. This would make it much easier for ocamldep to handle generated source files. "-impl-suffix" should probably also be added to the compiler.
+
+### Add "Filename.get_extension"
+* Expertise: ★☆☆☆☆
+* Time: ★☆☆☆☆
+* [Mantis: 5807](http://caml.inria.fr/mantis/view.php?id=5807)
+* Mentor: ???
+* Who is working on this: ???
+* What needs to be done: The is a Filename.chop_extension function that returns the part of the filename without the extension (e.g. "foo" from "foo.mli"). A function that returned the extension would also be useful.
