@@ -367,7 +367,7 @@ The ocamldoc code needs to be updated to propagate location information and incl
 * Time: ★★☆☆☆
 * [Mantis: 4323](http://caml.inria.fr/mantis/view.php?id=4323), [3599](http://caml.inria.fr/mantis/view.php?id=3599)
 * Mentor: ???
-* Who is working on this: dsheets
+* Who is working on this: patch submitted by zoep earlier today
 * What needs to be done: The `int_of_string` function, and the corresponding functions in `Int64`, `Int32` and `Nativeint` support a variety of formats: decimal, binary, octal, hexadecimal, underscore-separated, etc.  The corresponding functions in `Num` and `Big_int` only support simple decimal literals, but should support the full range of formats
 
 ```
