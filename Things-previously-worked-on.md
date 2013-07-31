@@ -35,3 +35,33 @@ Some bugs and features that have been worked on previously:
 * Who worked on this: Jon Ludlam / Euan Harris / Mike McClurg
 * What needed to be done: The is a Filename.chop_extension function that returns the part of the filename without the extension (e.g. "foo" from "foo.mli"). A function that returned the extension would also be useful.
 * Resolution: A patch (actually two competing patches) were written and the mantis issue was updated.
+
+### Properly handle integer literals that are too large
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: [Mantis: 3582](http://caml.inria.fr/mantis/view.php?id=3582)
+* Mentor: ???
+* Who is working on this: ???
+* What need to be done: currently the literal denoting the integer following the highest representable value at a particular type is treated as a negative value:
+
+```ocaml
+# 4611686018427387904;;
+- : int = -4611686018427387904
+# 9223372036854775808L;;
+- : int64 = -9223372036854775808L
+# 2147483648l;;
+- : int32 = -2147483648l
+```
+
+Instead all out-of-range integer literals should be treated as errors:
+
+```ocaml
+# 4611686018427387904;;
+Characters 0-19:
+  4611686018427387904;;
+  ^^^^^^^^^^^^^^^^^^^
+Error: Integer literal exceeds the range of representable integers of type int
+```
+
+See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302) for why this is not entirely trivial.
+* Resolution: Xavier explicitly fixed this for int_of_string et al in 2009 but also acknowledged the lexing bug as intentional. We're not certain what the appropriate resolution is or why. See mantis for more details.
