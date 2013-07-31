@@ -374,14 +374,6 @@ The ocamldoc code needs to be updated to propagate location information and incl
 Exception: Failure "invalid digit".
 ```
 
-### Add command-line options to stop the compiler at certain stages
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* [Mantis: 6102](http://caml.inria.fr/mantis/view.php?id=6102)
-* Mentor: ???
-* Who is working on this: Jon Ludlam / Euan Harris
-* What needs to be done: It would be occasionally useful to stop compilation just after parsing, or just after type-checking but without outputting anything unless there are errors, etc. A regular way to support this would be to allow stopping after any phase of the compiler (or at least: parsing, typing, lambda and cmm).
-
 ### The toplevel should have a -no-init option
 * Expertise: ★★☆☆☆
 * Time: ★☆☆☆☆
