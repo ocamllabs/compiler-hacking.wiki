@@ -34,14 +34,6 @@ Error: This class should be virtual.
 
 This may involve factoring out the tests for negative array sizes etc. that currently appear in several places in the OCaml and C code.
 
-### Check the return code of lseek ####
-* Expertise: ★☆☆☆☆
-* Time: ★☆☆☆☆
-* [Mantis: 5350](http://caml.inria.fr/mantis/view.php?id=5350)
-* Mentor: ???
-* Who is working on this: moved to close report as superfluous (regardless of codebase analysis)
-* What needs to be done: check the return code of `lseek` in the [`read_trailer`](https://github.com/ocaml/ocaml/blob/trunk/byterun/startup.c#L91) function and report a suitable error.
-
 ### Highly misleading error message when printing backtrace after chdir
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
@@ -341,14 +333,6 @@ The ocamldoc code needs to be updated to propagate location information and incl
 # Big_int.big_int_of_string "0x44";;
 Exception: Failure "invalid digit".
 ```
-
-### The toplevel should have a -no-init option
-* Expertise: ★★☆☆☆
-* Time: ★☆☆☆☆
-* [Mantis: 6071](http://caml.inria.fr/mantis/view.php?id=6071)
-* Mentor: ???
-* Who is working on this: ???
-* What needs to be done: Add a "-no-init" option to the toplevel that prevents loading a ".ocamlinit" file.
 
 ### Allow omission of some module name in patterns
 * Note: this is already possible! (Although it gives a warning 40 that could be suppressed in certain cases.)
