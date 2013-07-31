@@ -11,36 +11,6 @@ Some bugs and features to work on:
 * What needs to be done: add support for user-defined infix constructors like (::+) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
 * Status: WIP on branch https://github.com/mcclurmc/ocaml/tree/infix-constructors
 
-### Properly handle integer literals that are too large
-* Expertise: ★★☆☆☆
-* Time: ★★★☆☆
-* Mantis: [Mantis: 3582](http://caml.inria.fr/mantis/view.php?id=3582)
-* Mentor: ???
-* Who is working on this: ???
-* What needs to be done: currently the literal denoting the integer following the highest representable value at a particular type is treated as a negative value:
-
-```ocaml
-# 4611686018427387904;;
-- : int = -4611686018427387904
-# 9223372036854775808L;;
-- : int64 = -9223372036854775808L
-# 2147483648l;;
-- : int32 = -2147483648l
-```
-
-Instead all out-of-range integer literals should be treated as errors:
-
-```ocaml
-# 4611686018427387904;;
-Characters 0-19:
-  4611686018427387904;;
-  ^^^^^^^^^^^^^^^^^^^
-Error: Integer literal exceeds the range of representable integers of type int
-```
-
-See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302) for why this is not entirely trivial.
-
-
 ### Improve "class should be virtual" message
 * Expertise: ★★☆☆☆
 * Time: ★☆☆☆☆
