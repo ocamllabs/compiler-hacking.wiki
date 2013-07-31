@@ -41,8 +41,8 @@ Some bugs and features that have been worked on previously:
 * Time: ★★★☆☆
 * Mantis: [Mantis: 3582](http://caml.inria.fr/mantis/view.php?id=3582)
 * Mentor: ???
-* Who is working on this: ???
-* What need to be done: currently the literal denoting the integer following the highest representable value at a particular type is treated as a negative value:
+* Who worked on this: David Sheets
+* What needed to be done: currently the literal denoting the integer following the highest representable value at a particular type is treated as a negative value:
 
 ```ocaml
 # 4611686018427387904;;
@@ -65,3 +65,12 @@ Error: Integer literal exceeds the range of representable integers of type int
 
 See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302) for why this is not entirely trivial.
 * Resolution: Xavier explicitly fixed this for int_of_string et al in 2009 but also acknowledged the lexing bug as intentional. We're not certain what the appropriate resolution is or why. See mantis for more details.
+
+### Check the return code of lseek ####
+* Expertise: ★☆☆☆☆
+* Time: ★☆☆☆☆
+* [Mantis: 5350](http://caml.inria.fr/mantis/view.php?id=5350)
+* Mentor: ???
+* Who worked on this: David Sheets
+* What needed to be done: check the return code of `lseek` in the [`read_trailer`](https://github.com/ocaml/ocaml/blob/trunk/byterun/startup.c#L91) function and report a suitable error.
+* Resolution: Moved to close report as superfluous (regardless of codebase analysis).
