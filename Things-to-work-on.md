@@ -11,15 +11,6 @@ Some bugs and features to work on:
 * What needs to be done: add support for user-defined infix constructors like (::+) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
 * Status: WIP on branch https://github.com/mcclurmc/ocaml/tree/infix-constructors
 
-
-### Add code_of_unix_error() to C interface of Unix module
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* Mantis: [Mantis: 4919](http://caml.inria.fr/mantis/view.php?id=4919)
-* Mentor: Jeremy
-* Who is working on this: vbmithr (DONE: Extended goswin's patch to the win32 version of unixsupport.{c,h}, wrote a simple test program for it and updated the issue on Mantis.)
-* What needs to be done: add an inverse of the `unix_error_of_code` function to [unixsupport.c](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/unix/unixsupport.c), [unixsupport.h](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/unix/unixsupport.h) and the corresponding Windows files ([unixsupport.c](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/win32unix/unixsupport.c), [unixsupport.h](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/win32unix/unixsupport.h)).
-
 ### Properly handle integer literals that are too large
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
