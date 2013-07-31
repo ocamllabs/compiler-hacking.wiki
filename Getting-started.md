@@ -16,7 +16,7 @@ For significant chunks of work, forking the repository on GitHub will make it ea
 
 There are several people around who are familiar with git and happy to help, so don't be shy about asking for guidance if you're not sure what to do.
 
-## Buidling ##
+## Building ##
 
 The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml distribution contains full instructions.  For the impatient, the following will build the bytecode compiler:
 
@@ -27,7 +27,7 @@ The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml di
 
 ## What to work on ##
 
-The [[Things to work on]] page has a list of suggested projects.  The [official OCaml bug-tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) lists many more reported issues and feature requests.  Tasks tagged `junior_job` may be particularly suitable for the inexperienced, but the tagging is very far from exhaustive, so feel free to look around.  A couple more things worth knowing: 
+The [[Things to work on]] page has a list of suggested projects.  The [official OCaml bug-tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) lists many more reported issues and feature requests.  Tasks tagged [`junior_job`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=on&sortby=last_updated&dir=DESC&hide_status_id=90&tag_select=12) may be particularly suitable for the inexperienced, but the tagging is very far from exhaustive, so feel free to look around.  A couple more things worth knowing: 
 
  * the `assigned` state doesn't necessarily mean that you should not work on the issue, since many bugs are auto-assigned by area of responsibility, and patches may still be welcome
  * issues in the `resolved/suspended` state are not considered closed; the core developer team isn't intending to work on such issues further but, again, patches may still be welcome
