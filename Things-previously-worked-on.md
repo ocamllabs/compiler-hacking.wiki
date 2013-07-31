@@ -17,3 +17,12 @@ Some bugs and features that have been worked on previously:
 * Who worked on this: Jon Ludlam / Euan Harris
 * What needed to be done: It would be occasionally useful to stop compilation just after parsing, or just after type-checking but without outputting anything unless there are errors, etc. A regular way to support this would be to allow stopping after any phase of the compiler (or at least: parsing, typing, lambda and cmm).
 * Resolution: Wrote patch and updated the issue on Mantis
+
+### Add "-impl-suffix" and "-intf-suffix" options to ocamldep
+* Expertise: ★★☆☆☆
+* Time: ★☆☆☆☆
+* [Mantis: 3725](http://caml.inria.fr/mantis/view.php?id=3725)
+* Mentor: ???
+* Who worked on this: vbmithr
+* What needs to be done: Add "-impl-suffix" and "-intf-suffix" options to ocamldep that specify additional file extensions to be treated as ".ml" and ".mli" files respectively. This would make it much easier for ocamldep to handle generated source files. "-impl-suffix" should probably also be added to the compiler.
+* Resolution: Found that "-ml-synonym" and "-mli-synonym" already existed for ocamldep. Updated the mantis issue to reflect this. Wrote a patch to add "-impl-suffix" to the compiler and created a Mantis issue for it ([6110](http://caml.inria.fr/mantis/view.php?id=6110)).
