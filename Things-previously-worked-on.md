@@ -74,3 +74,12 @@ See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302
 * Who worked on this: David Sheets
 * What needed to be done: check the return code of `lseek` in the [`read_trailer`](https://github.com/ocaml/ocaml/blob/trunk/byterun/startup.c#L91) function and report a suitable error.
 * Resolution: Moved to close report as superfluous (regardless of codebase analysis).
+
+### The toplevel should have a -no-init option
+* Expertise: ★★☆☆☆
+* Time: ★☆☆☆☆
+* [Mantis: 6071](http://caml.inria.fr/mantis/view.php?id=6071)
+* Mentor: ???
+* Who worked on this: David Sheets
+* What needed to be done: Add a "-no-init" option to the toplevel that prevents loading a ".ocamlinit" file.
+* Resolution: A patch was written and submitted for a "-noinit" option to toploop and opttoploop.
