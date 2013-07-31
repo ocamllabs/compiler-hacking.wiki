@@ -127,9 +127,6 @@ Perhaps we need to store the full executable name at startup time to ensure that
 * Who is working on this: ???
 * What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
 
-
-
-
 ### Name clashes ###
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
@@ -137,6 +134,7 @@ Perhaps we need to store the full executable name at startup time to ensure that
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: Check all external names have a "caml_" prefix and add C macros for backwards compatibility.
+* Status: Stephen added a list of the remaining name clashes to the mantis issue.
 
 ### Error-enabled warnings are always on line 1 ###
 * Expertise: ★★☆☆☆
