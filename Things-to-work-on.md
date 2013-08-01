@@ -98,25 +98,6 @@ Perhaps we need to store the full executable name at startup time to ensure that
 * What needs to be done: Check all external names have a "caml_" prefix and add C macros for backwards compatibility.
 * Status: Stephen added a list of the remaining name clashes to the mantis issue.
 
-### Error-enabled warnings are always on line 1 ###
-* Status: patch submitted to mantis
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* [Mantis 6112](http://caml.inria.fr/mantis/view.php?id=6112)
-* Mentor: Leo
-* Who is working on this: Raphael
-* What needs to be done: Remove the line number from error enabled warnings, or better yet, use the location of the warning itself.
-```
-$ cat error.ml
-let a () = 3
-let b () = 4
-let c () = a(); b()
-$ ocamlc -warn-error A error.ml
-File "error.ml", line 4, characters 11-14:
-Warning 10: this expression should have type unit.
-File "error.ml", line 1:
-Error: Error-enabled warnings (1 occurrences)
-```
 
 ### Value printer should detect cycles ###
 * Expertise: ★★☆☆☆
