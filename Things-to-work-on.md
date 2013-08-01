@@ -323,3 +323,8 @@ Exception: Failure "invalid digit".
 * Mentor: ???
 * Who is working on this: ???
 * It is possible to write `{ Foo.a; b; c; }` in pattern thus omitting the repetition of `Foo`. It would be useful to be able to write `match x with Foo.A -> … | B -> … | C -> …` thus omiting the repetition of `Foo`.
+
+
+##Junior Jobs
+
+The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of *junior jobs*. Apply a filter with the tag `junior_job` to see complete list.
