@@ -2,7 +2,7 @@ See [[Getting started]] for OCaml installation instructions and other important 
 
 ## Junior Jobs
 
-The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of *junior jobs*. Apply a filter with the tag `junior_job` to see complete list.
+The [Mantis bug tracker](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=1&sortby=last_updated&dir=DESC&highlight_changed=24&hide_status_id=90&tag_string=junior_job) contains a list of *junior jobs*. Apply a filter with the tag `junior_job` to see complete list.
 
 ## Bugs & Features
 
