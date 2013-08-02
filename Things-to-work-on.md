@@ -8,7 +8,7 @@ The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) cont
 
 Here's a list of larger compiler-related projects, some of which we're actively working on at OCaml Labs.  We've outlined what needs to be done, and welcome contributions.
 
-### [Add a "with" syntax for or-patterns](WithPatterns)
+### [Add a "with" syntax for patterns](WithPatterns)
 ### [Multicore OCaml](MulticoreOCaml)
 ### [Value components in structures](ValInStructures)
 ### [Macros for OCaml](Macros)
