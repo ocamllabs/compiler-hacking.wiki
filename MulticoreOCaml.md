@@ -1,0 +1,1 @@
+See [Multicore OCaml](http://www.cl.cam.ac.uk/projects/ocamllabs/tasks/compiler.html#Multicore)
