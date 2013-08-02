@@ -12,6 +12,7 @@ Here's a list of larger compiler-related projects, some of which we're actively 
 ### [Multicore OCaml](MulticoreOCaml)
 ### [Value components in structures](ValInStructures)
 ### [Macros for OCaml](Macros)
+### [Document the compiler](CompilerDocumentation)
 
 ## Bugs & Features
 
