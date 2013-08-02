@@ -33,7 +33,7 @@ Error: This class should be virtual.
 ### Fix the function reported in the Invalid_argument exception in the Array module
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
-* Mantis: [Mantis: 4950](http://caml.inria.fr/mantis/view.php?id=4950)
+* Mantis: [4950](http://caml.inria.fr/mantis/view.php?id=4950)
 * Mentor: Jeremy
 * Who is working on this: ???
 * What needs to be done:  various functions in the Array module report ```Invalid_argument "Array.make"``` when the arguments are invalid.  Instead they should report the function that was actually called by the user.  Files: [array.c](https://github.com/ocaml/ocaml/blob/trunk/byterun/array.c), [array.ml](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.ml), [array.mli](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.mli)
@@ -43,7 +43,7 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 ### Highly misleading error message when printing backtrace after chdir
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
-* [Mantis: 4788](http://caml.inria.fr/mantis/view.php?id=4788)
+* Mantis: [4788](http://caml.inria.fr/mantis/view.php?id=4788)
 * Mentor: ???
 * Who is working on this:
 * What needs to be done: 
@@ -81,7 +81,7 @@ Perhaps we need to store the full executable name at startup time to ensure that
 ### Improve time printing and parsing functions ###
 * Expertise: ★★★★☆
 * Time: ★★★★☆
-* [Mantis: 3849](http://caml.inria.fr/mantis/view.php?id=3849)
+* Mantis: [3849](http://caml.inria.fr/mantis/view.php?id=3849)
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: investigate supporting the printf/scanf-like functions [strftime](http://pubs.opengroup.org/onlinepubs/009695399/functions/strftime.html) and [strptime](http://pubs.opengroup.org/onlinepubs/009695399/functions/strptime.html).  It may be worth investigating Benoit Vaugon's [new implementation of format strings based on GADTs](http://caml.inria.fr/mantis/view.php?id=6017) for inspiration.
@@ -90,7 +90,7 @@ Perhaps we need to store the full executable name at startup time to ensure that
 ### Fix documentation of printf's treatment of width specifiers
 * Expertise: ★☆☆☆☆
 * Time: ★★☆☆☆
-* [Mantis: 4799](http://caml.inria.fr/mantis/view.php?id=4799)
+* Mantis: [4799](http://caml.inria.fr/mantis/view.php?id=4799)
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
@@ -98,7 +98,7 @@ Perhaps we need to store the full executable name at startup time to ensure that
 ### Name clashes ###
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
-* [Mantis: 1956](http://caml.inria.fr/mantis/view.php?id=1956)
+* Mantis: [1956](http://caml.inria.fr/mantis/view.php?id=1956)
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: Check all external names have a "caml_" prefix and add C macros for backwards compatibility.
@@ -269,7 +269,7 @@ See the [ocaml-patterns documentation](http://code.google.com/p/ocaml-patterns/w
 ### Give location information for warnings in ocamldoc
 * Expertise: ★☆☆☆☆
 * Time: ★★★☆☆
-* [Mantis: 5901](http://caml.inria.fr/mantis/view.php?id=5901) 
+* Mantis: [5901](http://caml.inria.fr/mantis/view.php?id=5901) 
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: Currently ocamldoc reports warnings for problems such as unresolved cross-references, but does not report the location in the source where the problem occurred:
@@ -288,7 +288,7 @@ The ocamldoc code needs to be updated to propagate location information and incl
 ### Camlp4FoldGenerator has inadequate support for abstract types
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
-* [Mantis: 5650](http://caml.inria.fr/mantis/view.php?id=5650)
+* Mantis: [5650](http://caml.inria.fr/mantis/view.php?id=5650)
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: Camlp4FoldGenerator generates traversal/visitor objects from type definitions, with one method for each type.  However, it doesn't support the case where some of the types used are abstract.  The generator should be updated to generate a virtual method for each abstract type.
@@ -296,7 +296,7 @@ The ocamldoc code needs to be updated to propagate location information and incl
 ### OCamldoc error location format improvements
 * Expertise: ★☆☆☆☆
 * Time: ★★☆☆☆
-* [Mantis: 4518](http://caml.inria.fr/mantis/view.php?id=4518)
+* Mantis: [4518](http://caml.inria.fr/mantis/view.php?id=4518)
 * Mentor: Daniel Buenzli
 * Who is working on this: ???
 * What needs to be done: The format in which ocamldoc reports error locations is inconvenient for tools such as Emacs, which parse error messages and navigate to the reported source location.  See the [Mantis bug](http://caml.inria.fr/mantis/view.php?id=4518) for more details.
@@ -304,7 +304,7 @@ The ocamldoc code needs to be updated to propagate location information and incl
 ### Big_int and Num "of_string" functions don't support hexadecimal etc.
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
-* [Mantis: 4323](http://caml.inria.fr/mantis/view.php?id=4323), [3599](http://caml.inria.fr/mantis/view.php?id=3599)
+* Mantis: [4323](http://caml.inria.fr/mantis/view.php?id=4323), [3599](http://caml.inria.fr/mantis/view.php?id=3599)
 * Mentor: ???
 * Who is working on this: patch submitted by zoep earlier today
 * What needs to be done: The `int_of_string` function, and the corresponding functions in `Int64`, `Int32` and `Nativeint` support a variety of formats: decimal, binary, octal, hexadecimal, underscore-separated, etc.  The corresponding functions in `Num` and `Big_int` only support simple decimal literals, but should support the full range of formats
