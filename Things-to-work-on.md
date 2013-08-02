@@ -2,13 +2,16 @@ See [[Getting started]] for OCaml installation instructions and other important 
 
 ## Junior Jobs
 
-The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of [`junior jobs`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=1&sortby=last_updated&dir=DESC&highlight_changed=24&hide_status_id=90&tag_string=junior_job).
+The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of tasks that are resolvable by people unfamiliar with OCaml internals.  These are listed under the tag [`junior job`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=1&sortby=last_updated&dir=DESC&highlight_changed=24&hide_status_id=90&tag_string=junior_job).
 
 ## Large projects
+
+Here's a list of larger compiler-related projects, some of which we're actively working on at OCaml Labs.  We've outlined what needs to be done, and welcome contributions.
+
 ### [Add a "with" syntax for or-patterns](WithPatterns)
-
-
-
+### [Multicore OCaml](MulticoreOCaml)
+### [Value components in structures](ValInStructures)
+### [Macros for OCaml](Macros)
 
 ## Bugs & Features
 
@@ -184,7 +187,7 @@ val x : [> `Foo of 'a ] as 'a =
                                                                     (`Foo
                                                                     (`Foo
                                                                     (`Foo
-                                                                    (`Foo
+                                                                    (`Foon
                                                                     (`Foo
                                                                     (`Foo
                                                                     (`Foo
