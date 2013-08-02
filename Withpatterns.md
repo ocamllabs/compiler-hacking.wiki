@@ -1,4 +1,4 @@
-## Add a "with" syntax for or-patterns
+## Add a "with" syntax for patterns
 
 * Expertise: ★★★★☆
 * Time: ★★★★☆
