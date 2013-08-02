@@ -1,5 +1,11 @@
 See [[Getting started]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
 
+## Junior Jobs
+
+The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of *junior jobs*. Apply a filter with the tag `junior_job` to see complete list.
+
+## Bugs & Features
+
 Some bugs and features to work on:
 
 ### Infix constructors
@@ -319,12 +325,15 @@ Exception: Failure "invalid digit".
 * Note: this is already possible! (Although it gives a warning 40 that could be suppressed in certain cases.)
 * Expertise: 
 * Time: 
-* no mantis
+* Mantis: None
 * Mentor: ???
 * Who is working on this: ???
 * It is possible to write `{ Foo.a; b; c; }` in pattern thus omitting the repetition of `Foo`. It would be useful to be able to write `match x with Foo.A -> … | B -> … | C -> …` thus omiting the repetition of `Foo`.
 
-
-##Junior Jobs
-
-The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of *junior jobs*. Apply a filter with the tag `junior_job` to see complete list.
+### List available directives with `#help`
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: [6113](http://caml.inria.fr/mantis/view.php?id=6113)
+* Mentor: ???
+* Who is working on this: ???
+* What needs to be done: Add a `#help` directive that lists the available directives with a short description. Ideally, this should include any directives that have been added by libraries like Topfind.
