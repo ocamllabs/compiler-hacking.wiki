@@ -4,6 +4,12 @@ See [[Getting started]] for OCaml installation instructions and other important 
 
 The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of [`junior jobs`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=1&sortby=last_updated&dir=DESC&highlight_changed=24&hide_status_id=90&tag_string=junior_job).
 
+## Large projects
+### [Add a "with" syntax for or-patterns](WithPatterns)
+
+
+
+
 ## Bugs & Features
 
 Some bugs and features to work on:
@@ -249,22 +255,6 @@ try x = expr1 in
 with Exn -> expr3
 ```
 The semantics of this is that if `expr1` raises `Exn` then `expr3` is evaluated. Otherwise the value of `expr1` is bound to `x` and `expr2` is evaluated. Note that this allows calls in `expr2` to be tail calls, which can be very useful.
-
-### Add a "with" syntax for or-patterns
-* Expertise: ★★★★☆
-* Time: ★★★★☆
-* Mantis: None
-* Mentor: Jeremy/Leo
-* Who is working on this: ???
-* What needs to be done: Add the following construct
-```ocaml
-match x with
-  Foo(y, z)
-| Bar y with z = 3 -> y + z
-```
-The `with z = 3` binds `z` to `3` if the `Bar` clause in the or-pattern matches.
-
-See the [ocaml-patterns documentation](http://code.google.com/p/ocaml-patterns/wiki/PatternGuards) for a more detailed semantics.
 
 ### Give location information for warnings in ocamldoc
 * Expertise: ★☆☆☆☆
