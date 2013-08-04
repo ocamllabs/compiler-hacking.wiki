@@ -329,5 +329,5 @@ Exception: Failure "invalid digit".
 * Time: ★★☆☆☆
 * Mantis: [6113](http://caml.inria.fr/mantis/view.php?id=6113)
 * Mentor: ???
-* Who is working on this: ???
+* Who is working on this: nickgian - Submitted a patch on mantis.
 * What needs to be done: Add a `#help` directive that lists the available directives with a short description. Ideally, this should include any directives that have been added by libraries like Topfind.
