@@ -251,26 +251,6 @@ The ocamldoc code needs to be updated to propagate location information and incl
 * Who is working on this: ???
 * What needs to be done: The format in which ocamldoc reports error locations is inconvenient for tools such as Emacs, which parse error messages and navigate to the reported source location.  See the [Mantis bug](http://caml.inria.fr/mantis/view.php?id=4518) for more details.
 
-### Big_int and Num "of_string" functions don't support hexadecimal etc.
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* Mantis: [4323](http://caml.inria.fr/mantis/view.php?id=4323), [3599](http://caml.inria.fr/mantis/view.php?id=3599)
-* Mentor: ???
-* Who is working on this: patch submitted by zoep earlier today
-* What needs to be done: The `int_of_string` function, and the corresponding functions in `Int64`, `Int32` and `Nativeint` support a variety of formats: decimal, binary, octal, hexadecimal, underscore-separated, etc.  The corresponding functions in `Num` and `Big_int` only support simple decimal literals, but should support the full range of formats
-
-```
-# int_of_string "68";;
-- : int = 68
-# int_of_string "0x44";;
-- : int = 68
-# #load "nums.cma";;
-# Big_int.big_int_of_string "68";;
-- : Big_int.big_int = <abstr>
-# Big_int.big_int_of_string "0x44";;
-Exception: Failure "invalid digit".
-```
-
 ### Allow omission of some module name in patterns
 * Note: this is already possible! (Although it gives a warning 40 that could be suppressed in certain cases.)
 * Expertise: 
