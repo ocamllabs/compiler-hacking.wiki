@@ -1,7 +1,6 @@
 Some bugs and features that have been worked on previously:
 
 ### Error-enabled warnings are always on line 1 ###
-* Status: patch submitted to mantis
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
 * [Mantis 6112](http://caml.inria.fr/mantis/view.php?id=6112)
@@ -19,6 +18,8 @@ Warning 10: this expression should have type unit.
 File "error.ml", line 1:
 Error: Error-enabled warnings (1 occurrences)
 ```
+
+* Resolution: Patch submitted to mantis
 
 ### Add code_of_unix_error() to C interface of Unix module
 * Expertise: ★★☆☆☆
