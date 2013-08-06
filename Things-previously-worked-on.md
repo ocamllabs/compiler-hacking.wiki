@@ -104,4 +104,4 @@ Update: fixed in [r13959](https://github.com/ocaml/ocaml/commit/5e78d37215f673f0
 * Mentor: ???
 * Who worked on this: David Sheets
 * What needed to be done: Add a "-no-init" option to the toplevel that prevents loading a ".ocamlinit" file.
-* Resolution: A patch was written and submitted for a "-noinit" option to toploop and opttoploop.
+* Resolution: A patch was written, submitted, and [merged](https://github.com/ocaml/ocaml/commit/b1c5fa3e5260e8b1d5acb21a93fdcb826627391c) for a "-noinit" option to toploop and opttoploop.
