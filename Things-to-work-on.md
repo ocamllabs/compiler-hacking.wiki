@@ -259,11 +259,3 @@ The ocamldoc code needs to be updated to propagate location information and incl
 * Mentor: ???
 * Who is working on this: ???
 * It is possible to write `{ Foo.a; b; c; }` in pattern thus omitting the repetition of `Foo`. It would be useful to be able to write `match x with Foo.A -> … | B -> … | C -> …` thus omiting the repetition of `Foo`.
-
-### List available directives with `#help`
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* Mantis: [6113](http://caml.inria.fr/mantis/view.php?id=6113)
-* Mentor: ???
-* Who is working on this: nickgian - Submitted a patch on mantis.
-* What needs to be done: Add a `#help` directive that lists the available directives with a short description. Ideally, this should include any directives that have been added by libraries like Topfind.
