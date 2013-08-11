@@ -18,6 +18,20 @@ Here's a list of larger compiler-related projects, some of which we're actively 
 
 Some bugs and features to work on:
 
+### Constructor range
+* Expertise: ?
+* Time: ?
+* Mantis: None
+* Mentor:
+* Who is working on this:
+* What needs to be done: add support for `char`-style range for constructors
+```ocaml
+type t = A | B | C | D
+let f = function
+  | A..C -> 0
+  | D -> 1
+```
+
 ### Infix constructors
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
