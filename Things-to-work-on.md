@@ -175,7 +175,7 @@ val x : [> `Foo of 'a ] as 'a =
                                                                     (`Foo
                                                                     (`Foo
                                                                     (`Foo
-                                                                    (`Foon
+                                                                    (`Foo
                                                                     (`Foo
                                                                     (`Foo
                                                                     (`Foo
