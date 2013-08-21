@@ -274,12 +274,3 @@ The ocamldoc code needs to be updated to propagate location information and incl
 * Mentor: Daniel Buenzli
 * Who is working on this: ???
 * What needs to be done: The format in which ocamldoc reports error locations is inconvenient for tools such as Emacs, which parse error messages and navigate to the reported source location.  See the [Mantis bug](http://caml.inria.fr/mantis/view.php?id=4518) for more details.
-
-### Allow omission of some module name in patterns
-* Note: this is already possible! (Although it gives a warning 40 that could be suppressed in certain cases.)
-* Expertise: 
-* Time: 
-* Mantis: None
-* Mentor: ???
-* Who is working on this: ???
-* It is possible to write `{ Foo.a; b; c; }` in pattern thus omitting the repetition of `Foo`. It would be useful to be able to write `match x with Foo.A -> … | B -> … | C -> …` thus omiting the repetition of `Foo`.
