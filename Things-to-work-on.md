@@ -12,6 +12,7 @@ Here's a list of larger compiler-related projects, some of which we're actively 
 ### [Multicore OCaml](MulticoreOCaml)
 ### [Value components in structures](ValInStructures)
 ### [Macros for OCaml](Macros)
+### [Stackless OCaml](StacklessOCaml)
 ### [Support for immutable and UTF-8 strings](Strings)
 ### [Document the compiler](CompilerDocumentation)
 
