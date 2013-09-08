@@ -25,7 +25,6 @@ Error: Error-enabled warnings (1 occurrences)
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
 * Mantis: [4919](http://caml.inria.fr/mantis/view.php?id=4919)
-* Mentor: Jeremy
 * Who worked on this: vbmithr
 * What needed to be done: add an inverse of the `unix_error_of_code` function to [unixsupport.c](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/unix/unixsupport.c), [unixsupport.h](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/unix/unixsupport.h) and the corresponding Windows files ([unixsupport.c](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/win32unix/unixsupport.c), [unixsupport.h](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/win32unix/unixsupport.h)).
 * Resolution: Extended goswin's patch to the win32 version of unixsupport.{c,h}, wrote a simple test program for it and updated the issue on Mantis.
@@ -34,7 +33,6 @@ Error: Error-enabled warnings (1 occurrences)
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
 * Mantis: [6102](http://caml.inria.fr/mantis/view.php?id=6102)
-* Mentor: ???
 * Who worked on this: Jon Ludlam / Euan Harris
 * What needed to be done: It would be occasionally useful to stop compilation just after parsing, or just after type-checking but without outputting anything unless there are errors, etc. A regular way to support this would be to allow stopping after any phase of the compiler (or at least: parsing, typing, lambda and cmm).
 * Resolution: Wrote patch and updated the issue on Mantis
@@ -43,7 +41,6 @@ Error: Error-enabled warnings (1 occurrences)
 * Expertise: ★★☆☆☆
 * Time: ★☆☆☆☆
 * Mantis: [3725](http://caml.inria.fr/mantis/view.php?id=3725)
-* Mentor: ???
 * Who worked on this: vbmithr
 * What needed to be done: Add "-impl-suffix" and "-intf-suffix" options to ocamldep that specify additional file extensions to be treated as ".ml" and ".mli" files respectively. This would make it much easier for ocamldep to handle generated source files. "-impl-suffix" should probably also be added to the compiler.
 * Resolution: Found that "-ml-synonym" and "-mli-synonym" already existed for ocamldep. Updated the mantis issue to reflect this. Wrote a patch to add "-impl-suffix" to the compiler and created a Mantis issue for it ([6110](http://caml.inria.fr/mantis/view.php?id=6110)).
@@ -52,7 +49,6 @@ Error: Error-enabled warnings (1 occurrences)
 * Expertise: ★☆☆☆☆
 * Time: ★☆☆☆☆
 * Mantis: [5807](http://caml.inria.fr/mantis/view.php?id=5807)
-* Mentor: ???
 * Who worked on this: Jon Ludlam / Euan Harris / Mike McClurg
 * What needed to be done: The is a Filename.chop_extension function that returns the part of the filename without the extension (e.g. "foo" from "foo.mli"). A function that returned the extension would also be useful.
 * Resolution: A patch (actually two competing patches) were written and the mantis issue was updated.
@@ -61,7 +57,6 @@ Error: Error-enabled warnings (1 occurrences)
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
 * Mantis: [3582](http://caml.inria.fr/mantis/view.php?id=3582)
-* Mentor: ???
 * Who worked on this: David Sheets
 * What needed to be done: currently the literal denoting the integer following the highest representable value at a particular type is treated as a negative value:
 
@@ -91,7 +86,6 @@ See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302
 * Expertise: ★☆☆☆☆
 * Time: ★☆☆☆☆
 * Mantis: [5350](http://caml.inria.fr/mantis/view.php?id=5350)
-* Mentor: ???
 * Who worked on this: David Sheets
 * What needed to be done: check the return code of `lseek` in the [`read_trailer`](https://github.com/ocaml/ocaml/blob/trunk/byterun/startup.c#L91) function and report a suitable error.
 * Resolution: Moved to close report as superfluous (regardless of codebase analysis). Xavier Leroy agreed it was superfluous, but fixed it anyway to make the code clearer ([r13959](https://github.com/ocaml/ocaml/commit/5e78d37215f673f0b8d90ee760206f8f169b1b7d)).
@@ -100,7 +94,6 @@ See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302
 * Expertise: ★★☆☆☆
 * Time: ★☆☆☆☆
 * Mantis: [6071](http://caml.inria.fr/mantis/view.php?id=6071)
-* Mentor: ???
 * Who worked on this: David Sheets
 * What needed to be done: Add a "-no-init" option to the toplevel that prevents loading a ".ocamlinit" file.
 * Resolution: A patch was written, submitted, and [merged](https://github.com/ocaml/ocaml/commit/b1c5fa3e5260e8b1d5acb21a93fdcb826627391c) for a "-noinit" option to toploop and opttoploop.
