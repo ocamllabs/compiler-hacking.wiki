@@ -3,7 +3,7 @@ Some bugs and features that have been worked on previously:
 ### Error-enabled warnings are always on line 1 ###
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
-* [Mantis 6112](http://caml.inria.fr/mantis/view.php?id=6112)
+* Mantis: [6112](http://caml.inria.fr/mantis/view.php?id=6112)
 * Mentor: Leo
 * Who is working on this: Raphael
 * What needs to be done: Remove the line number from error enabled warnings, or better yet, use the location of the warning itself.
@@ -24,7 +24,7 @@ Error: Error-enabled warnings (1 occurrences)
 ### Add code_of_unix_error() to C interface of Unix module
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
-* Mantis: [Mantis: 4919](http://caml.inria.fr/mantis/view.php?id=4919)
+* Mantis: [4919](http://caml.inria.fr/mantis/view.php?id=4919)
 * Mentor: Jeremy
 * Who worked on this: vbmithr
 * What needed to be done: add an inverse of the `unix_error_of_code` function to [unixsupport.c](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/unix/unixsupport.c), [unixsupport.h](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/unix/unixsupport.h) and the corresponding Windows files ([unixsupport.c](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/win32unix/unixsupport.c), [unixsupport.h](https://github.com/ocaml/ocaml/blob/trunk/otherlibs/win32unix/unixsupport.h)).
@@ -33,7 +33,7 @@ Error: Error-enabled warnings (1 occurrences)
 ### Add command-line options to stop the compiler at certain stages
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
-* [Mantis: 6102](http://caml.inria.fr/mantis/view.php?id=6102)
+* Mantis: [6102](http://caml.inria.fr/mantis/view.php?id=6102)
 * Mentor: ???
 * Who worked on this: Jon Ludlam / Euan Harris
 * What needed to be done: It would be occasionally useful to stop compilation just after parsing, or just after type-checking but without outputting anything unless there are errors, etc. A regular way to support this would be to allow stopping after any phase of the compiler (or at least: parsing, typing, lambda and cmm).
@@ -42,7 +42,7 @@ Error: Error-enabled warnings (1 occurrences)
 ### Add "-impl-suffix" and "-intf-suffix" options to ocamldep
 * Expertise: ★★☆☆☆
 * Time: ★☆☆☆☆
-* [Mantis: 3725](http://caml.inria.fr/mantis/view.php?id=3725)
+* Mantis: [3725](http://caml.inria.fr/mantis/view.php?id=3725)
 * Mentor: ???
 * Who worked on this: vbmithr
 * What needed to be done: Add "-impl-suffix" and "-intf-suffix" options to ocamldep that specify additional file extensions to be treated as ".ml" and ".mli" files respectively. This would make it much easier for ocamldep to handle generated source files. "-impl-suffix" should probably also be added to the compiler.
@@ -51,7 +51,7 @@ Error: Error-enabled warnings (1 occurrences)
 ### Add "Filename.get_extension"
 * Expertise: ★☆☆☆☆
 * Time: ★☆☆☆☆
-* [Mantis: 5807](http://caml.inria.fr/mantis/view.php?id=5807)
+* Mantis: [5807](http://caml.inria.fr/mantis/view.php?id=5807)
 * Mentor: ???
 * Who worked on this: Jon Ludlam / Euan Harris / Mike McClurg
 * What needed to be done: The is a Filename.chop_extension function that returns the part of the filename without the extension (e.g. "foo" from "foo.mli"). A function that returned the extension would also be useful.
@@ -60,7 +60,7 @@ Error: Error-enabled warnings (1 occurrences)
 ### Properly handle integer literals that are too large
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
-* Mantis: [Mantis: 3582](http://caml.inria.fr/mantis/view.php?id=3582)
+* Mantis: [3582](http://caml.inria.fr/mantis/view.php?id=3582)
 * Mentor: ???
 * Who worked on this: David Sheets
 * What needed to be done: currently the literal denoting the integer following the highest representable value at a particular type is treated as a negative value:
@@ -90,7 +90,7 @@ See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302
 ### Check the return code of lseek ####
 * Expertise: ★☆☆☆☆
 * Time: ★☆☆☆☆
-* [Mantis: 5350](http://caml.inria.fr/mantis/view.php?id=5350)
+* Mantis: [5350](http://caml.inria.fr/mantis/view.php?id=5350)
 * Mentor: ???
 * Who worked on this: David Sheets
 * What needed to be done: check the return code of `lseek` in the [`read_trailer`](https://github.com/ocaml/ocaml/blob/trunk/byterun/startup.c#L91) function and report a suitable error.
@@ -101,7 +101,7 @@ Update: fixed in [r13959](https://github.com/ocaml/ocaml/commit/5e78d37215f673f0
 ### The toplevel should have a -no-init option
 * Expertise: ★★☆☆☆
 * Time: ★☆☆☆☆
-* [Mantis: 6071](http://caml.inria.fr/mantis/view.php?id=6071)
+* Mantis: [6071](http://caml.inria.fr/mantis/view.php?id=6071)
 * Mentor: ???
 * Who worked on this: David Sheets
 * What needed to be done: Add a "-no-init" option to the toplevel that prevents loading a ".ocamlinit" file.
