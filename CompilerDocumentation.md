@@ -1,1 +1,0 @@
-Wiki: [ocaml-internals](https://github.com/ocamllabs/ocaml-internals/wiki)
