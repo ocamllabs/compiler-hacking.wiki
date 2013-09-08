@@ -1,1 +1,0 @@
-Git branch: [valspecs](https://github.com/ocamllabs/ocaml/tree/valspecs)
