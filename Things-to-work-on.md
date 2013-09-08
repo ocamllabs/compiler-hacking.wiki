@@ -10,7 +10,7 @@ Here's a list of larger compiler-related projects, some of which we're actively 
 
 ### [[Add a "with" syntax for patterns]]
 ### [[Multicore OCaml]]
-### [[Value components in structures]]
+### [[Value specifications in structures]]
 ### [Macros for OCaml](Macros)
 ### [[Stackless OCaml]]
 ### [Support for immutable and UTF-8 strings](Strings)
