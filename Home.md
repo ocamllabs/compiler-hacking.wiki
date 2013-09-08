@@ -9,3 +9,4 @@ This wiki contains information related to the OCaml Compiler Hacking Sessions at
 ### Sessions
 
 * 30/07/13 18:00
+* 18/09/13 18:00
