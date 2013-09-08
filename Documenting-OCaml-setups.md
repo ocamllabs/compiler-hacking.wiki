@@ -1,1 +1,0 @@
-The ocaml.org website has a page collecting information on [development tools](http://ocaml.org/dev_tools.html). The page is mostly empty and could use some information about setting up emcas/vim/&c.
