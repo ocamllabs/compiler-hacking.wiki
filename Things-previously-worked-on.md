@@ -94,9 +94,7 @@ See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302
 * Mentor: ???
 * Who worked on this: David Sheets
 * What needed to be done: check the return code of `lseek` in the [`read_trailer`](https://github.com/ocaml/ocaml/blob/trunk/byterun/startup.c#L91) function and report a suitable error.
-* Resolution: Moved to close report as superfluous (regardless of codebase analysis).
-
-Update: fixed in [r13959](https://github.com/ocaml/ocaml/commit/5e78d37215f673f0b8d90ee760206f8f169b1b7d).
+* Resolution: Moved to close report as superfluous (regardless of codebase analysis). Xavier Leroy agreed it was superfluous, but fixed it anyway to make the code clearer ([r13959](https://github.com/ocaml/ocaml/commit/5e78d37215f673f0b8d90ee760206f8f169b1b7d)).
 
 ### The toplevel should have a -no-init option
 * Expertise: ★★☆☆☆
