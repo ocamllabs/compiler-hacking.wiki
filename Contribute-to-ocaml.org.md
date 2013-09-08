@@ -1,4 +1,4 @@
-Whilst not technically compiler hacking, the [[ocaml.org]] website could always use contributions.
+Whilst not technically compiler hacking, the [[http://ocaml.org/]] website could always use contributions.
 
 See its Github repository for its issue tracker and to submit contributions: [ocaml/ocaml.org](http://github.com/ocaml/ocaml.org)
 
