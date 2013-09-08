@@ -1,5 +1,3 @@
-## Add a "with" syntax for patterns
-
 * Expertise: ★★★★☆
 * Time: ★★★★☆
 * Mantis: None
