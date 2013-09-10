@@ -41,7 +41,8 @@ We need to add a garbage collector to the shared heap.
 ## Parallel programming models
 
 We would like to implement a number of parallel programming models using 
-the multicore runtime.
+the multicore runtime. The following, in order of complexity, would be 
+useful.
 
 ### Threads library
 
