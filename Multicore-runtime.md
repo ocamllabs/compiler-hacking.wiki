@@ -31,6 +31,7 @@ from a value, so we can abuse caml_blue (with some gc changes) to mean "has
 a copy in the shared heap".
   
 We can then define the following function:
+
     canon(obj):
       if (color(obj) == caml_blue)
         return forward[obj];
