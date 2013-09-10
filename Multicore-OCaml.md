@@ -39,3 +39,16 @@ We need to add [proxy objects](Multicore runtime#proxy-objects).
 We need to add a garbage collector to the shared heap.
 
 ## Parallel programming models
+
+We would like to implement a number of parallel programming models using 
+the multicore runtime.
+
+### Threads library
+
+### [ParMap](http://gitorious.org/parmap) library
+
+### Ocaml-java's [concurrent](http://ocamljava.x9c.fr/preview/concurrency.html) library
+
+### Monadic task library
+
+### 
