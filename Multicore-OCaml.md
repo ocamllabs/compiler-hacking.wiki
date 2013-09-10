@@ -81,9 +81,10 @@ revisions.
 #### Ensuring no shared state
 
 Programming using actors that share no (mutable) state is an effective 
-parallel programming model. However ensuring that actors do not share 
-mutable state is difficult in OCaml. OCaml does not track side-effects and 
-abstraction allows you to easily hide mutable state inside a module.
+parallel programming model that can safely be scaled up to distributed 
+systems. However ensuring that actors do not share mutable state is 
+difficult in OCaml. OCaml does not track side-effects and abstraction 
+allows you to easily hide mutable state inside a module.
 
 One possible solution is to enforce a lack of shared state is not to allow 
 different nodes to share any modules. Thus two nodes would effectively be 
