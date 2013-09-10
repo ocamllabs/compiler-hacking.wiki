@@ -15,3 +15,21 @@ The basic idea of this runtime is to allow multiple OCaml runtimes
 shared heap for objects that can be accessed by multiple contexts.
 
 See [[Multicore runtime]] for a more detailed discussion.
+
+### Status
+
+We are able to create multiple OCaml contexts within a single process. 
+In byte-code, the read and write barriers have been updated and 
+successfully promote objects to the shared heap. Objects on the shared 
+heap are not currently collected.
+
+### Things to be done
+
+#### Add read barrier to native code output
+
+We need to add read barrier into the output from ocamlopt for mutable reads. 
+This should be triggered with some kind of "-multicore" command-line option.
+
+#### Add proxy objects
+
+We need to add [proxy objects](Multicore runtime#proxy-objects)
