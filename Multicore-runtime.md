@@ -79,4 +79,15 @@ marking - we can allow harmless data races between two threads trying to
 mark the same object, as the worst case is two threads doing some redundant 
 work. Stephen has suggested a concurrent GC based on the Very Concurrent 
 Garbage Collector design (http://doc.cat-v.org/inferno/concurrent_gc/).
-  
+
+## Proxy objects
+
+We do not support references from the shared heap into local heaps. However, 
+we do support "proxy objects". These are basically weak references from the 
+shared heap into the local heap. They do not keep the object on the local heap 
+alive and they can only be used by code running on the context which owns the 
+object.
+
+## Signaling other contexts
+
+_TODO_ Add information about how contexts can signal each other.
