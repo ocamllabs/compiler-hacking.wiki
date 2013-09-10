@@ -125,5 +125,6 @@ very efficient channels for passing immutable values.
 
 Note that it would not be possible to make types containing closures (including 
 objects) copyable, because a closure may capture some mutable state. However, 
-channels would be copyable, allowing for pi-calculus style functional programming 
-across nodes.
+channels would be copyable, so a function could be replaced with a channel that 
+accepted input and a return channel, called the function on its own node, and 
+then sent the result down the return channel.
