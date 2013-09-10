@@ -122,3 +122,8 @@ The copyable value also allows us to only actually copy mutable types. Only the
 mutable parts of a type need to be copied and this could be expressed in the 
 copyable value. With some clever use of cross-module inlining this should provide 
 very efficient channels for passing immutable values.
+
+Note that it would not be possible to make types containing closures (including 
+objects) copyable, because a closure may capture some mutable state. However, 
+channels would be copyable, allowing for pi-calculus style functional programming 
+across nodes.
