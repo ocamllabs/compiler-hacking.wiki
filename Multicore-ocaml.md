@@ -14,6 +14,8 @@ The basic idea of this runtime is to allow multiple OCaml runtimes
 (called contexts) to exist in the same process, and then to add a 
 shared heap for objects that can be accessed by multiple contexts.
 
+See [[Multicore runtime]] for a more detailed discussion.
+
 ### Shared heap
 
 A major constraint is that we'd like the performance of
