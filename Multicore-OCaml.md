@@ -32,4 +32,8 @@ This should be triggered with some kind of "-multicore" command-line option.
 
 #### Add proxy objects
 
-We need to add [proxy objects](Multicore runtime#proxy-objects)
+We need to add [proxy objects](Multicore runtime#proxy-objects).
+
+#### Add a garbage collector to the shared heap
+
+We need to add a garbage collector to the shared heap.
