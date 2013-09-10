@@ -51,4 +51,4 @@ the multicore runtime.
 
 ### Monadic task library
 
-### 
+### Actors with no shared state
