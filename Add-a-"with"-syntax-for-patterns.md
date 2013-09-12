@@ -1,16 +1,38 @@
 Git branch: [with-patterns](https://github.com/ocamllabs/ocaml/tree/with-patterns)
 
-* Expertise: ★★★★☆
-* Time: ★★★★☆
-* Mantis: None
-* Mentor: Jeremy/Leo
-* Who is working on this: ???
-* What needs to be done: Add the following construct
+This project is to add a "with" syntax for pattern guards to OCaml. This has previously been implemented in the [ocaml-patterns](http://code.google.com/p/ocaml-patterns/wiki/PatternGuards) preprocessor.
+
+A `with` guard is similar to a `when` guard except that instead of matching an expression against `true` it can match an expression against any pattern. This also allows with guards to bind variables for use in the case's expression.
+
+## Examples
+
+The following example calls `lookup` on the matched `x` and then checks that the result matches `Some v`. This `v` can then be used in the case expression.
+```ocaml
+match e with
+  Var x with Some v = lookup x env -> v
+| Var x -> failwith ("Unbound variable " ^ x)
+| Const v -> v
+```
+
+With guards can also be used with or-patterns to bind variables:
 ```ocaml
 match x with
   Foo(y, z)
 | Bar y with z = 3 -> y + z
 ```
-The `with z = 3` binds `z` to `3` if the `Bar` clause in the or-pattern matches.
+or similarly:
+```ocaml
+let f (Some x | None with x = 0) = x
+```
 
-See the [ocaml-patterns documentation](http://code.google.com/p/ocaml-patterns/wiki/PatternGuards) for a more detailed semantics.
+## Things to do
+
+### Add with guards to the parser and parsetree
+
+Add a `with` <pattern> `=` <expression> production to the parser. This should be placed wherever a `when` guard is allowed.
+
+### Add with guards to or-patterns in the parser
+
+`with` guards should also be allowed on or-patterns, even though `when` guards are not allowed on them . We will only allow exhaustive patterns for `with` guards on or-patterns, so the reasons for not allowing `when` guards on then do not apply.
+
+### Add
