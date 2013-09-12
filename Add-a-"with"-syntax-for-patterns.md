@@ -29,10 +29,20 @@ let f (Some x | None with x = 0) = x
 
 ### Add with guards to the parser and parsetree
 
-Add a `with` <pattern> `=` <expression> production to the parser. This should be placed wherever a `when` guard is allowed.
+Add a `with <pattern> = <expression>` production to the parser. This should be placed wherever a `when` guard is allowed. This will require adding a contructor for with guards to the parsetree.
 
 ### Add with guards to or-patterns in the parser
 
 `with` guards should also be allowed on or-patterns, even though `when` guards are not allowed on them . We will only allow exhaustive patterns for `with` guards on or-patterns, so the reasons for not allowing `when` guards on then do not apply.
 
-### Add
+### Add translations for with guards to Typecore
+
+Typecore is where the guards must be typechecked and translated into the typedtree.
+
+### Add check for exhaustivity of or-pattern with guards
+
+The exhaustivity checker (parmatch.ml) should be used to check that with guards on or-patterns are exhaustive.
+
+### Add with guards to the pattern matching engine
+
+The actual compilation of with guards would be done in bytecomp/matching.ml. This file is complicated, and it helps to read the paper that is referenced in the comments at the top of the file.
