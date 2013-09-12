@@ -35,9 +35,9 @@ Add a `with <pattern> = <expression>` production to the parser. This should be p
 
 `with` guards should also be allowed on or-patterns, even though `when` guards are not allowed on them . We will only allow exhaustive patterns for `with` guards on or-patterns, so the reasons for not allowing `when` guards on then do not apply.
 
-### Add translations for with guards to Typecore
+### Add translations for with guards to typecore.ml
 
-Typecore is where the guards must be typechecked and translated into the typedtree.
+The guards must be typechecked and translated into the typedtree in typecore.ml.
 
 ### Add check for exhaustivity of or-pattern with guards
 
