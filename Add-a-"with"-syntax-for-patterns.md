@@ -29,7 +29,12 @@ let f (Some x | None with x = 0) = x
 
 ### Add with guards to the parser and parsetree
 
-Add a `with <pattern> = <expression>` production to the parser. This should be placed wherever a `when` guard is allowed. This will require adding a contructor for with guards to the parsetree.
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: None
+* Mentor: Leo
+* Who is working on this: ???
+* What needs to be done: Add a `with <pattern> = <expression>` production to the parser. This should be placed wherever a `when` guard is allowed. This will require adding a constructor for with guards to the parsetree.
 
 ### Add with guards to or-patterns in the parser
 
