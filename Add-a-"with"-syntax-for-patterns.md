@@ -89,7 +89,7 @@ let f (Some x | None with x = 0) = x
 ### Add with guards to the pattern matching engine
 
 * Expertise: ★★★★☆
-* Time: ★★★☆☆
+* Time: ★★★★☆
 * Mantis: None
 * Mentor: Leo/Jeremy
 * Who is working on this: ???
