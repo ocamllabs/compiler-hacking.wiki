@@ -60,9 +60,9 @@ let f (Some x | None with x = 0) = x
 * Who is working on this: ???
 * What needs to be done: 
   `with` guards should also be allowed on or-patterns, even though 
-  `when` guards are not allowed on them . We will only allow exhaustive 
-   patterns for `with` guards on or-patterns, so the reasons for not 
-   allowing `when` guards on then do not apply.
+  `when` guards are not allowed on them . We will only (for now) allow 
+  exhaustive patterns for `with` guards on or-patterns, so the 
+  reasons for not allowing `when` guards on them do not apply.
 
 ### Add translations for with guards to typecore.ml
 
