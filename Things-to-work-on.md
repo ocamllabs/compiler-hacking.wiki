@@ -41,7 +41,6 @@ let f = function
 * Mentor: ?
 * Who is working on this: 
 * What needs to be done: add a polymorphic variant type `[ ]` with no labels and no inhabitants (dual to the object type with no methods `< >`).  See [this discussion thread about phantom types](https://groups.google.com/forum/#!topic/fa.caml/1WCwAKPsLa0) for an example use case.
-* Status: ?
 
 ### Infix constructors
 * Expertise: ★★☆☆☆
