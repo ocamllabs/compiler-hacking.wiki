@@ -1,5 +1,7 @@
 Git branch: [with-patterns](https://github.com/ocamllabs/ocaml/tree/with-patterns)
 
+## Outline
+
 This project is to add a "with" syntax for pattern guards to OCaml. 
 This has previously been implemented in the 
 [ocaml-patterns](http://code.google.com/p/ocaml-patterns/wiki/PatternGuards) 
