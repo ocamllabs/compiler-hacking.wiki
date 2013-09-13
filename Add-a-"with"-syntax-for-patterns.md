@@ -44,7 +44,7 @@ let f (Some x | None with x = 0) = x
 ### Add with guards to the parser and parsetree
 
 * Expertise: ★★☆☆☆
-* Time: ★☆☆☆☆
+* Time: ★★☆☆☆
 * Mantis: None
 * Mentor: Leo/Jeremy
 * Who is working on this: ???
@@ -80,7 +80,7 @@ let f (Some x | None with x = 0) = x
 ### Add check for exhaustivity of or-pattern with guards
 
 * Expertise: ★★★☆☆
-* Time: ★☆☆☆☆
+* Time: ★★☆☆☆
 * Mantis: None
 * Mentor: Leo/Jeremy
 * Who is working on this: ???
