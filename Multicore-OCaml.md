@@ -94,7 +94,7 @@ could still share the code for modules, just not the actual module record.
 To create these nodes we could use a mechanism similar to _pack_. It would 
 construct an isolated node module and only expose message passing interfaces 
 for communicating with it. This translation is similar to that of the 
-[big funcotr](http://www.ocamlpro.com/blog/2011/08/10/ocaml-pack-functors.html) 
+[big functor](http://www.ocamlpro.com/blog/2011/08/10/ocaml-pack-functors.html) 
 patch.
 
 Note that nodes created in this way would not require the read barrier, so we 
