@@ -14,7 +14,7 @@ The basic idea of this runtime is to allow multiple OCaml runtimes
 (called contexts) to exist in the same process, and then to add a 
 shared heap for objects that can be accessed by multiple contexts.
 
-See [[Multicore runtime]] for a more detailed discussion.
+See [[ Multicore runtime ]] for a more detailed discussion.
 
 ### Status
 
@@ -32,7 +32,7 @@ This should be triggered with some kind of "-multicore" command-line option.
 
 #### Add proxy objects
 
-We need to add [proxy objects](Multicore runtime#proxy-objects).
+We need to add [[ proxy objects | Multicore runtime#proxy-objects ]].
 
 #### Add a garbage collector to the shared heap
 
