@@ -1,4 +1,4 @@
-See [[Getting started]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
+See [[ Getting started ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
 
 ## Junior Jobs
 
@@ -8,13 +8,13 @@ The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) cont
 
 Here's a list of larger compiler-related projects, some of which we're actively working on at OCaml Labs.  We've outlined what needs to be done, and welcome contributions.
 
-### [[Add a "with" syntax for patterns]]
-### [[Multicore OCaml]]
-### [[Value specifications in structures]]
-### [Macros for OCaml](Macros)
-<!-- ### [[Stackless OCaml]] -->
-<!-- ### [Support for immutable and UTF-8 strings](Strings) -->
-### [Document the compiler](Compiler documentation)
+### [[ Add a "with" syntax for patterns ]]
+### [[ Multicore OCaml ]]
+### [[ Value specifications in structures ]]
+### [[ Macros for OCaml | Macros ]]
+<!-- ### [[ Stackless OCaml ]] -->
+<!-- ### [[ Support for immutable and UTF-8 strings | Strings ]] -->
+### [[ Document the compiler | Compiler documentation ]]
 
 ## Bugs & Features
 
