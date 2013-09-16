@@ -20,28 +20,6 @@ Here's a list of larger compiler-related projects, some of which we're actively 
 
 Some bugs and features to work on:
 
-### Constructor range
-* Expertise: ?
-* Time: ?
-* Mantis: None
-* Mentor:
-* Who is working on this:
-* What needs to be done: add support for `char`-style range for constructors
-```ocaml
-type t = A | B | C | D
-let f = function
-  | A..C -> 0
-  | D -> 1
-```
-
-### Empty polymorphic variant type
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: None
-* Mentor: ?
-* Who is working on this: 
-* What needs to be done: add a polymorphic variant type `[ ]` with no labels and no inhabitants (dual to the object type with no methods `< >`).  See [this discussion thread about phantom types](https://groups.google.com/forum/#!topic/fa.caml/1WCwAKPsLa0) for an example use case.
-
 ### Infix constructors
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
@@ -292,3 +270,25 @@ It would be useful to do the same thing with object types:
   type bar = < foo; c: string >
 ```
 Note that this will only work for exact (closed) object types.
+
+### Constructor range
+* Expertise: ?
+* Time: ?
+* Mantis: None
+* Mentor:
+* Who is working on this:
+* What needs to be done: add support for `char`-style range for constructors
+```ocaml
+type t = A | B | C | D
+let f = function
+  | A..C -> 0
+  | D -> 1
+```
+
+### Empty polymorphic variant type
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: None
+* Mentor: ?
+* Who is working on this: 
+* What needs to be done: add a polymorphic variant type `[ ]` with no labels and no inhabitants (dual to the object type with no methods `< >`).  See [this discussion thread about phantom types](https://groups.google.com/forum/#!topic/fa.caml/1WCwAKPsLa0) for an example use case.
