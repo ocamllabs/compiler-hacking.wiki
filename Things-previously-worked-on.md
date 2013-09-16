@@ -97,3 +97,17 @@ See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302
 * Who worked on this: David Sheets
 * What needed to be done: Add a "-no-init" option to the toplevel that prevents loading a ".ocamlinit" file.
 * Resolution: A patch was written, submitted, and [merged](https://github.com/ocaml/ocaml/commit/b1c5fa3e5260e8b1d5acb21a93fdcb826627391c) for a "-noinit" option to toploop and opttoploop.
+
+### Improve "class should be virtual" message
+* Expertise: ★★☆☆☆
+* Time: ★☆☆☆☆
+* Mantis: [6182](http://caml.inria.fr/mantis/view.php?id=6182)
+* Mentor: Leo
+* Who worked on this: Stephen
+* What needed to be done: Give a more sensible error message for the case that a method is declared virtual within an immediate object. E.g.
+```ocaml
+# let o = object method virtual foo : int end;;
+Error: This class should be virtual.
+       The following methods are undefined : foo
+```
+* Resolution: A patch was written and a Mantis issue created for it.
