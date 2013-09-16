@@ -62,7 +62,7 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: Check all external names have a "caml_" prefix and add C macros for backwards compatibility.
-* Status: Stephen added a list of the remaining name clashes to the mantis issue.
+* Status: Stephen added a list of the remaining name clashes to the mantis issue, and added a patch to stop `marshall_flags` from being exported.
 
 
 ### Value printer should detect cycles ###
