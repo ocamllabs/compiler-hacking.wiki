@@ -29,19 +29,6 @@ Some bugs and features to work on:
 * What needs to be done: add support for user-defined infix constructors like (::+) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
 * Status: WIP on branch https://github.com/mcclurmc/ocaml/tree/infix-constructors
 
-### Improve "class should be virtual" message
-* Expertise: ★★☆☆☆
-* Time: ★☆☆☆☆
-* Mantis: None
-* Mentor: Leo
-* Who is working on this: Stephen
-* What needs to be done: Give a more sensible error message for the case that a method is declared virtual within an immediate object. E.g.
-```ocaml
-# let o = object method virtual foo : int end;;
-Error: This class should be virtual.
-       The following methods are undefined : foo
-```
-
 ### Fix the function reported in the Invalid_argument exception in the Array module
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
