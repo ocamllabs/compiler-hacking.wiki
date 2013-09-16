@@ -195,6 +195,17 @@ open (M : S)
 
 (* Only M.x has been added to the environment as x *)
 ```
+* Status: There is a patch ([signatured-open](https://github.com/lpw25/ocaml/tree/signatured-open)) that allows the above code. However, it does not yet take account of changes in the ordering of module items, so code such as
+```ocaml
+module type S = sig val y : int val x : int end
+
+module M = struct let x = 3 let y = 4 end
+
+open (M : S)
+
+let z = x - y
+```
+is not handled correctly (and can result in a segmentation fault).
 
 ### Add Nick Benton's exception syntax ###
 * Expertise: ★★★☆☆
