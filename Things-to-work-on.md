@@ -12,8 +12,8 @@ Here's a list of larger compiler-related projects, some of which we're actively 
 ### [[Multicore OCaml]]
 ### [[Value specifications in structures]]
 ### [Macros for OCaml](Macros)
-### [[Stackless OCaml]] (not ready yet)
-### [Support for immutable and UTF-8 strings](Strings) (not ready yet)
+<!-- ### [[Stackless OCaml]] -->
+<!-- ### [Support for immutable and UTF-8 strings](Strings) -->
 ### [Document the compiler](Compiler documentation)
 
 ## Bugs & Features
