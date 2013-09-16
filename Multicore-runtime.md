@@ -77,8 +77,8 @@ Each core marks the roots reachable from its own local heap, and marking
 continues until the normal fixpoint. We need not lock any objects for 
 marking - we can allow harmless data races between two threads trying to 
 mark the same object, as the worst case is two threads doing some redundant 
-work. Stephen has suggested a concurrent GC based on the Very Concurrent 
-Garbage Collector design (http://doc.cat-v.org/inferno/concurrent_gc/).
+work. Stephen has suggested a concurrent GC based on the [Very Concurrent 
+Garbage Collector](http://doc.cat-v.org/inferno/concurrent_gc/) design.
 
 ## Proxy objects
 
