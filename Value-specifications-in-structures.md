@@ -43,7 +43,7 @@ let x = 5 (* ERROR: x has a value specification and multiple definitions *)
 
 ## Things to be done
 
-### Add with guards to the parser and parsetree
+### Add value specifications to structures in the parser and parsetree
 
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
