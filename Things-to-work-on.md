@@ -49,9 +49,7 @@ Error: This class should be virtual.
 * Mentor: Jeremy
 * Who is working on this: ???
 * What needs to be done:  various functions in the Array module report ```Invalid_argument "Array.make"``` when the arguments are invalid.  Instead they should report the function that was actually called by the user.  Files: [array.c](https://github.com/ocaml/ocaml/blob/trunk/byterun/array.c), [array.ml](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.ml), [array.mli](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.mli)
-
 This may involve factoring out the tests for negative array sizes etc. that currently appear in several places in the OCaml and C code.
-
 
 ### Improve time printing and parsing functions ###
 * Expertise: ★★★★☆
