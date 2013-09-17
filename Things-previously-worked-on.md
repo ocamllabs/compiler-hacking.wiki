@@ -110,4 +110,4 @@ See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302
 Error: This class should be virtual.
        The following methods are undefined : foo
 ```
-* Resolution: A patch was written and a Mantis issue created for it.
+* Resolution: A patch was written and a Mantis issue created for it, and the patch was [merged](https://github.com/ocaml/ocaml/commit/9a4a94436389aebb4265b02f6abe49cb92baffab).
