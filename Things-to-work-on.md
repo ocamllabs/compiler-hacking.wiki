@@ -27,7 +27,7 @@ Some bugs and features to work on:
 * Mentor: Leo
 * Who is working on this: Mike McClurg
 * What needs to be done: add support for user-defined infix constructors like (::+) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
-* Status: WIP on branch https://github.com/mcclurmc/ocaml/tree/infix-constructors
+* Status: WIP on branch https://github.com/yallop/ocaml/tree/infix-constructors
 
 ### Fix the function reported in the Invalid_argument exception in the Array module
 * Expertise: ★★☆☆☆
