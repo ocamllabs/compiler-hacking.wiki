@@ -315,7 +315,18 @@ let f = function
 * Mantis: [6162](http://caml.inria.fr/mantis/view.php?id=6162)
 * Mentor: Leo
 * Who is working on this: ???
-* What needs to be done: 
+* What needs to be done: If you try to use one of the infix operators (e.g. `mod`, `lsl`) as a normal identifier then you get an unclear syntax error:
+```ocaml
+# match foo with `Mod mod -> ();;
+Error: Syntax error
+# let lsl = 4;;
+Error: Syntax error
+```
+This could be improved by parsing these cases explicitly and producing a clearer error message:
+```ocaml
+# match foo with `Mod mod -> ();;
+Error: Syntax error: mod is not a valid identifier
+```
 
 ### Improve error reporting for functional comparisons
 * Expertise: ★☆☆☆☆
