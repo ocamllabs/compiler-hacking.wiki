@@ -308,3 +308,11 @@ let f = function
 * Mentor: ?
 * Who is working on this: 
 * What needs to be done: It would be useful to have a tool that could extract, list, and describe object files (`.cmo`) within an archive file (`.cma`), in the spirit of [GNU ar](http://sourceware.org/binutils/docs/binutils/ar.html).
+
+### Better error messages with alphabetic infix operators
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: [6162](http://caml.inria.fr/mantis/view.php?id=6162)
+* Mentor: Leo
+* Who is working on this: ???
+* What needs to be done: 
