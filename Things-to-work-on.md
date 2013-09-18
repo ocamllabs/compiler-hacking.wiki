@@ -316,3 +316,20 @@ let f = function
 * Mentor: Leo
 * Who is working on this: ???
 * What needs to be done: 
+
+### Improve error reporting for functional comparisons
+* Expertise: ★☆☆☆☆
+* Time: ★☆☆☆☆
+* Mantis: [4539](http://caml.inria.fr/mantis/view.php?id=4539)
+* Mentor: ?
+* Who is working on this: 
+* What needs to be done: We currently have this behaviour:
+```ocaml
+# sin < tan;;
+Exception: Invalid_argument "equal: functional value".
+```
+but we'd like this behaviour
+```
+# sin < tan;;
+Exception: Invalid_argument "compare: functional value".
+```
