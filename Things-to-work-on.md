@@ -212,7 +212,7 @@ is not handled correctly (and can result in a segmentation fault).
 * Time: ★★★☆☆
 * Mantis: None
 * Mentor: Leo
-* Who is working on this: ???
+* Who is working on this: Jeremy
 * What needs to be done: Add the following construct
 ```ocaml
 try 
