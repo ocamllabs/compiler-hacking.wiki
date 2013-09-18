@@ -309,25 +309,6 @@ let f = function
 * Who is working on this: 
 * What needs to be done: It would be useful to have a tool that could extract, list, and describe object files (`.cmo`) within an archive file (`.cma`), in the spirit of [GNU ar](http://sourceware.org/binutils/docs/binutils/ar.html).
 
-### Better error messages with alphabetic infix operators
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* Mantis: [6162](http://caml.inria.fr/mantis/view.php?id=6162)
-* Mentor: Leo
-* Who is working on this: Leo
-* What needs to be done: If you try to use one of the infix operators (e.g. `mod`, `lsl`) as a normal identifier then you get an unclear syntax error:
-```ocaml
-# match foo with `Mod mod -> ();;
-Error: Syntax error
-# let lsl = 4;;
-Error: Syntax error
-```
-This could be improved by parsing these cases explicitly and producing a clearer error message:
-```ocaml
-# match foo with `Mod mod -> ();;
-Error: Syntax error: mod is not a valid identifier
-```
-
 ### Improve error reporting for functional comparisons
 * Expertise: ★☆☆☆☆
 * Time: ★☆☆☆☆
