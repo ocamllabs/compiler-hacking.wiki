@@ -215,11 +215,13 @@ is not handled correctly (and can result in a segmentation fault).
 * Who is working on this: ???
 * What needs to be done: Add the following construct
 ```ocaml
-try x = expr1 in
-  expr2
-with Exn -> expr3
+try 
+  expr1 
+with 
+  Exn -> expr2
+| val p -> expr3
 ```
-The semantics of this is that if `expr1` raises `Exn` then `expr3` is evaluated. Otherwise the value of `expr1` is bound to `x` and `expr2` is evaluated. Note that this allows calls in `expr2` to be tail calls, which can be very useful.
+The semantics of this is that if `expr1` raises `Exn` then `expr2` is evaluated. Otherwise the value of `expr1` is bound to the pattern `p` and `expr3` is evaluated. Note that this allows calls in `expr3` to be tail calls, which can be very useful.
 
 ### Give location information for warnings in ocamldoc
 * Expertise: ★☆☆☆☆
