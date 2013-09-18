@@ -299,3 +299,12 @@ let f = function
 * Mentor: ?
 * Who is working on this: 
 * What needs to be done: The `Char` module has two functions for converting integers to characters: [chr](https://github.com/ocaml/ocaml/blob/trunk/stdlib/char.mli#L19-22), which checks that the integer is in range, and [unsafe_chr](https://github.com/ocaml/ocaml/blob/trunk/stdlib/char.mli#L48), which doesn't check.  `unsafe_chr` is currently undocumented, but is useful in speed-critical code, and should be documented.
+
+
+### Archive manipulation tool
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: [2375](http://caml.inria.fr/mantis/view.php?id=2375)
+* Mentor: ?
+* Who is working on this: 
+* What needs to be done: It would be useful to have a tool that could extract, list, and describe object files (`.cmo`) within an archive file (`.cma`), in the spirit of [GNU ar](http://sourceware.org/binutils/docs/binutils/ar.html).
