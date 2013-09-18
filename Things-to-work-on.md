@@ -290,3 +290,12 @@ let f = function
 * Mentor: ?
 * Who is working on this: 
 * What needs to be done: add a polymorphic variant type `[ ]` with no labels and no inhabitants (dual to the object type with no methods `< >`).  See [this discussion thread about phantom types](https://groups.google.com/forum/#!topic/fa.caml/1WCwAKPsLa0) for an example use case.
+
+
+### Document `Char.unsafe_chr`
+* Expertise: ★☆☆☆☆
+* Time: ★☆☆☆☆
+* Mantis: [6141](http://caml.inria.fr/mantis/view.php?id=6141)
+* Mentor: ?
+* Who is working on this: 
+* What needs to be done: The `Char` module has two functions for converting integers to characters: [chr](https://github.com/ocaml/ocaml/blob/trunk/stdlib/char.mli#L19-22), which checks that the integer is in range, and [unsafe_chr](https://github.com/ocaml/ocaml/blob/trunk/stdlib/char.mli#L48), which doesn't check.  `unsafe_chr` is currently undocumented, but is useful in speed-critical code, and should be documented.
