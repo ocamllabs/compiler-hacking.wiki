@@ -314,7 +314,7 @@ let f = function
 * Time: ★★☆☆☆
 * Mantis: [6162](http://caml.inria.fr/mantis/view.php?id=6162)
 * Mentor: Leo
-* Who is working on this: ???
+* Who is working on this: Leo
 * What needs to be done: If you try to use one of the infix operators (e.g. `mod`, `lsl`) as a normal identifier then you get an unclear syntax error:
 ```ocaml
 # match foo with `Mod mod -> ();;
