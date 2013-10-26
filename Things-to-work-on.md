@@ -329,3 +329,19 @@ but we'd like this behaviour
 # sin < tan;;
 Exception: Invalid_argument "compare: functional value".
 ```
+
+### Support explicit polymorphic types in value specifications
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: None
+* Mentor: Leo
+* Who is working on this: ?
+* What needs to be done: Add support for the following syntax
+```ocaml
+val id: 'a . 'a -> 'a
+```
+which would mean the same as:
+```ocaml
+val id: 'a -> 'a
+```
+This should also be the default way to print out value specifications. This proposal should help users to appreciate the difference between the (universally quatified) type variables in value specifications and the (unification) type variables in regular type annotations (e.g. `(add : 'a -> 'a)`).
