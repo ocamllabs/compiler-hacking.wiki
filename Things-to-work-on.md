@@ -345,3 +345,11 @@ which would mean the same as:
 val id: 'a -> 'a
 ```
 This should also be the default way to print out value specifications. This proposal should help users to appreciate the difference between the (universally quantified) type variables in value specifications and the (unification) type variables in regular type annotations (e.g. `(add : 'a -> 'a)`).
+
+### Use `String.unsafe_blit` instead of `String.blit` in `Buffer`
+* Expertise: ★★☆☆☆
+* Time: ★☆☆☆☆
+* Mantis: [3560](http://caml.inria.fr/mantis/view.php?id=3560)
+* Mentor: ?
+* Who is working on this: ?
+* What needs to be done: It seems that buffer already does enough checks to allow it to use `unsafe_blit` instead of `blit`. Check whether this is the case, and then either add a patch to the Mantis issue or a comment explaining why it would not be safe.
