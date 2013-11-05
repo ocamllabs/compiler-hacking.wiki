@@ -211,7 +211,7 @@ let z = x - y
 ```
 is not handled correctly (and can result in a segmentation fault).
 
-### Add Nick Benton's exception syntax ###
+### Add "handler case" exception syntax ###
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
 * Mantis: None
