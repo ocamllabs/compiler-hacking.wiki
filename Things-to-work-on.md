@@ -45,6 +45,22 @@ Some bugs and features to work on:
 * Status: WIP on branch https://github.com/yallop/ocaml/tree/infix-constructors
 
 
+
+### Fix evaluation order for function arguments
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: [6316](http://caml.inria.fr/mantis/view.php?id=6136)
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: The manual says that in a function call with multiple arguments all the arguments should be evaluated before the call.  However, sometimes the generated code calls the function before evaluating all the arguments.  The behaviour should be changed to match the manual.  See the [bug report](http://caml.inria.fr/mantis/view.php?id=6136) for details.
+* Status: 
+
+
+
+
+
+
+
 ### Name clashes ###
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
