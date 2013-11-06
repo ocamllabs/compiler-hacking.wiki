@@ -33,31 +33,6 @@ Some bugs and features to work on:
 * What needs to be done: add support for user-defined infix constructors like (::+) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
 * Status: WIP on branch https://github.com/yallop/ocaml/tree/infix-constructors
 
-### Fix the function reported in the Invalid_argument exception in the Array module
-* Expertise: ★★☆☆☆
-* Time: ★★★☆☆
-* Mantis: [4950](http://caml.inria.fr/mantis/view.php?id=4950)
-* Mentor: Jeremy
-* Who is working on this: ???
-* What needs to be done:  various functions in the Array module report ```Invalid_argument "Array.make"``` when the arguments are invalid.  Instead they should report the function that was actually called by the user.  Files: [array.c](https://github.com/ocaml/ocaml/blob/trunk/byterun/array.c), [array.ml](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.ml), [array.mli](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.mli)
-This may involve factoring out the tests for negative array sizes etc. that currently appear in several places in the OCaml and C code.
-
-### Improve time printing and parsing functions ###
-* Expertise: ★★★★☆
-* Time: ★★★★☆
-* Mantis: [3849](http://caml.inria.fr/mantis/view.php?id=3849)
-* Mentor: ???
-* Who is working on this: ???
-* What needs to be done: investigate supporting the printf/scanf-like functions [strftime](http://pubs.opengroup.org/onlinepubs/009695399/functions/strftime.html) and [strptime](http://pubs.opengroup.org/onlinepubs/009695399/functions/strptime.html).  It may be worth investigating Benoit Vaugon's [new implementation of format strings based on GADTs](http://caml.inria.fr/mantis/view.php?id=6017) for inspiration.
-
-
-### Fix documentation of printf's treatment of width specifiers
-* Expertise: ★☆☆☆☆
-* Time: ★★☆☆☆
-* Mantis: [4799](http://caml.inria.fr/mantis/view.php?id=4799)
-* Mentor: ???
-* Who is working on this: ???
-* What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
 
 ### Name clashes ###
 * Expertise: ★★☆☆☆
@@ -353,3 +328,30 @@ This should also be the default way to print out value specifications. This prop
 * Mentor: ?
 * Who is working on this: ?
 * What needs to be done: It seems that buffer already does enough checks to allow it to use `unsafe_blit` instead of `blit`. Check whether this is the case, and then either add a patch to the Mantis issue or a comment explaining why it would not be safe.
+
+
+### Fix the function reported in the Invalid_argument exception in the Array module
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: [4950](http://caml.inria.fr/mantis/view.php?id=4950)
+* Mentor: Jeremy
+* Who is working on this: ???
+* What needs to be done:  various functions in the Array module report ```Invalid_argument "Array.make"``` when the arguments are invalid.  Instead they should report the function that was actually called by the user.  Files: [array.c](https://github.com/ocaml/ocaml/blob/trunk/byterun/array.c), [array.ml](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.ml), [array.mli](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.mli)
+This may involve factoring out the tests for negative array sizes etc. that currently appear in several places in the OCaml and C code.
+
+### Improve time printing and parsing functions ###
+* Expertise: ★★★★☆
+* Time: ★★★★☆
+* Mantis: [3849](http://caml.inria.fr/mantis/view.php?id=3849)
+* Mentor: ???
+* Who is working on this: ???
+* What needs to be done: investigate supporting the printf/scanf-like functions [strftime](http://pubs.opengroup.org/onlinepubs/009695399/functions/strftime.html) and [strptime](http://pubs.opengroup.org/onlinepubs/009695399/functions/strptime.html).  It may be worth investigating Benoit Vaugon's [new implementation of format strings based on GADTs](http://caml.inria.fr/mantis/view.php?id=6017) for inspiration.
+
+
+### Fix documentation of printf's treatment of width specifiers
+* Expertise: ★☆☆☆☆
+* Time: ★★☆☆☆
+* Mantis: [4799](http://caml.inria.fr/mantis/view.php?id=4799)
+* Mentor: ???
+* Who is working on this: ???
+* What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
