@@ -74,9 +74,9 @@ Some bugs and features to work on:
 ### Value printer should detect cycles ###
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
-* Mantis: None
+* Mantis: [6228](http://caml.inria.fr/mantis/view.php?id=6228)
 * Mentor: Leo
-* Who is working on this: ???
+* Who is working on this: Stephen
 * What needs to be done: Stop the value printer (i.e. the part of the toplevel that prints values) from looping dozens of times on recursive values.
 ```ocaml
 # let rec x = `Foo x;;
@@ -184,6 +184,7 @@ val x : [> `Foo of 'a ] as 'a =
                                                                     (`Foo
                                                                     ...))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 ```
+Status: patch [submitted](http://caml.inria.fr/mantis/view.php?id=6228) to Mantis. 
 
 ### Signatured open command ###
 * Expertise: ★★★☆☆
