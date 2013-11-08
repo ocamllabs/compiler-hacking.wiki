@@ -321,7 +321,7 @@ let f = function
 * Time: ★☆☆☆☆
 * Mantis: [4539](http://caml.inria.fr/mantis/view.php?id=4539)
 * Mentor: ?
-* Who is working on this: 
+* Who is working on this: [@nbraud](https://github.com/nbraud) proposed a (trivial) patch
 * What needs to be done: We currently have this behaviour:
 ```ocaml
 # sin < tan;;
