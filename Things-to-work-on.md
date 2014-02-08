@@ -214,22 +214,6 @@ let z = x - y
 ```
 is not handled correctly (and can result in a segmentation fault).
 
-### Add "handler case" exception syntax ###
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: None
-* Mentor: Leo
-* Who is working on this: Jeremy
-* What needs to be done: Add the following construct
-```ocaml
-try 
-  expr1 
-with 
-  Exn -> expr2
-| val p -> expr3
-```
-The semantics of this is that if `expr1` raises `Exn` then `expr2` is evaluated. Otherwise the value of `expr1` is bound to the pattern `p` and `expr3` is evaluated. Note that this allows calls in `expr3` to be tail calls, which can be very useful.
-
 ### Give location information for warnings in ocamldoc
 * Expertise: ★☆☆☆☆
 * Time: ★★★☆☆
