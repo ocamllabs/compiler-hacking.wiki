@@ -1,5 +1,21 @@
 Some bugs and features that have been worked on previously:
 
+### Add "handler case" exception syntax ###
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: [6318](http://caml.inria.fr/mantis/view.php?id=6318)
+* Mentor: Leo
+* Who is working on this: Jeremy
+* What needs to be done: Add the following construct
+```ocaml
+try 
+  expr1 
+with 
+  Exn -> expr2
+| val p -> expr3
+```
+The semantics of this is that if `expr1` raises `Exn` then `expr2` is evaluated. Otherwise the value of `expr1` is bound to the pattern `p` and `expr3` is evaluated. Note that this allows calls in `expr3` to be tail calls, which can be very useful.
+
 ### Error-enabled warnings are always on line 1 ###
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
