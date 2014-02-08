@@ -35,3 +35,7 @@ The [[Things to work on]] page has a list of suggested projects.  The [official 
 If you choose to work on something that's not currently listed under [[Things to work on]], it'd be helpful if you could add it to that page.
 
 Collaboration is strongly encouraged!  Please indicate on the [[Things to work on]] page if you start work on an issue, if you would be willing to act as a mentor, etc.
+
+## Submitting patches upstream
+
+Patches can be submitted as [github pull requests](https://github.com/ocaml/ocaml/pulls).
