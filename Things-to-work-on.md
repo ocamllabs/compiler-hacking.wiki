@@ -4,10 +4,6 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 
 The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of tasks that are resolvable by people unfamiliar with OCaml internals.  These are listed under the tag [`junior job`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=1&sortby=last_updated&dir=DESC&highlight_changed=24&hide_status_id=90&tag_string=junior_job).
 
-##Learn OCaml in Y minutes
-
-[Learn X in Y minutes](http://learnxinyminutes.com/) gives hands on guides to many programming languages. OCaml is not one of them but it's just [a pull request away](https://github.com/adambard/learnxinyminutes-docs)!
-
 ## Large projects
 
 Here's a list of larger compiler-related projects, some of which we're actively working on at OCaml Labs.  We've outlined what needs to be done, and welcome contributions.
@@ -367,3 +363,7 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
+
+##Learn OCaml in Y minutes
+
+[Learn X in Y minutes](http://learnxinyminutes.com/) gives hands on guides to many programming languages. OCaml is not one of them but it's just [a pull request away](https://github.com/adambard/learnxinyminutes-docs)!
