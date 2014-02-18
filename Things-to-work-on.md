@@ -51,8 +51,26 @@ Some bugs and features to work on:
 * What needs to be done: The manual says that in a function call with multiple arguments all the arguments should be evaluated before the call.  However, sometimes the generated code calls the function before evaluating all the arguments.  The behaviour should be changed to match the manual.  See the [bug report](http://caml.inria.fr/mantis/view.php?id=6136) for details.
 * Status: 
 
-
-
+### Wrong location for error with polymorphic variant patterns
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: [6330](http://caml.inria.fr/mantis/view.php?id=6330)
+* Mentor: Leo
+* Who is working on this: ??
+* What needs to be done: The following error should really be located at the second case:
+````ocaml
+# let f (x: [< `Foo of int | `Bar of float]) =
+    match x with
+     `Foo x -> x
+   | `Baz -> 1
+   | _ -> 0;;
+Characters 65-71:
+     `Foo x -> x
+     ^^^^^^
+ Error: This pattern matches values of type [> `Baz | `Foo of 'a ]
+        but a pattern was expected which matches values of type
+        [< `Bar of float | `Foo of int ]
+        The second variant type does not allow tag(s) `Baz
 
 
 
