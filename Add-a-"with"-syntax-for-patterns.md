@@ -9,7 +9,7 @@ preprocessor.
 
 A `with` guard is similar to a `when` guard except that instead of 
 matching an expression against `true` it can match an expression 
-against any pattern. This also allows with guards to bind variables 
+against any pattern. This also allows `with` guards to bind variables 
 for use in the case's expression.
 
 ## Examples
