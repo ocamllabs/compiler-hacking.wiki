@@ -235,7 +235,7 @@ Note that this will only work for exact (closed) object types.
 * Time: ?
 * Mantis: None
 * Mentor:
-* Who is working on this:
+* Who is working on this: dsheets
 * What needs to be done: add support for `char`-style range for constructors
 ```ocaml
 type t = A | B | C | D
