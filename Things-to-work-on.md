@@ -249,7 +249,8 @@ let f = function
 * Time: ★☆☆☆☆
 * Mantis: [6141](http://caml.inria.fr/mantis/view.php?id=6141)
 * Mentor: ?
-* Who is working on this:  Philippe
+* Who is working on this:  Philippe.
+* Note: there's already a patch in [mantis](http://caml.inria.fr/mantis/view.php?id=6141#c10769)
 * What needs to be done: The `Char` module has two functions for converting integers to characters: [chr](https://github.com/ocaml/ocaml/blob/trunk/stdlib/char.mli#L19-22), which checks that the integer is in range, and [unsafe_chr](https://github.com/ocaml/ocaml/blob/trunk/stdlib/char.mli#L48), which doesn't check.  `unsafe_chr` is currently undocumented, but is useful in speed-critical code, and should be documented.
 
 
