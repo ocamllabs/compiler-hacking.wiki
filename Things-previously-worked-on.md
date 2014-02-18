@@ -6,7 +6,7 @@ Some bugs and features that have been worked on previously:
 * Mantis: [6318](http://caml.inria.fr/mantis/view.php?id=6318)
 * Mentor: Leo
 * Who is working on this: Jeremy
-* What needs to be done: Add the following construct
+* What needed to be done: Add the following construct
 ```ocaml
 try 
   expr1 
@@ -15,6 +15,7 @@ with
 | val p -> expr3
 ```
 The semantics of this is that if `expr1` raises `Exn` then `expr2` is evaluated. Otherwise the value of `expr1` is bound to the pattern `p` and `expr3` is evaluated. Note that this allows calls in `expr3` to be tail calls, which can be very useful.
+* Resolution: Patch submitted to Mantis. New patch submitted after discussion on mantis.
 
 ### Error-enabled warnings are always on line 1 ###
 * Expertise: ★★☆☆☆
@@ -22,7 +23,7 @@ The semantics of this is that if `expr1` raises `Exn` then `expr2` is evaluated.
 * Mantis: [6112](http://caml.inria.fr/mantis/view.php?id=6112)
 * Mentor: Leo
 * Who is working on this: Raphael
-* What needs to be done: Remove the line number from error enabled warnings, or better yet, use the location of the warning itself.
+* What needed to be done: Remove the line number from error enabled warnings, or better yet, use the location of the warning itself.
 ```
 $ cat error.ml
 let a () = 3
