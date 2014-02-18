@@ -87,12 +87,12 @@ It might also be nice to have the top-level printer output this shortened versio
 * What needs to be done: Support some lighter syntax for functors in module types. 
 Currently you must give a name to all functor arguments:
 ````ocaml
-module F = functor (X : S) -> T;;
+module type F = functor (X : S) -> T;;
 ````
 but if you do not need to use the argument then you should not have to name it. 
 This would mean supporting:
 ````ocaml
-module F = functor S -> T;;
+module type F = functor S -> T;;
 ````
 In these cases it might also be reasonable to not require the `functor` keyword.
 * Status: [pull request submitted](https://github.com/ocaml/ocaml/pull/16)
