@@ -60,6 +60,8 @@ A similar change could also be added for module types, allowing:
 module type F = functor (X : S) (Y : T) -> T;;
 ````
 It might also be nice to have the top-level printer output this shortened version.
+* Status: [pull request submitted](https://github.com/ocaml/ocaml/pull/16)
+
 Finally, support could be added for
 
 ### Improve functor syntax (2)
@@ -67,7 +69,7 @@ Finally, support could be added for
 * Time: ★★☆☆☆
 * Mantis: None
 * Mentor: Leo
-* Who is working on this: ??
+* Who is working on this: Thomas
 * What needs to be done: Support some lighter syntax for functors in module types. Currently you must write `functor` for each functor argument using this syntax:
 ````ocaml
 module type F = functor (X : S) -> functor (Y : T) -> T;;
@@ -77,6 +79,7 @@ instead we should support:
 module type F = functor (X : S) (Y : T) -> T;;
 ````
 It might also be nice to have the top-level printer output this shortened version.
+* Status: [pull request submitted](https://github.com/ocaml/ocaml/pull/16)
 
 ### Improve functor syntax (3)
 * Expertise: ★★☆☆☆
