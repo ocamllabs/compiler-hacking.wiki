@@ -46,7 +46,7 @@ Some bugs and features to work on:
 * Time: ★★☆☆☆
 * Mantis: None
 * Mentor: Leo
-* Who is working on this: ??
+* Who is working on this: Thomas
 * What needs to be done: Support some lighter syntax for functors. Currently you must write `functor` for each functor argument using this syntax:
 ````ocaml
 module F = functor (X : S) -> functor (Y : T) -> struct end;;
