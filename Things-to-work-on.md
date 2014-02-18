@@ -95,6 +95,7 @@ This would mean supporting:
 module F = functor S -> T;;
 ````
 In these cases it might also be reasonable to not require the `functor` keyword.
+Status: [pull request submitted](https://github.com/ocaml/ocaml/pull/16)
 
 ### Fix evaluation order for function arguments
 * Expertise: ★★★☆☆
