@@ -79,7 +79,7 @@ Characters 65-71:
 * Mantis: [6331](http://caml.inria.fr/mantis/view.php?id=6331)
 * Mentor: ???
 * Who is working on this: ???
-* What needs to be done: The `is_fixed_type` function in "typedecl.ml" does not take account of nested
+* What needs to be done: The `is_fixed_type` function in [typedecl.ml](http://github.com/ocaml/ocaml/blob/trunk/typing/typedecl.ml) does not take account of nested
   aliases. For example,
 ````ocaml
      # type t = private < x : int > as 'a;;
