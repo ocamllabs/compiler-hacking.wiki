@@ -73,7 +73,23 @@ Characters 65-71:
         The second variant type does not allow tag(s) `Baz
 ````
 
-
+### `is_fixed_type` does not take account of nested aliases ###
+* Expertise: ★☆☆☆☆
+* Time: ★☆☆☆☆
+* Mantis: [6331](http://caml.inria.fr/mantis/view.php?id=6331)
+* Mentor: ???
+* Who is working on this: ???
+* What needs to be done: The `is_fixed_type` function in "typedecl.ml" does not take account of nested
+  aliases. For example,
+````ocaml
+     # type t = private < x : int > as 'a;;
+     Characters 5-34:
+       type t = private < x : int > as 'a;;
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     Error: This fixed type has no row variable
+     # type t = private (< x : int > as 'a) as 'b;;
+     type t = private < x : int >
+````
 
 ### Name clashes ###
 * Expertise: ★★☆☆☆
