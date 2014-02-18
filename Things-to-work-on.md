@@ -55,14 +55,8 @@ instead we should allow
 ````ocaml
 module F = functor (X : S) (Y : T) -> struct end;;
 ````
-A similar change could also be added for module types, allowing:
-````ocaml
-module type F = functor (X : S) (Y : T) -> T;;
-````
 It might also be nice to have the top-level printer output this shortened version.
 * Status: [pull request submitted](https://github.com/ocaml/ocaml/pull/16)
-
-Finally, support could be added for
 
 ### Improve functor syntax (2)
 * Expertise: ★★☆☆☆
