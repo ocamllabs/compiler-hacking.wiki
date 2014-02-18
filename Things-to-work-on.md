@@ -83,7 +83,7 @@ It might also be nice to have the top-level printer output this shortened versio
 * Time: ★★☆☆☆
 * Mantis: None
 * Mentor: Leo
-* Who is working on this: ??
+* Who is working on this: Thomas
 * What needs to be done: Support some lighter syntax for functors in module types. 
 Currently you must give a name to all functor arguments:
 ````ocaml
