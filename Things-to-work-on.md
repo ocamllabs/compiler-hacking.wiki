@@ -95,7 +95,7 @@ This would mean supporting:
 module F = functor S -> T;;
 ````
 In these cases it might also be reasonable to not require the `functor` keyword.
-Status: [pull request submitted](https://github.com/ocaml/ocaml/pull/16)
+* Status: [pull request submitted](https://github.com/ocaml/ocaml/pull/16)
 
 ### Fix evaluation order for function arguments
 * Expertise: ★★★☆☆
@@ -303,6 +303,8 @@ This should also be the default way to print out value specifications. This prop
 * Mentor: ?
 * Who is working on this: Philippe https://github.com/ocaml/ocaml/pull/15
 * What needs to be done: It seems that buffer already does enough checks to allow it to use `unsafe_blit` instead of `blit`. Check whether this is the case, and then either add a patch to the Mantis issue or a comment explaining why it would not be safe.
+* Status: [pull request submitted](https://github.com/ocaml/ocaml/pull/15)
+
 
 
 ### Fix the function reported in the Invalid_argument exception in the Array module
