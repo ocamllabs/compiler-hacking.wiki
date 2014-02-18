@@ -156,15 +156,6 @@ let f = function
   | D -> 1
 ```
 
-### Empty polymorphic variant type
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: None
-* Mentor: ?
-* Who is working on this: 
-* What needs to be done: add a polymorphic variant type `[ ]` with no labels and no inhabitants (dual to the object type with no methods `< >`).  See [this discussion thread about phantom types](https://groups.google.com/forum/#!topic/fa.caml/1WCwAKPsLa0) for an example use case.
-
-
 ### Document `Char.unsafe_chr`
 * Expertise: ★☆☆☆☆
 * Time: ★☆☆☆☆
