@@ -5,7 +5,7 @@ Some bugs and features that have been worked on previously:
 * Time: ★★★☆☆
 * Mantis: [6318](http://caml.inria.fr/mantis/view.php?id=6318)
 * Mentor: Leo
-* Who is working on this: Jeremy
+* Who worked on this: Jeremy
 * What needed to be done: Add the following construct
 ```ocaml
 try 
@@ -17,12 +17,127 @@ with
 The semantics of this is that if `expr1` raises `Exn` then `expr2` is evaluated. Otherwise the value of `expr1` is bound to the pattern `p` and `expr3` is evaluated. Note that this allows calls in `expr3` to be tail calls, which can be very useful.
 * Resolution: Patch submitted to Mantis. New patch submitted after discussion on mantis.
 
+### Value printer should detect cycles ###
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: [6228](http://caml.inria.fr/mantis/view.php?id=6228)
+* Mentor: Leo
+* Who worked on this: Stephen
+* What needed to be done: Stop the value printer (i.e. the part of the toplevel that prints values) from looping dozens of times on recursive values.
+```ocaml
+# let rec x = `Foo x;;
+val x : [> `Foo of 'a ] as 'a =
+  `Foo
+    (`Foo
+       (`Foo
+          (`Foo
+             (`Foo
+                (`Foo
+                   (`Foo
+                      (`Foo
+                         (`Foo
+                            (`Foo
+                               (`Foo
+                                  (`Foo
+                                     (`Foo
+                                        (`Foo
+                                           (`Foo
+                                              (`Foo
+                                                 (`Foo
+                                                    (`Foo
+                                                       (`Foo
+                                                          (`Foo
+                                                             (`Foo
+                                                                (`Foo
+                                                                   (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    (`Foo
+                                                                    ...))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+```
+Resolution: patch [submitted](http://caml.inria.fr/mantis/view.php?id=6228) to Mantis. 
+
 ### Error-enabled warnings are always on line 1 ###
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
 * Mantis: [6112](http://caml.inria.fr/mantis/view.php?id=6112)
 * Mentor: Leo
-* Who is working on this: Raphael
+* Who worked on this: Raphael
 * What needed to be done: Remove the line number from error enabled warnings, or better yet, use the location of the warning itself.
 ```
 $ cat error.ml
