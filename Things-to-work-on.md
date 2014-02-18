@@ -300,7 +300,7 @@ This should also be the default way to print out value specifications. This prop
 * Time: ★☆☆☆☆
 * Mantis: [3560](http://caml.inria.fr/mantis/view.php?id=3560)
 * Mentor: ?
-* Who is working on this: ?
+* Who is working on this: Philippe https://github.com/ocaml/ocaml/pull/15
 * What needs to be done: It seems that buffer already does enough checks to allow it to use `unsafe_blit` instead of `blit`. Check whether this is the case, and then either add a patch to the Mantis issue or a comment explaining why it would not be safe.
 
 
