@@ -8,10 +8,11 @@ This wiki contains information related to the OCaml Compiler Hacking Sessions at
 
 ### Next session:
 
-[2014-02-18 18:00](http://ocamllabs.github.io/compiler-hacking/2014/02/11/fourth-compiler-hacking-session.html)
+* TBA
 
-### Sessions
+### Previous sessions
 
-* 2013-11-06 18:00
-* 2013-07-30 18:00
-* 2013-09-18 18:00
+* [2014-02-18 18:00](http://ocamllabs.github.io/compiler-hacking/2014/02/11/fourth-compiler-hacking-session.html)
+* [2013-11-06 18:00](http://ocamllabs.github.io/compiler-hacking/2013/10/30/third-compiler-hacking-session.html)
+* [2013-07-30 18:00](https://lists.cam.ac.uk/pipermail/cl-mirage/2013-September/msg00009.html)
+* [2013-09-18 18:00](http://ocamllabs.github.io/compiler-hacking/2013/09/17/compiler-hacking-july-2013.html)
