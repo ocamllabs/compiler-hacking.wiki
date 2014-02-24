@@ -228,18 +228,17 @@ It would be useful to do the same thing with object types:
 ```
 Note that this will only work for exact (closed) object types.
 
-### Constructor range
+### Integer range patterns
 * Expertise: ?
 * Time: ?
 * Mantis: None
 * Mentor:
 * Who is working on this: dsheets
-* What needs to be done: add support for `char`-style range for constructors
+* What needs to be done: add support for `char`-style range for integers (`int`, `int32`, `int64` and `nativeint`)
 ```ocaml
-type t = A | B | C | D
 let f = function
-  | A..C -> 0
-  | D -> 1
+  | 0..100 -> true
+  | _ -> false
 ```
 
 ### Document `Char.unsafe_chr`
