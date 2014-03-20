@@ -41,6 +41,25 @@ Some bugs and features to work on:
 * Status: WIP on branch https://github.com/yallop/ocaml/tree/infix-constructors
 
 
+### Punning for object copying
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: None
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: Add punning for instance variable bindings in the object copying construct.  The syntax
+```ocaml
+{< x; y >}
+```
+should be equivalent to the expanded form
+```ocaml
+{< x = x; y = y >}
+```
+
+
+* Status: 
+
+
 ### Improve functor syntax (1)
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
