@@ -55,8 +55,9 @@ should be equivalent to the expanded form
 ```ocaml
 {< x = x; y = y >}
 ```
-
 * Status: 
+
+
 ### Fix evaluation order for function arguments
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
