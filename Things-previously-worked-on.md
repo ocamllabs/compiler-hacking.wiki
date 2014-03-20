@@ -1,5 +1,62 @@
 Some bugs and features that have been worked on previously:
 
+
+### Improve functor syntax (1)
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: None
+* Mentor: Leo
+* Who is working on this: Thomas
+* What needs to be done: Support some lighter syntax for functors. Currently you must write `functor` for each functor argument using this syntax:
+````ocaml
+module F = functor (X : S) -> functor (Y : T) -> struct end;;
+````
+instead we should allow
+````ocaml
+module F = functor (X : S) (Y : T) -> struct end;;
+````
+It might also be nice to have the top-level printer output this shortened version.
+* Status: [merged](https://github.com/ocaml/ocaml/commit/9e410c0) after [discussion](https://github.com/ocaml/ocaml/pull/16)
+
+### Improve functor syntax (2)
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: None
+* Mentor: Leo
+* Who is working on this: Thomas
+* What needs to be done: Support some lighter syntax for functors in module types. Currently you must write `functor` for each functor argument using this syntax:
+````ocaml
+module type F = functor (X : S) -> functor (Y : T) -> T;;
+````
+instead we should support:
+````ocaml
+module type F = functor (X : S) (Y : T) -> T;;
+````
+It might also be nice to have the top-level printer output this shortened version.
+* Status: [merged](https://github.com/ocaml/ocaml/commit/9e410c0) after [discussion](https://github.com/ocaml/ocaml/pull/16)
+
+### Improve functor syntax (3)
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: None
+* Mentor: Leo
+* Who is working on this: Thomas
+* What needs to be done: Support some lighter syntax for functors in module types. 
+Currently you must give a name to all functor arguments:
+````ocaml
+module type F = functor (X : S) -> T;;
+````
+but if you do not need to use the argument then you should not have to name it. 
+This would mean supporting:
+````ocaml
+module type F = functor S -> T;;
+````
+In these cases it might also be reasonable to not require the `functor` keyword.
+* Status: a less controversial version was merged after [discussion](https://github.com/ocaml/ocaml/pull/16).  The parentheses are still needed, but you can now use an underscore when you don't want to name functor arguments:
+```ocaml
+module F = functor (_ : X) -> struct end
+```
+
 ### Add "handler case" exception syntax ###
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
