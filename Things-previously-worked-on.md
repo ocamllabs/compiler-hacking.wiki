@@ -187,7 +187,7 @@ val x : [> `Foo of 'a ] as 'a =
                                                                     (`Foo
                                                                     ...))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 ```
-Resolution: patch [submitted](http://caml.inria.fr/mantis/view.php?id=6228) to Mantis. 
+Resolution: patch [submitted](http://caml.inria.fr/mantis/view.php?id=6228) to Mantis.  See also the [pull request](https://github.com/ocaml/ocaml/pull/23) on Github.
 
 ### Error-enabled warnings are always on line 1 ###
 * Expertise: ★★☆☆☆
