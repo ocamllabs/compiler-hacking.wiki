@@ -72,7 +72,7 @@ with
 | val p -> expr3
 ```
 The semantics of this is that if `expr1` raises `Exn` then `expr2` is evaluated. Otherwise the value of `expr1` is bound to the pattern `p` and `expr3` is evaluated. Note that this allows calls in `expr3` to be tail calls, which can be very useful.
-* Resolution: Patch submitted to Mantis. New patch submitted after discussion on mantis.
+* Resolution: Patch submitted to Mantis ([6318](http://caml.inria.fr/mantis/view.php?id=6318)). [New patch](https://github.com/yallop/ocaml/compare/trunk...handler-syntax) submitted after discussion on mantis.
 
 ### Value printer should detect cycles ###
 * Expertise: ★★☆☆☆
