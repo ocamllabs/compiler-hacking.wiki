@@ -58,6 +58,16 @@ should be equivalent to the expanded form
 * Status: 
 
 
+### Document new Printexc values
+* Expertise: ★☆☆☆☆
+* Time: ★★☆☆☆
+* Mantis: None
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: 
+`Printexc.get_raw_backtrace` in particular is new but is not marked as such in the ocamldoc at http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printexc.html.
+* Status: 
+
 ### Fix evaluation order for function arguments
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
