@@ -20,16 +20,6 @@ Here's a list of larger compiler-related projects, some of which we're actively 
 
 Some bugs and features to work on:
 
-### Existential types for exceptions
-* Expertise: ★★★★☆
-* Time: ★★★☆☆
-* Mantis: [6219](http://caml.inria.fr/mantis/view.php?id=6219)
-* Mentor: Leo
-* Who is working on this: 
-* What needs to be done: The syntax is apparently already supported, but type checking is not yet supported.
-* Status: 
-
-
 
 ### Infix constructors
 * Expertise: ★★☆☆☆
