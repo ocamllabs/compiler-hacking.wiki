@@ -1,5 +1,13 @@
 Some bugs and features that have been worked on previously:
 
+### Existential types for exceptions
+* Expertise: ★★★★☆
+* Time: ★★★☆☆
+* Mantis: [6219](http://caml.inria.fr/mantis/view.php?id=6219)
+* Mentor: Leo
+* Who is working on this: Leo
+* What needs to be done: The syntax is apparently already supported, but type checking is not yet supported.
+* Status: This is likely to be included in the [open types](http://caml.inria.fr/mantis/view.php?id=5584) patch.
 
 ### Improve functor syntax (1)
 * Expertise: ★★☆☆☆
