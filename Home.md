@@ -8,7 +8,7 @@ This wiki contains information related to the OCaml Compiler Hacking Sessions at
 
 ### Next session:
 
-* TBA
+* [2014-04-24 18:00](http://ocamllabs.github.io/compiler-hacking/2014/04/24/fifth-compiler-hacking-session.html)
 
 ### Previous sessions
 
