@@ -31,6 +31,18 @@ Some bugs and features to work on:
 * Status: WIP on branch https://github.com/yallop/ocaml/tree/infix-constructors
 
 
+### Document the "curried" functor syntax
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: None
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: update the grammar and text of the [OCaml manual](https://github.com/ocaml/ocaml-manual) to describe the [abbreviated functor syntax](https://github.com/ocaml/ocaml/commit/9e410c0cfec2dcd9b1cda21050c593da55703e50) (implemented in a recent compiler hacking session).
+* Status: 
+
+
+
+
 ### Punning for object copying
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
