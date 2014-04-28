@@ -37,7 +37,7 @@ Some bugs and features to work on:
 * Mantis: None
 * Mentor: 
 * Who is working on this: 
-* What needs to be done: update the grammar and text of the [OCaml manual](https://github.com/ocaml/ocaml-manual) to describe the [abbreviated functor syntax](https://github.com/ocaml/ocaml/commit/9e410c0cfec2dcd9b1cda21050c593da55703e50) (implemented in a recent compiler hacking session).
+* What needs to be done: update the grammar and text of the [OCaml manual](https://github.com/ocaml/ocaml-manual) to describe the [abbreviated functor syntax](https://github.com/ocaml/ocaml/commit/9e410c0cfec2dcd9b1cda21050c593da55703e50) ([see also](https://github.com/ocaml/ocaml/commit/3d1c1adaf392f1c740c8c2015b9d1032ef3226c5)) (implemented in a recent compiler hacking session).
 * Status: 
 
 
