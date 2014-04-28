@@ -31,7 +31,7 @@ Some bugs and features to work on:
 * Status: WIP on branch https://github.com/yallop/ocaml/tree/infix-constructors
 
 ### `exception` in lazy patterns
-Expertise: ★★★☆☆
+* Expertise: ★★★☆☆
 * Time: ★★★☆☆
 * Mantis: None
 * Mentor: Jeremy
