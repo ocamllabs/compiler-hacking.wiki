@@ -30,7 +30,7 @@ Some bugs and features to work on:
 * What needs to be done: add support for user-defined infix constructors like (::+) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
 * Status: WIP on branch https://github.com/yallop/ocaml/tree/infix-constructors
 
-### 'exception' in lazy patterns
+### `exception` in lazy patterns
 Expertise: ★★★☆☆
 * Time: ★★★☆☆
 * Mantis: None
@@ -51,9 +51,7 @@ match g e with
   | _, lazy (exception Invalid_argument _) -> f [] ""
 ```
 There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis/view.php?id=6318).
-
-
-* Status: WIP on branch https://github.com/yallop/ocaml/tree/infix-constructors
+* Status: 
 
 ### Document the "curried" functor syntax
 * Expertise: ★★☆☆☆
