@@ -265,23 +265,6 @@ let f = function
 * Who is working on this: 
 * What needs to be done: It would be useful to have a tool that could extract, list, and describe object files (`.cmo`) within an archive file (`.cma`), in the spirit of [GNU ar](http://sourceware.org/binutils/docs/binutils/ar.html).
 
-### Improve error reporting for functional comparisons
-* Expertise: ★☆☆☆☆
-* Time: ★☆☆☆☆
-* Mantis: [4539](http://caml.inria.fr/mantis/view.php?id=4539)
-* Mentor: ?
-* Who is working on this: [@nbraud](https://github.com/nbraud) proposed a (trivial) patch
-* What needs to be done: We currently have this behaviour:
-```ocaml
-# sin < tan;;
-Exception: Invalid_argument "equal: functional value".
-```
-but we'd like this behaviour
-```
-# sin < tan;;
-Exception: Invalid_argument "compare: functional value".
-```
-
 ### Support explicit polymorphic types in value specifications
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
