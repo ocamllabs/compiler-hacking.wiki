@@ -35,7 +35,7 @@ Some bugs and features to work on:
 * Time: ★★★☆☆
 * Mantis: None
 * Mentor: Jeremy
-* Who is working on this:
+* Who is working on this: Jeremy
 * What needs to be done: The [handler-case](https://github.com/ocamllabs/compiler-hacking/wiki/Things-previously-worked-on#add-handler-case-exception-syntax) construct extends the `match` construct with exception handling:
 ```ocaml
 match g e with
