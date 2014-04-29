@@ -305,6 +305,25 @@ See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302
 * What needs to be done: It seems that buffer already does enough checks to allow it to use `unsafe_blit` instead of `blit`. Check whether this is the case, and then either add a patch to the Mantis issue or a comment explaining why it would not be safe.
 * Status: [pull request submitted](https://github.com/ocaml/ocaml/pull/15)
 
+### Improve error reporting for functional comparisons
+* Expertise: ★☆☆☆☆
+* Time: ★☆☆☆☆
+* Mantis: [4539](http://caml.inria.fr/mantis/view.php?id=4539)
+* Mentor: ?
+* Who is working on this: [@nbraud](https://github.com/nbraud) proposed a (trivial) patch
+* What needs to be done: We currently have this behaviour:
+```ocaml
+# sin < tan;;
+Exception: Invalid_argument "equal: functional value".
+```
+but we'd like this behaviour
+```
+# sin < tan;;
+Exception: Invalid_argument "compare: functional value".
+```
+
+
+
 ### Improve "class should be virtual" message
 * Expertise: ★★☆☆☆
 * Time: ★☆☆☆☆
