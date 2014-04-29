@@ -70,7 +70,7 @@ There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis
 * Time: ★★☆☆☆
 * Mantis: None
 * Mentor: 
-* Who is working on this: 
+* Who is working on this: Jeremy
 * What needs to be done: Add punning for instance variable bindings in the object copying construct.  The syntax
 ```ocaml
 {< x; y >}
