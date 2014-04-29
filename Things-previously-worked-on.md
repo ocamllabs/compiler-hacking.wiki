@@ -295,6 +295,16 @@ See the discussion in [Mantis 3302](http://caml.inria.fr/mantis/view.php?id=3302
 * What needed to be done: Add a "-no-init" option to the toplevel that prevents loading a ".ocamlinit" file.
 * Resolution: A patch was written, submitted, and [merged](https://github.com/ocaml/ocaml/commit/b1c5fa3e5260e8b1d5acb21a93fdcb826627391c) for a "-noinit" option to toploop and opttoploop.
 
+
+### Use `String.unsafe_blit` instead of `String.blit` in `Buffer`
+* Expertise: ★★☆☆☆
+* Time: ★☆☆☆☆
+* Mantis: [3560](http://caml.inria.fr/mantis/view.php?id=3560)
+* Mentor: ?
+* Who is working on this: Philippe https://github.com/ocaml/ocaml/pull/15
+* What needs to be done: It seems that buffer already does enough checks to allow it to use `unsafe_blit` instead of `blit`. Check whether this is the case, and then either add a patch to the Mantis issue or a comment explaining why it would not be safe.
+* Status: [pull request submitted](https://github.com/ocaml/ocaml/pull/15)
+
 ### Improve "class should be virtual" message
 * Expertise: ★★☆☆☆
 * Time: ★☆☆☆☆
