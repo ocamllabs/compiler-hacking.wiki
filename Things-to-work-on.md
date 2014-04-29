@@ -101,6 +101,14 @@ should be equivalent to the expanded form
 * What needs to be done: The manual says that in a function call with multiple arguments all the arguments should be evaluated before the call.  However, sometimes the generated code calls the function before evaluating all the arguments.  The behaviour should be changed to match the manual.  See the [bug report](http://caml.inria.fr/mantis/view.php?id=6136) for details.
 * Status: 
 
+### Add a `class type of` expression
+* Expertise: ★★★★☆
+* Time: ★★★☆☆
+* Mantis: 
+* Mentor: Leo
+* Who is working on this: ??
+* What needs to be done: It would be useful to have a `(class type of foo)` class type expression, similar to the `(module type of Foo)` module type expression. It should take a class expression and return the class type associated with that class. This is especially useful since you cannot give classes and class types the same name.
+
 ### Wrong location for error with polymorphic variant patterns
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
