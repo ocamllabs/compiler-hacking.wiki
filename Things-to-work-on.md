@@ -79,6 +79,15 @@ should be equivalent to the expanded form
 * Status: 
 
 
+### Convert camlp4 extensions to use extension points
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: None
+* Mentor: 
+* Who is working on this: ???
+* What needs to be done: OCaml 4.02 adds support for [extension points](https://github.com/ocaml/ocaml/blob/trunk/experimental/frisch/extension_points.txt) as a partial replacement for camlp4. A number of popular camlp4 extensions (e.g. [pa_macro](http://docs.camlcity.org/docs/godisrc/camlp5-6.07.tgz/camlp5-6.07/ocaml_src/meta/pa_macro.ml)) would be very suitable for reimplementation using extension points. Peter Zotov has written a [guide to writing extension points](http://whitequark.org/blog/2014/04/16/a-guide-to-extension-points-in-ocaml/) which could be a good starting point.
+
+
 ### Support extending existing object types
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
