@@ -105,7 +105,7 @@ Note that this will only work for exact (closed) object types.
 * Mentor: 
 * Who is working on this: 
 * What needs to be done: If a warning marked as an error is emitted in the top-level by a phrase which also triggers a regular error, then the warning-error will instead be raised for the next phrase. For example,
-
+```ocaml
     $ ocaml -w +A -warn-error +A 
             OCaml version 4.02.0+dev5-2014-04-29
 
@@ -119,7 +119,7 @@ Note that this will only work for exact (closed) object types.
 
     # ();;
     Error: Some fatal warnings were triggered (1 occurrences)
-
+```
 * Status: 
 
 
@@ -130,14 +130,14 @@ Note that this will only work for exact (closed) object types.
 * Mentor: Leo
 * Who is working on this: 
 * What needs to be done: Since we use the tuple syntax for n-ary constructors:
-
+```ocaml
     type t = A of int * int
-
+```
 it would make sense to let the user manipulate the argument as a real tuple:
-
+```ocaml
     let f = function A x -> (x : int * int)
     let g (x : int * int) = A x
-
+```
 This requires copying the constructor's fields into a fresh tuple. There is no new syntax required for this change, but the type-checker must be changed to allow a single argument to n-ary constructors. The compilation of pattern matching and expressions must also be changed to support the creation/destruction of the associated tuple.
 * Status: 
 
