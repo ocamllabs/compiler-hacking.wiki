@@ -15,6 +15,18 @@ Some bugs and features to work on:
 * Status: 
 
 
+
+### Improve `-dsource`
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: [6464](http://caml.inria.fr/mantis/view.php?id=6464) and [6469](http://caml.inria.fr/mantis/view.php?id=6469), but there are probably more bugs in `-dsource` than these two examples.
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: 
+* Status: The `-dsource` flag to the compiler prints out the final form of the input source code; it's useful for developing syntax extensions, for example.  The source code produced is not always identical to the input source, but it should be strongly semantically equivalent: compiling it should (probably) give output which is identical to the results of compiling the original source.
+
+Unfortunately, `-dsource` has degenerated over time.  The task here is to find and fix cases where the generated output doesn't match the input source, as with Mantis bugs [6464](http://caml.inria.fr/mantis/view.php?id=6464) and [6469](http://caml.inria.fr/mantis/view.php?id=6469).
+
 ### Punning for object copying
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
