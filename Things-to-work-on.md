@@ -122,20 +122,6 @@ It would be useful to do the same thing with object types:
 Note that this will only work for exact (closed) object types.
 
 
-### Integer range patterns
-* Expertise: ?
-* Time: ?
-* Mantis: None
-* Mentor:
-* Who is working on this: dsheets
-* What needs to be done: add support for `char`-style range for integers (`int`, `int32`, `int64` and `nativeint`)
-```ocaml
-let f = function
-  | 0..100 -> true
-  | _ -> false
-```
-
-
 ### Archive manipulation tool
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
@@ -198,6 +184,20 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Who is working on this: 
 * What needs to be done: The manual says that in a function call with multiple arguments all the arguments should be evaluated before the call.  However, sometimes the generated code calls the function before evaluating all the arguments.  The behaviour should be changed to match the manual.  See the [bug report](http://caml.inria.fr/mantis/view.php?id=6136) for details.
 * Status: 
+
+
+### Integer range patterns
+* Expertise: ?
+* Time: ?
+* Mantis: None
+* Mentor:
+* Who is working on this: dsheets
+* What needs to be done: add support for `char`-style range for integers (`int`, `int32`, `int64` and `nativeint`)
+```ocaml
+let f = function
+  | 0..100 -> true
+  | _ -> false
+```
 
 
 ### Infix constructors
