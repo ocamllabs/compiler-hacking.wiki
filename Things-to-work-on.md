@@ -17,6 +17,22 @@ Some bugs and features to work on:
 * Status: 
 
 
+### Improve performance of record functional update
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: [6217](http://caml.inria.fr/mantis/view.php?id=6217)
+* Mentor: 
+* Who is working on this: ?
+* What needs to be done: OCaml records support a functional update operation, which copies a record while providing new values for some fields:
+
+```ocaml
+{ r with x = 3 }
+```
+
+The form of the generated code depends on the number of fields in the record definition: for small numbers of fields the record is copied fieldwise; where there are more fields the generated code first copies the whole record then updates fields using `caml_modify`.  The task here is to measure the performance of the two approaches to determine the right point at which to switch from one to the other, then update the compiler accordingly.
+
+
+
 ### Support explicit polymorphic types in value specifications
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
