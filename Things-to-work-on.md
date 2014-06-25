@@ -87,13 +87,13 @@ should be equivalent to the expanded form
 * Who is working on this: ???
 * What needs to be done: Polymorphic variant types can be used to build other polymorphic variant types:
 ```ocaml
-  type foo = [ `A of int | `B of float ]
-  type bar = [ foo | `C of string ]
+type foo = [ `A of int | `B of float ]
+type bar = [ foo | `C of string ]
 ```
 It would be useful to do the same thing with object types:
 ```ocaml
-  type foo = < a: int; b: float >
-  type bar = < foo; c: string >
+type foo = < a: int; b: float >
+type bar = < foo; c: string >
 ```
 Note that this will only work for exact (closed) object types.
 
@@ -106,19 +106,19 @@ Note that this will only work for exact (closed) object types.
 * Who is working on this: 
 * What needs to be done: If a warning marked as an error is emitted in the top-level by a phrase which also triggers a regular error, then the warning-error will instead be raised for the next phrase. For example,
 ```ocaml
-    $ ocaml -w +A -warn-error +A 
-            OCaml version 4.02.0+dev5-2014-04-29
+$ ocaml -w +A -warn-error +A 
+        OCaml version 4.02.0+dev5-2014-04-29
 
-    # class c = object   method x = 1   end;;
-    class c : object method x : int end
+# class c = object   method x = 1   end;;
+class c : object method x : int end
 
-    # class e = object inherit c  method x = 3 method f = 1 + "x" end;;
-    Warning 7: the method x is overridden.
-    Error: This expression has type string but an expression was expected of type
-             int
+# class e = object inherit c  method x = 3 method f = 1 + "x" end;;
+Warning 7: the method x is overridden.
+Error: This expression has type string but an expression was expected of type
+         int
 
-    # ();;
-    Error: Some fatal warnings were triggered (1 occurrences)
+# ();;
+Error: Some fatal warnings were triggered (1 occurrences)
 ```
 * Status: 
 
@@ -131,12 +131,12 @@ Note that this will only work for exact (closed) object types.
 * Who is working on this: 
 * What needs to be done: Since we use the tuple syntax for n-ary constructors:
 ```ocaml
-    type t = A of int * int
+type t = A of int * int
 ```
 it would make sense to let the user manipulate the argument as a real tuple:
 ```ocaml
-    let f = function A x -> (x : int * int)
-    let g (x : int * int) = A x
+let f = function A x -> (x : int * int)
+let g (x : int * int) = A x
 ```
 This requires copying the constructor's fields into a fresh tuple. There is no new syntax required for this change, but the type-checker must be changed to allow a single argument to n-ary constructors. The compilation of pattern matching and expressions must also be changed to support the creation/destruction of the associated tuple.
 * Status: 
