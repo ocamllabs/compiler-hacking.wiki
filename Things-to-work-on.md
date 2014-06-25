@@ -1,21 +1,5 @@
 See [[ Getting started ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
 
-## Junior Jobs
-
-The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of tasks that are resolvable by people unfamiliar with OCaml internals.  These are listed under the tag [`junior job`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=1&sortby=last_updated&dir=DESC&highlight_changed=24&hide_status_id=90&tag_string=junior_job).
-
-## Large projects
-
-Here's a list of larger compiler-related projects, some of which we're actively working on at OCaml Labs.  We've outlined what needs to be done, and welcome contributions.
-
-### [[ Add a "with" syntax for patterns ]]
-### [[ Multicore OCaml ]]
-### [[ Value specifications in structures ]]
-<!-- ### [[ Macros for OCaml | Macros ]] -->
-<!-- ### [[ Stackless OCaml ]] -->
-<!-- ### [[ Support for immutable and UTF-8 strings | Strings ]] -->
-### [[ Document the compiler | Compiler documentation ]]
-
 ## Bugs & Features
 
 Some bugs and features to work on:
@@ -300,3 +284,19 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
+
+## Junior Jobs
+
+The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of tasks that are resolvable by people unfamiliar with OCaml internals.  These are listed under the tag [`junior job`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=1&sortby=last_updated&dir=DESC&highlight_changed=24&hide_status_id=90&tag_string=junior_job).
+
+## Large projects
+
+Here's a list of larger compiler-related projects, some of which we're actively working on at OCaml Labs.  We've outlined what needs to be done, and welcome contributions.
+
+### [[ Add a "with" syntax for patterns ]]
+### [[ Multicore OCaml ]]
+### [[ Value specifications in structures ]]
+<!-- ### [[ Macros for OCaml | Macros ]] -->
+<!-- ### [[ Stackless OCaml ]] -->
+<!-- ### [[ Support for immutable and UTF-8 strings | Strings ]] -->
+### [[ Document the compiler | Compiler documentation ]]
