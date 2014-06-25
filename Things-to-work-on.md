@@ -5,40 +5,6 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 Some bugs and features to work on:
 
 
-### Infix constructors
-* Expertise: ★★☆☆☆
-* Time: ★★★☆☆
-* Mantis: None
-* Mentor: Leo
-* Who is working on this: Mike McClurg, Jeremy
-* What needs to be done: add support for user-defined infix constructors like (::+) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
-* Status: WIP on branch https://github.com/yallop/ocaml/tree/infix-constructors
-
-
-### `exception` in lazy patterns
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: [6423](http://caml.inria.fr/mantis/view.php?id=6423)
-* Mentor: Jeremy
-* Who is working on this: Jeremy
-* What needs to be done: The [handler-case](https://github.com/ocamllabs/compiler-hacking/wiki/Things-previously-worked-on#add-handler-case-exception-syntax) construct extends the `match` construct with exception handling:
-```ocaml
-match g e with
-  | (x, Some y) -> f x y
-  | (x, None) -> f x ""
-  | exception Invalid_argument _ -> f [] ""
-```
-We could extend `lazy` patterns in a similar way:
-```ocaml
-match g e with
-  | x, lazy (Some y) -> f x y
-  | x, lazy None -> f x ""
-  | _, lazy (exception Invalid_argument _) -> f [] ""
-```
-There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis/view.php?id=6318).
-* Status: 
-
-
 ### Document the "curried" functor syntax
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
@@ -249,6 +215,40 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
+
+
+### Infix constructors
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: None
+* Mentor: Leo
+* Who is working on this: Mike McClurg, Jeremy
+* What needs to be done: add support for user-defined infix constructors like (::+) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
+* Status: WIP on branch https://github.com/yallop/ocaml/tree/infix-constructors
+
+
+### `exception` in lazy patterns
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: [6423](http://caml.inria.fr/mantis/view.php?id=6423)
+* Mentor: Jeremy
+* Who is working on this: Jeremy
+* What needs to be done: The [handler-case](https://github.com/ocamllabs/compiler-hacking/wiki/Things-previously-worked-on#add-handler-case-exception-syntax) construct extends the `match` construct with exception handling:
+```ocaml
+match g e with
+  | (x, Some y) -> f x y
+  | (x, None) -> f x ""
+  | exception Invalid_argument _ -> f [] ""
+```
+We could extend `lazy` patterns in a similar way:
+```ocaml
+match g e with
+  | x, lazy (Some y) -> f x y
+  | x, lazy None -> f x ""
+  | _, lazy (exception Invalid_argument _) -> f [] ""
+```
+There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis/view.php?id=6318).
+* Status: 
 
 
 ## Junior Jobs
