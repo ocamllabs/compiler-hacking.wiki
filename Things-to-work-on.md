@@ -32,7 +32,7 @@ Some bugs and features to work on:
 * Time: ★★☆☆☆
 * Mantis: None
 * Mentor: 
-* Who is working on this: Jeremy
+* Who is working on this: 
 * What needs to be done: Add punning for instance variable bindings in the object copying construct.  The syntax
 ```ocaml
 {< x; y >}
