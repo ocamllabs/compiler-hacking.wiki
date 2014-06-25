@@ -74,35 +74,6 @@ should be equivalent to the expanded form
 * Status: Stephen added a list of the remaining name clashes to the mantis issue, and added a patch to stop `marshall_flags` from being exported.
 
 
-### Give location information for warnings in ocamldoc
-* Expertise: ★☆☆☆☆
-* Time: ★★★☆☆
-* Mantis: [5901](http://caml.inria.fr/mantis/view.php?id=5901) 
-* Mentor: ???
-* Who is working on this: ???
-* What needs to be done: Currently ocamldoc reports warnings for problems such as unresolved cross-references, but does not report the location in the source where the problem occurred:
-```
-$ cat w.ml
-(** the function {!bar} is called by {!foo} *)
-let bar x = x + 1
-
-(** the function {!foo} calls {!bear} *)
-let foo x = bar x
-$ ocamldoc w.ml
-Warning: Element bear not found
-```
-The ocamldoc code needs to be updated to propagate location information and include it in warning messages.
-
-
-### OCamldoc error location format improvements
-* Expertise: ★☆☆☆☆
-* Time: ★★☆☆☆
-* Mantis: [4518](http://caml.inria.fr/mantis/view.php?id=4518)
-* Mentor: Daniel Buenzli
-* Who is working on this: ???
-* What needs to be done: The format in which ocamldoc reports error locations is inconvenient for tools such as Emacs, which parse error messages and navigate to the reported source location.  See the [Mantis bug](http://caml.inria.fr/mantis/view.php?id=4518) for more details.
-
-
 ### Support extending existing object types
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
@@ -184,6 +155,34 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Who is working on this: 
 * What needs to be done: The manual says that in a function call with multiple arguments all the arguments should be evaluated before the call.  However, sometimes the generated code calls the function before evaluating all the arguments.  The behaviour should be changed to match the manual.  See the [bug report](http://caml.inria.fr/mantis/view.php?id=6136) for details.
 * Status: 
+
+### Give location information for warnings in ocamldoc
+* Expertise: ★☆☆☆☆
+* Time: ★★★☆☆
+* Mantis: [5901](http://caml.inria.fr/mantis/view.php?id=5901) 
+* Mentor: ???
+* Who is working on this: ???
+* What needs to be done: Currently ocamldoc reports warnings for problems such as unresolved cross-references, but does not report the location in the source where the problem occurred:
+```
+$ cat w.ml
+(** the function {!bar} is called by {!foo} *)
+let bar x = x + 1
+
+(** the function {!foo} calls {!bear} *)
+let foo x = bar x
+$ ocamldoc w.ml
+Warning: Element bear not found
+```
+The ocamldoc code needs to be updated to propagate location information and include it in warning messages.
+
+
+### OCamldoc error location format improvements
+* Expertise: ★☆☆☆☆
+* Time: ★★☆☆☆
+* Mantis: [4518](http://caml.inria.fr/mantis/view.php?id=4518)
+* Mentor: Daniel Buenzli
+* Who is working on this: ???
+* What needs to be done: The format in which ocamldoc reports error locations is inconvenient for tools such as Emacs, which parse error messages and navigate to the reported source location.  See the [Mantis bug](http://caml.inria.fr/mantis/view.php?id=4518) for more details.
 
 
 ### Integer range patterns
