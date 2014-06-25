@@ -5,17 +5,6 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 Some bugs and features to work on:
 
 
-### Document the "curried" functor syntax
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* Mantis: None
-* Mentor: 
-* Who is working on this: 
-* What needs to be done: update the grammar and text of the [OCaml manual](https://github.com/ocaml/ocaml-manual) to describe the [abbreviated functor syntax](https://github.com/ocaml/ocaml/commit/9e410c0cfec2dcd9b1cda21050c593da55703e50) ([see also](https://github.com/ocaml/ocaml/commit/3d1c1adaf392f1c740c8c2015b9d1032ef3226c5)) (implemented in a recent compiler hacking session).
-* Status: 
-
-
-
 ### Improve `-dsource`
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
@@ -26,6 +15,34 @@ Some bugs and features to work on:
 
   Unfortunately, `-dsource` has degenerated over time.  The task here is to find and fix cases where the generated output doesn't match the input source, as with Mantis bugs [6464](http://caml.inria.fr/mantis/view.php?id=6464) and [6469](http://caml.inria.fr/mantis/view.php?id=6469).
 * Status: 
+
+
+### Support explicit polymorphic types in value specifications
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: None
+* Mentor: Leo
+* Who is working on this: ?
+* What needs to be done: Add support for the following syntax
+```ocaml
+val id: 'a . 'a -> 'a
+```
+which would mean the same as:
+```ocaml
+val id: 'a -> 'a
+```
+This should also be the default way to print out value specifications. This proposal should help users to appreciate the difference between the (universally quantified) type variables in value specifications and the (unification) type variables in regular type annotations (e.g. `(add : 'a -> 'a)`).
+
+
+### Document the "curried" functor syntax
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: None
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: update the grammar and text of the [OCaml manual](https://github.com/ocaml/ocaml-manual) to describe the [abbreviated functor syntax](https://github.com/ocaml/ocaml/commit/9e410c0cfec2dcd9b1cda21050c593da55703e50) ([see also](https://github.com/ocaml/ocaml/commit/3d1c1adaf392f1c740c8c2015b9d1032ef3226c5)) (implemented in a recent compiler hacking session).
+* Status: 
+
 
 ### Punning for object copying
 * Expertise: ★★☆☆☆
@@ -42,6 +59,25 @@ should be equivalent to the expanded form
 {< x = x; y = y >}
 ```
 * Status: 
+
+
+### Support extending existing object types
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: None
+* Mentor: Leo
+* Who is working on this: ???
+* What needs to be done: Polymorphic variant types can be used to build other polymorphic variant types:
+```ocaml
+  type foo = [ `A of int | `B of float ]
+  type bar = [ foo | `C of string ]
+```
+It would be useful to do the same thing with object types:
+```ocaml
+  type foo = < a: int; b: float >
+  type bar = < foo; c: string >
+```
+Note that this will only work for exact (closed) object types.
 
 
 ### Document new Printexc values
@@ -74,25 +110,6 @@ should be equivalent to the expanded form
 * Status: Stephen added a list of the remaining name clashes to the mantis issue, and added a patch to stop `marshall_flags` from being exported.
 
 
-### Support extending existing object types
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: None
-* Mentor: Leo
-* Who is working on this: ???
-* What needs to be done: Polymorphic variant types can be used to build other polymorphic variant types:
-```ocaml
-  type foo = [ `A of int | `B of float ]
-  type bar = [ foo | `C of string ]
-```
-It would be useful to do the same thing with object types:
-```ocaml
-  type foo = < a: int; b: float >
-  type bar = < foo; c: string >
-```
-Note that this will only work for exact (closed) object types.
-
-
 ### Archive manipulation tool
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
@@ -100,23 +117,6 @@ Note that this will only work for exact (closed) object types.
 * Mentor: ?
 * Who is working on this: 
 * What needs to be done: It would be useful to have a tool that could extract, list, and describe object files (`.cmo`) within an archive file (`.cma`), in the spirit of [GNU ar](http://sourceware.org/binutils/docs/binutils/ar.html).
-
-
-### Support explicit polymorphic types in value specifications
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: None
-* Mentor: Leo
-* Who is working on this: ?
-* What needs to be done: Add support for the following syntax
-```ocaml
-val id: 'a . 'a -> 'a
-```
-which would mean the same as:
-```ocaml
-val id: 'a -> 'a
-```
-This should also be the default way to print out value specifications. This proposal should help users to appreciate the difference between the (universally quantified) type variables in value specifications and the (unification) type variables in regular type annotations (e.g. `(add : 'a -> 'a)`).
 
 
 ### Fix the function reported in the Invalid_argument exception in the Array module
