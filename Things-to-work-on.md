@@ -98,6 +98,25 @@ It would be useful to do the same thing with object types:
 Note that this will only work for exact (closed) object types.
 
 
+### Make the argument of n-ary constructors behave as a tuple
+* Expertise: ★★★★☆
+* Time: ★★★★☆
+* Mantis: [6455](http://caml.inria.fr/mantis/view.php?id=6455)
+* Mentor: Leo
+* Who is working on this: 
+* What needs to be done: Since we use the tuple syntax for n-ary constructors:
+
+    type t = A of int * int
+
+it would make sense to let the user manipulate the argument as a real tuple:
+
+    let f = function A x -> (x : int * int)
+    let g (x : int * int) = A x
+
+This requires copying the constructor's fields into a fresh tuple. There is no new syntax required for this change, but the type-checker must be changed to allow a single argument to n-ary constructors. The compilation of pattern matching and expressions must also be changed to support the creation/destruction of the associated tuple.
+* Status: 
+
+
 ### Document new Printexc values
 * Expertise: ★☆☆☆☆
 * Time: ★★☆☆☆
