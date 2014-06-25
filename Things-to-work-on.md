@@ -43,16 +43,6 @@ should be equivalent to the expanded form
 * Status: 
 
 
-### Fix evaluation order for function arguments
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: [6316](http://caml.inria.fr/mantis/view.php?id=6136)
-* Mentor: 
-* Who is working on this: 
-* What needs to be done: The manual says that in a function call with multiple arguments all the arguments should be evaluated before the call.  However, sometimes the generated code calls the function before evaluating all the arguments.  The behaviour should be changed to match the manual.  See the [bug report](http://caml.inria.fr/mantis/view.php?id=6136) for details.
-* Status: 
-
-
 ### Add a `class type of` expression
 * Expertise: ★★★★☆
 * Time: ★★★☆☆
@@ -70,35 +60,6 @@ should be equivalent to the expanded form
 * Who is working on this: ???
 * What needs to be done: Check all external names have a "caml_" prefix and add C macros for backwards compatibility.
 * Status: Stephen added a list of the remaining name clashes to the mantis issue, and added a patch to stop `marshall_flags` from being exported.
-
-
-### Signatured open command ###
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: None
-* Mentor: Leo
-* Who is working on this: Stephen
-* What needs to be done: Add a version of `open` which accepts a path and a signature, and only adds the members of the module that are in the signature into the environement.
-```ocaml
-module type S = sig val x : int end
-
-module M = struct let x = 3 let y = 4 end
-
-open (M : S)
-
-(* Only M.x has been added to the environment as x *)
-```
-* Status: There is a patch ([signatured-open](https://github.com/lpw25/ocaml/tree/signatured-open)) that allows the above code. However, it does not yet take account of changes in the ordering of module items, so code such as
-```ocaml
-module type S = sig val y : int val x : int end
-
-module M = struct let x = 3 let y = 4 end
-
-open (M : S)
-
-let z = x - y
-```
-is not handled correctly (and can result in a segmentation fault).
 
 
 ### Give location information for warnings in ocamldoc
@@ -217,6 +178,16 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
 
 
+### Fix evaluation order for function arguments
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: [6316](http://caml.inria.fr/mantis/view.php?id=6136)
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: The manual says that in a function call with multiple arguments all the arguments should be evaluated before the call.  However, sometimes the generated code calls the function before evaluating all the arguments.  The behaviour should be changed to match the manual.  See the [bug report](http://caml.inria.fr/mantis/view.php?id=6136) for details.
+* Status: 
+
+
 ### Infix constructors
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
@@ -249,6 +220,35 @@ match g e with
 ```
 There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis/view.php?id=6318).
 * Status: 
+
+
+### Signatured open command ###
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: None
+* Mentor: Leo
+* Who is working on this: Stephen
+* What needs to be done: Add a version of `open` which accepts a path and a signature, and only adds the members of the module that are in the signature into the environement.
+```ocaml
+module type S = sig val x : int end
+
+module M = struct let x = 3 let y = 4 end
+
+open (M : S)
+
+(* Only M.x has been added to the environment as x *)
+```
+* Status: There is a patch ([signatured-open](https://github.com/lpw25/ocaml/tree/signatured-open)) that allows the above code. However, it does not yet take account of changes in the ordering of module items, so code such as
+```ocaml
+module type S = sig val y : int val x : int end
+
+module M = struct let x = 3 let y = 4 end
+
+open (M : S)
+
+let z = x - y
+```
+is not handled correctly (and can result in a segmentation fault).
 
 
 ## Junior Jobs
