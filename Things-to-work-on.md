@@ -247,15 +247,6 @@ let f = function
   | _ -> false
 ```
 
-### Document `Char.unsafe_chr`
-* Expertise: ★☆☆☆☆
-* Time: ★☆☆☆☆
-* Mantis: [6141](http://caml.inria.fr/mantis/view.php?id=6141)
-* Mentor: ?
-* Who is working on this:  Philippe.
-* Note: there's already a patch in [mantis](http://caml.inria.fr/mantis/view.php?id=6141#c10769)
-* What needs to be done: The `Char` module has two functions for converting integers to characters: [chr](https://github.com/ocaml/ocaml/blob/trunk/stdlib/char.mli#L19-22), which checks that the integer is in range, and [unsafe_chr](https://github.com/ocaml/ocaml/blob/trunk/stdlib/char.mli#L48), which doesn't check.  `unsafe_chr` is currently undocumented, but is useful in speed-critical code, and should be documented.
-
 
 ### Archive manipulation tool
 * Expertise: ★★☆☆☆
@@ -309,7 +300,3 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
-
-##Learn OCaml in Y minutes
-
-[Learn X in Y minutes](http://learnxinyminutes.com/) gives hands on guides to many programming languages. OCaml is not one of them but it's just [a pull request away](https://github.com/adambard/learnxinyminutes-docs)!
