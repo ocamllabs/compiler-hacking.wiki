@@ -105,19 +105,21 @@ Note that this will only work for exact (closed) object types.
 * Mentor: 
 * Who is working on this: 
 * What needs to be done: If a warning marked as an error is emitted in the top-level by a phrase which also triggers a regular error, then the warning-error will instead be raised for the next phrase. For example,
+
     $ ocaml -w +A -warn-error +A 
             OCaml version 4.02.0+dev5-2014-04-29
 
-    &#35 class c = object   method x = 1   end;;
+    # class c = object   method x = 1   end;;
     class c : object method x : int end
 
-    &#35 class e = object inherit c  method x = 3 method f = 1 + "x" end;;
+    # class e = object inherit c  method x = 3 method f = 1 + "x" end;;
     Warning 7: the method x is overridden.
     Error: This expression has type string but an expression was expected of type
              int
 
-    &#35 ();;
+    # ();;
     Error: Some fatal warnings were triggered (1 occurrences)
+
 * Status: 
 
 
