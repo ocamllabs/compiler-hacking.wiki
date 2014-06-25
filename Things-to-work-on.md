@@ -108,15 +108,15 @@ Note that this will only work for exact (closed) object types.
     $ ocaml -w +A -warn-error +A 
             OCaml version 4.02.0+dev5-2014-04-29
 
-    # class c = object   method x = 1   end;;
+    &#35 class c = object   method x = 1   end;;
     class c : object method x : int end
 
-    # class e = object inherit c  method x = 3 method f = 1 + "x" end;;
+    &#35 class e = object inherit c  method x = 3 method f = 1 + "x" end;;
     Warning 7: the method x is overridden.
     Error: This expression has type string but an expression was expected of type
              int
 
-    # ();;
+    &#35 ();;
     Error: Some fatal warnings were triggered (1 occurrences)
 * Status: 
 
