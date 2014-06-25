@@ -14,6 +14,7 @@ Some bugs and features to work on:
 * What needs to be done: add support for user-defined infix constructors like (::+) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
 * Status: WIP on branch https://github.com/yallop/ocaml/tree/infix-constructors
 
+
 ### `exception` in lazy patterns
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
@@ -37,6 +38,7 @@ match g e with
 There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis/view.php?id=6318).
 * Status: 
 
+
 ### Document the "curried" functor syntax
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
@@ -45,8 +47,6 @@ There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis
 * Who is working on this: 
 * What needs to be done: update the grammar and text of the [OCaml manual](https://github.com/ocaml/ocaml-manual) to describe the [abbreviated functor syntax](https://github.com/ocaml/ocaml/commit/9e410c0cfec2dcd9b1cda21050c593da55703e50) ([see also](https://github.com/ocaml/ocaml/commit/3d1c1adaf392f1c740c8c2015b9d1032ef3226c5)) (implemented in a recent compiler hacking session).
 * Status: 
-
-
 
 
 ### Punning for object copying
@@ -76,6 +76,7 @@ should be equivalent to the expanded form
 `Printexc.get_raw_backtrace` in particular is new but is not marked as such in the ocamldoc at http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printexc.html.
 * Status: 
 
+
 ### Fix evaluation order for function arguments
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
@@ -85,6 +86,7 @@ should be equivalent to the expanded form
 * What needs to be done: The manual says that in a function call with multiple arguments all the arguments should be evaluated before the call.  However, sometimes the generated code calls the function before evaluating all the arguments.  The behaviour should be changed to match the manual.  See the [bug report](http://caml.inria.fr/mantis/view.php?id=6136) for details.
 * Status: 
 
+
 ### Add a `class type of` expression
 * Expertise: ★★★★☆
 * Time: ★★★☆☆
@@ -93,45 +95,6 @@ should be equivalent to the expanded form
 * Who is working on this: ??
 * What needs to be done: It would be useful to have a `(class type of foo)` class type expression, similar to the `(module type of Foo)` module type expression. It should take a class expression and return the class type associated with that class. This is especially useful since you cannot give classes and class types the same name.
 
-### Wrong location for error with polymorphic variant patterns
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* Mantis: [6330](http://caml.inria.fr/mantis/view.php?id=6330)
-* Mentor: Leo
-* Who is working on this: ??
-* What needs to be done: The following error should really be located at the second case:
-````ocaml
-# let f (x: [< `Foo of int | `Bar of float]) =
-    match x with
-     `Foo x -> x
-   | `Baz -> 1
-   | _ -> 0;;
-Characters 65-71:
-     `Foo x -> x
-     ^^^^^^
- Error: This pattern matches values of type [> `Baz | `Foo of 'a ]
-        but a pattern was expected which matches values of type
-        [< `Bar of float | `Foo of int ]
-        The second variant type does not allow tag(s) `Baz
-````
-
-### `is_fixed_type` does not take account of nested aliases ###
-* Expertise: ★☆☆☆☆
-* Time: ★☆☆☆☆
-* Mantis: [6331](http://caml.inria.fr/mantis/view.php?id=6331)
-* Mentor: ???
-* Who is working on this: ???
-* What needs to be done: The `is_fixed_type` function in [typedecl.ml](http://github.com/ocaml/ocaml/blob/trunk/typing/typedecl.ml) does not take account of nested
-  aliases. For example,
-````ocaml
-     # type t = private < x : int > as 'a;;
-     Characters 5-34:
-       type t = private < x : int > as 'a;;
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     Error: This fixed type has no row variable
-     # type t = private (< x : int > as 'a) as 'b;;
-     type t = private < x : int >
-````
 
 ### Name clashes ###
 * Expertise: ★★☆☆☆
@@ -141,7 +104,6 @@ Characters 65-71:
 * Who is working on this: ???
 * What needs to be done: Check all external names have a "caml_" prefix and add C macros for backwards compatibility.
 * Status: Stephen added a list of the remaining name clashes to the mantis issue, and added a patch to stop `marshall_flags` from being exported.
-
 
 
 ### Signatured open command ###
@@ -172,6 +134,7 @@ let z = x - y
 ```
 is not handled correctly (and can result in a segmentation fault).
 
+
 ### Give location information for warnings in ocamldoc
 * Expertise: ★☆☆☆☆
 * Time: ★★★☆☆
@@ -200,6 +163,7 @@ The ocamldoc code needs to be updated to propagate location information and incl
 * Who is working on this: ???
 * What needs to be done: The format in which ocamldoc reports error locations is inconvenient for tools such as Emacs, which parse error messages and navigate to the reported source location.  See the [Mantis bug](http://caml.inria.fr/mantis/view.php?id=4518) for more details.
 
+
 ### Support extending existing object types
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
@@ -217,6 +181,7 @@ It would be useful to do the same thing with object types:
   type bar = < foo; c: string >
 ```
 Note that this will only work for exact (closed) object types.
+
 
 ### Integer range patterns
 * Expertise: ?
@@ -240,6 +205,7 @@ let f = function
 * Who is working on this: 
 * What needs to be done: It would be useful to have a tool that could extract, list, and describe object files (`.cmo`) within an archive file (`.cma`), in the spirit of [GNU ar](http://sourceware.org/binutils/docs/binutils/ar.html).
 
+
 ### Support explicit polymorphic types in value specifications
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
@@ -257,8 +223,6 @@ val id: 'a -> 'a
 This should also be the default way to print out value specifications. This proposal should help users to appreciate the difference between the (universally quantified) type variables in value specifications and the (unification) type variables in regular type annotations (e.g. `(add : 'a -> 'a)`).
 
 
-
-
 ### Fix the function reported in the Invalid_argument exception in the Array module
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
@@ -267,6 +231,7 @@ This should also be the default way to print out value specifications. This prop
 * Who is working on this: ???
 * What needs to be done:  various functions in the Array module report ```Invalid_argument "Array.make"``` when the arguments are invalid.  Instead they should report the function that was actually called by the user.  Files: [array.c](https://github.com/ocaml/ocaml/blob/trunk/byterun/array.c), [array.ml](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.ml), [array.mli](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.mli)
 This may involve factoring out the tests for negative array sizes etc. that currently appear in several places in the OCaml and C code.
+
 
 ### Improve time printing and parsing functions ###
 * Expertise: ★★★★☆
@@ -285,18 +250,16 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Who is working on this: ???
 * What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
 
+
 ## Junior Jobs
 
 The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of tasks that are resolvable by people unfamiliar with OCaml internals.  These are listed under the tag [`junior job`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=1&sortby=last_updated&dir=DESC&highlight_changed=24&hide_status_id=90&tag_string=junior_job).
 
+
 ## Large projects
 
-Here's a list of larger compiler-related projects, some of which we're actively working on at OCaml Labs.  We've outlined what needs to be done, and welcome contributions.
+Here's a list of larger compiler-related projects.  We've outlined what needs to be done, and welcome contributions.
 
 ### [[ Add a "with" syntax for patterns ]]
-### [[ Multicore OCaml ]]
 ### [[ Value specifications in structures ]]
-<!-- ### [[ Macros for OCaml | Macros ]] -->
-<!-- ### [[ Stackless OCaml ]] -->
-<!-- ### [[ Support for immutable and UTF-8 strings | Strings ]] -->
 ### [[ Document the compiler | Compiler documentation ]]
