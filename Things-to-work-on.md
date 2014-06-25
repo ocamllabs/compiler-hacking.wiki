@@ -98,6 +98,29 @@ It would be useful to do the same thing with object types:
 Note that this will only work for exact (closed) object types.
 
 
+### Warnings-as-errors not properly flushed in the toplevel
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: [6396](http://caml.inria.fr/mantis/view.php?id=6396)
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: If a warning marked as an error is emitted in the top-level by a phrase which also triggers a regular error, then the warning-error will instead be raised for the next phrase. For example,
+    $ ocaml -w +A -warn-error +A 
+            OCaml version 4.02.0+dev5-2014-04-29
+
+    # class c = object   method x = 1   end;;
+    class c : object method x : int end
+
+    # class e = object inherit c  method x = 3 method f = 1 + "x" end;;
+    Warning 7: the method x is overridden.
+    Error: This expression has type string but an expression was expected of type
+             int
+
+    # ();;
+    Error: Some fatal warnings were triggered (1 occurrences)
+* Status: 
+
+
 ### Make the argument of n-ary constructors behave as a tuple
 * Expertise: ★★★★☆
 * Time: ★★★★☆
