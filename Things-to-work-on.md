@@ -4,6 +4,42 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 
 Some bugs and features to work on:
 
+<a name="tailcall"></a>
+### Add support for `[@tailcall]` annotations
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: 
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: It's easy at present to inadvertently turn tail calls into calls that consume stack space, leading to runtime errors when the previously tail recursive code runs out of stack.  For example, changing 
+
+   ```ocaml
+   let rec foldl op acc = function
+      [] -> acc
+    | x :: xs -> foldl op (op x acc) xs
+   ```
+   to add an exception handler
+
+   ```ocaml
+   let rec foldl op acc = function
+      [] -> acc
+    | x :: xs -> try foldl op (op x acc) xs with Not_found -> assert false
+   ```
+   changes the function so that it's no longer tail recursive.
+
+   Proposal: add support for an annotation `[@tailcall]` that causes the compiler to emit a warning when added to a non-tail call.  For example, annotating the recursive call to `foldl` in the second implementation will result in a warning, because the call is not a tail call:
+   ```ocaml
+   let rec foldl op acc = function
+      [] -> acc
+    | x :: xs -> try foldl op (op x acc) xs [@tailcall] with Not_found -> assert false
+   ```
+   The suggested implementation technique is to propagate the annotation through the compiler until the point at which the tail call is detected (e.g. when `APPTERM` rather than `APPLY` is emitted).
+* Status: 
+
+
+
+
+
 
 ### Improve `-dsource`
 * Expertise: ★★☆☆☆
