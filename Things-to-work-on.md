@@ -25,15 +25,45 @@ Some bugs and features to work on:
       [] -> acc
     | x :: xs -> try foldl op (op x acc) xs with Not_found -> assert false
    ```
+
    changes the function so that it's no longer tail recursive.
 
    Proposal: add support for an annotation `[@tailcall]` that causes the compiler to emit a warning when added to a non-tail call.  For example, annotating the recursive call to `foldl` in the second implementation will result in a warning, because the call is not a tail call:
+
    ```ocaml
    let rec foldl op acc = function
       [] -> acc
     | x :: xs -> try foldl op (op x acc) xs [@tailcall] with Not_found -> assert false
    ```
    The suggested implementation technique is to propagate the annotation through the compiler until the point at which the tail call is detected (e.g. when `APPTERM` rather than `APPLY` is emitted).
+* Status: 
+
+
+<a name="tailrec"></a>
+### Add support for `[@tailrec]` annotations
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: 
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: The proposed [`[@tailcall]`](#tailcall) annotation makes it possible to ensure that individual calls are in tail position.  However, it's often more convenient to annotation function bindings (e.g. `let rec` groups) rather than individual calls.  For example, we might annotate `foldl` as follows:  
+
+   ```ocaml
+   let rec foldl [@tailrec] = fun op acc -> function
+      [] -> acc
+    | x :: xs -> try foldl op (op x acc) xs with Not_found -> assert false
+   ```
+
+   or perhaps
+
+   ```ocaml
+   let rec foldl = fun op acc -> function
+      [] -> acc
+    | x :: xs -> try foldl op (op x acc) xs with Not_found -> assert false
+   [@@tailrec]
+   ```
+
+   The suggested approach is to implement `[@tailrec]` in terms of `[@tailcall]`.
 * Status: 
 
 
