@@ -87,6 +87,21 @@ It'd be useful to be able to call the specialized functions directly, as `String
 
 
 
+### Don't ignore the `-o` option for C files
+* Expertise: ★☆☆☆☆
+* Time: ★★☆☆☆
+* Mantis: [6475](http://caml.inria.fr/mantis/view.php?id=6475)
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: Currently `ocamlc` ignores the `-o` option for C files.  For example, the following command creates `code.o` in the current directory, not the `build` directory.
+
+```bash
+ocamlc -c -o build/code.o src/code.c
+```
+
+The task is to take `-o` into account when compiling C.
+
+
 ### Insert debug info for %revapply and %apply primitives
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
