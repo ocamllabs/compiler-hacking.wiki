@@ -86,6 +86,17 @@ let eq_poly x y = x = y
 It'd be useful to be able to call the specialized functions directly, as `String.equal`, `Int32.equal` (or perhaps `String.==`, `Int32.==`), etc., rather than relying on optimizations.  The task is to expose the specialized functions in the appropriate modules.  (Where there's no suitable module, as for `int`, the functions could go in [`Pervasives`](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Pervasives.html)).
 
 
+
+### Insert debug info for %revapply and %apply primitives
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: [6258](http://caml.inria.fr/mantis/view.php?id=6258)
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: No debug information is inserted for used in backtraces for %revapply and %apply primitives.
+
+
+
 ### Improve `-dsource`
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
