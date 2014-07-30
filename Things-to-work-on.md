@@ -335,17 +335,6 @@ let f = function
   | _ -> false
 ```
 
-
-### Infix constructors
-* Expertise: ★★☆☆☆
-* Time: ★★★☆☆
-* Mantis: None
-* Mentor: Leo
-* Who is working on this: Mike McClurg, Jeremy
-* What needs to be done: add support for user-defined infix constructors like (::+) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
-* Status: WIP on branch https://github.com/yallop/ocaml/tree/infix-constructors
-
-
 ### `exception` in lazy patterns
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
