@@ -337,3 +337,13 @@ Error: This class should be virtual.
        The following methods are undefined : foo
 ```
 * Resolution: A patch was written and a Mantis issue created for it, and the patch was [merged](https://github.com/ocaml/ocaml/commit/9a4a94436389aebb4265b02f6abe49cb92baffab).
+
+
+### Infix constructors
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: None
+* Mentor: Leo
+* Who is working on this: Mike McClurg, Jeremy
+* What needs to be done: add support for user-defined infix constructors like (::+) or (::>). This mostly needs some small changes in the lexer and parser, as well as some simple changes to the top-level's value printer.
+* Resolution: @drup has submitted a [pull request](https://github.com/ocaml/ocaml/pull/76)
