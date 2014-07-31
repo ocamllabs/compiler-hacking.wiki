@@ -69,22 +69,6 @@ Some bugs and features to work on:
 
 
 
-### Add per-type equals functions
-* Expertise: ★☆☆☆☆
-* Time: ★☆☆☆☆
-* Mantis: [6494](http://caml.inria.fr/mantis/view.php?id=6494)
-* Mentor: 
-* Who is working on this: 
-* What needs to be done: When the type is known, OCaml specializes calls to the equality function to type-specific versions.  Examine the output of the following code, and you'll see that the three calls to the equality function are translated into calls to `caml_string_equal`, `Int32.==` and `caml_equal` respectively.
-
-```ocaml
-let eq_string (x : string) (y : string) = x = y
-let eq_int32 (x : int32) (y : int32) = x = y
-let eq_poly x y = x = y
-```
-
-It'd be useful to be able to call the specialized functions directly, as `String.equal`, `Int32.equal` (or perhaps `String.==`, `Int32.==`), etc., rather than relying on optimizations.  The task is to expose the specialized functions in the appropriate modules.  (Where there's no suitable module, as for `int`, the functions could go in [`Pervasives`](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Pervasives.html)).
-
 
 
 ### Don't ignore the `-o` option for C files
