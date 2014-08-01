@@ -131,7 +131,7 @@ The form of the generated code depends on the number of fields in the record def
 * Time: ★★★☆☆
 * Mantis: None
 * Mentor: Leo
-* Who is working on this: ?
+* Who is working on this: Jeremy
 * What needs to be done: Add support for the following syntax
 ```ocaml
 val id: 'a . 'a -> 'a
