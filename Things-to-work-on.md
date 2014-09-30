@@ -1,7 +1,7 @@
 See [[ Getting started ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
 
 * [Bugs and features](#bugsandfeatures)
-* [Large project](#largeprojects)
+* [Large projects](#largeprojects)
 * [Other things to work on](#otherthings)
 
 <a name="bugsandfeatures"></a>
