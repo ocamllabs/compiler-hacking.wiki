@@ -1,5 +1,10 @@
 See [[ Getting started ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
 
+* [Bugs and features](#bugsandfeatures)
+* [Large project](#largeprojects)
+* [Other things to work on](#otherthings)
+
+<a name="bugsandfeatures"></a>
 ## Bugs & Features
 
 Some bugs and features to work on:
@@ -413,11 +418,12 @@ let z = x - y
 is not handled correctly (and can result in a segmentation fault).
 
 
-## Junior Jobs
+### Junior Jobs
 
 The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of tasks that are resolvable by people unfamiliar with OCaml internals.  These are listed under the tag [`junior job`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=1&sortby=last_updated&dir=DESC&highlight_changed=24&hide_status_id=90&tag_string=junior_job).
 
 
+<a name="largeprojects"></a>
 ## Large projects
 
 Here's a list of larger compiler-related projects.  We've outlined what needs to be done, and welcome contributions.
@@ -425,3 +431,8 @@ Here's a list of larger compiler-related projects.  We've outlined what needs to
 ### [[ Add a "with" syntax for patterns ]]
 ### [[ Value specifications in structures ]]
 ### [[ Document the compiler | Compiler documentation ]]
+
+<a name="otherthings"></a>
+## More
+* [[ Documenting compiler internals | Compiler documentation ]]
+* [[ Contribute to OCaml.org ]]
