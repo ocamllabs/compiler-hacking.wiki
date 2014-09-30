@@ -3,6 +3,7 @@ This wiki contains information related to the OCaml Compiler Hacking Sessions at
 ### [[ Getting started ]]
 ### [[ Things to work on ]]
 ### [[ Things previously worked on ]]
+### [[ OPAM bulk logs ]]
 ### [[ Documenting compiler internals | Compiler documentation ]]
 ### [[ Contribute to OCaml.org ]]
 
