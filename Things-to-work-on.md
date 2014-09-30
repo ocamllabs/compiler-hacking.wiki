@@ -3,6 +3,7 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 * [Bugs and features](#bugsandfeatures)
 * [Large projects](#largeprojects)
 * [[ OPAM bulk logs ]]
+* [Code review of existing pull requests](#codereview)
 * [Other things to work on](#otherthings)
 
 <a name="bugsandfeatures"></a>
@@ -437,6 +438,19 @@ Here's a list of larger compiler-related projects.  We've outlined what needs to
 ## OPAM bulk logs
 
 See [[ OPAM bulk logs ]]
+
+<a name="codereview"></a>
+## Code reviews
+
+A number of existing pull requests, some from earlier compiler hacking sessions, are awaiting code review.  The core developers have limited time for thoroughly reviewing every proposal, so an "external" review is likely to increase the chances and speed of a proposal being accepted and merged.
+
+There are a few dozen open requests at the [GitHub OCaml repository](https://github.com/ocaml/ocaml/pulls).  Here are some you might like to look at:
+
+* [Infix constructors](https://github.com/ocaml/ocaml/pull/76)
+* [Improved (type) error messages](https://github.com/ocaml/ocaml/pull/102)
+* [The unloadable runtime proposal](https://github.com/ocaml/ocaml/pull/71)
+* [Simplify the definition and use of custom index operators](https://github.com/ocaml/ocaml/pull/69)
+* [Improve the representation of labelled arguments in the compiler](https://github.com/ocaml/ocaml/pull/25)
 
 <a name="otherthings"></a>
 ## More
