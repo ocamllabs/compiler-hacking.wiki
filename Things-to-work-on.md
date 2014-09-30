@@ -2,7 +2,7 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 
 * [Bugs and features](#bugsandfeatures)
 * [Large projects](#largeprojects)
-* [OPAM bulk logs]
+* [[ OPAM bulk logs ]]
 * [Other things to work on](#otherthings)
 
 <a name="bugsandfeatures"></a>
