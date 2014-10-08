@@ -11,6 +11,22 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 
 Some bugs and features to work on:
 
+### Allow recursive bindings with `_`
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: 
+* Mentor: Leo
+* Who is working on this: 
+* What needs to be done: Currently, you cannot use `_` in recursive bindigs:
+```ocaml
+# let rec _ = () and x = 3;;
+Characters 8-9:
+  let rec _ = () and x = 3;;
+          ^
+Error: Only variables are allowed as left-hand side of `let rec'
+```
+This is because patterns aren't allowed there, only variables. Really `_` should be considered a varaible in this context.
+
 <a name="tailcall"></a>
 ### Add support for `[@tailcall]` annotations
 * Expertise: ★★★☆☆
