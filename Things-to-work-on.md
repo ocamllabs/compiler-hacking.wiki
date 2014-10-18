@@ -276,15 +276,6 @@ This requires copying the constructor's fields into a fresh tuple. There is no n
 * Status: 
 
 
-### Add a `class type of` expression
-* Expertise: ★★★★☆
-* Time: ★★★☆☆
-* Mantis: 
-* Mentor: Leo
-* Who is working on this: ??
-* What needs to be done: It would be useful to have a `(class type of foo)` class type expression, similar to the `(module type of Foo)` module type expression. It should take a class expression and return the class type associated with that class. This is especially useful since you cannot give classes and class types the same name.
-
-
 ### Name clashes ###
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
