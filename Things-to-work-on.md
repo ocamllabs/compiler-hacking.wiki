@@ -33,7 +33,7 @@ This is because patterns aren't allowed there, only variables. Really `_` should
 * Time: ★★★☆☆
 * Mantis: 
 * Mentor: 
-* Who is working on this: @ccube
+* Who is working on this: [@c-cube](https://github.com/c-cube)
 * What needs to be done: It's easy at present to inadvertently turn tail calls into calls that consume stack space, leading to runtime errors when the previously tail recursive code runs out of stack.  For example, changing 
 
    ```ocaml
