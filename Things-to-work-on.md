@@ -33,7 +33,7 @@ This is because patterns aren't allowed there, only variables. Really `_` should
 * Time: ★★★☆☆
 * Mantis: 
 * Mentor: 
-* Who is working on this: 
+* Who is working on this: @ccube
 * What needs to be done: It's easy at present to inadvertently turn tail calls into calls that consume stack space, leading to runtime errors when the previously tail recursive code runs out of stack.  For example, changing 
 
    ```ocaml
@@ -59,7 +59,7 @@ This is because patterns aren't allowed there, only variables. Really `_` should
     | x :: xs -> try foldl op (op x acc) xs [@tailcall] with Not_found -> assert false
    ```
    The suggested implementation technique is to propagate the annotation through the compiler until the point at which the tail call is detected (e.g. when `APPTERM` rather than `APPLY` is emitted).
-* Status: 
+* Status: Pull request: https://github.com/ocaml/ocaml/pull/111
 
 
 <a name="tailrec"></a>
