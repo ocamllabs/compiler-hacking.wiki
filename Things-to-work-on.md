@@ -366,7 +366,7 @@ The ocamldoc code needs to be updated to propagate location information and incl
 * Time: ?
 * Mantis: None
 * Mentor:
-* Who is working on this: dsheets
+* Who is working on this: dsheets and [@thizanne](https://github.com/thizanne) and [@mbouaziz](https://github.com/mbouaziz)
 * What needs to be done: add support for `char`-style range for integers (`int`, `int32`, `int64` and `nativeint`)
 ```ocaml
 let f = function
