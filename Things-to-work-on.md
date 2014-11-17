@@ -17,7 +17,7 @@ Some bugs and features to work on:
 * Mantis: 
 * Mentor: Leo
 * Who is working on this: 
-* What needs to be done: Currently, you cannot use `_` in recursive bindigs:
+* What needs to be done: Currently, you cannot use `_` in recursive bindings:
 ```ocaml
 # let rec _ = () and x = 3;;
 Characters 8-9:
@@ -25,7 +25,7 @@ Characters 8-9:
           ^
 Error: Only variables are allowed as left-hand side of `let rec'
 ```
-This is because patterns aren't allowed there, only variables. Really `_` should be considered a varaible in this context.
+This is because patterns aren't allowed there, only variables. Really `_` should be considered a variable in this context.
 
 <a name="tailcall"></a>
 ### Add support for `[@tailcall]` annotations
