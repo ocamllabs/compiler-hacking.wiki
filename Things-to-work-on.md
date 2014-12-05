@@ -426,6 +426,15 @@ let z = x - y
 ```
 is not handled correctly (and can result in a segmentation fault).
 
+<a name="tailcall"></a>
+### have ocamldebug work with dynlinked code
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: [PR#6317](http://caml.inria.fr/mantis/view.php?id=6317)
+* Mentor: 
+* Who is working on this:
+* What needs to be done: Enable the bytecode debugger to break into code loaded from Dynlink. This would enable debugging Coq plugins for example.
+
 
 ### Junior Jobs
 
