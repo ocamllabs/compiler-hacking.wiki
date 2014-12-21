@@ -31,7 +31,7 @@ It might also be nice to have the top-level printer output this shortened versio
 * Time: ★★☆☆☆
 * Mantis: [6475](http://caml.inria.fr/mantis/view.php?id=6475)
 * Mentor: 
-* Who is working on this: vbgl
+* Who is working on this: [vbgl](https://github.com/vbgl/)
 * What needs to be done: Currently `ocamlc` ignores the `-o` option for C files.  For example, the following command creates `code.o` in the current directory, not the `build` directory.
 * Status: [merged](https://github.com/ocaml/ocaml/commit/1d8e590c54dcd888503c3ea2944533255ef87343)
 
