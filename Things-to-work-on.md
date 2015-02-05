@@ -416,10 +416,27 @@ is not handled correctly (and can result in a segmentation fault).
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
 * Mantis: [PR#6317](http://caml.inria.fr/mantis/view.php?id=6317)
-* Mentor: 
+* Mentor:
 * Who is working on this:
 * What needs to be done: Enable the bytecode debugger to break into code loaded from Dynlink. This would enable debugging Coq plugins for example.
 
+### Add `Bigarray.[kind_]byte_size` functions
+* Expertise: ★☆☆☆☆
+* Time: ★☆☆☆☆
+* Mantis: http://caml.inria.fr/mantis/view.php?id=6263
+* Mentor: Jeremy
+* Who is working on this:
+* What needs to be done: Add the following function to the `Bigarray` API:
+
+```
+val kind_byte_size : ('a, 'b) kind -> int
+(** [kind_byte_size k] is the byte length of an element of kind [k]. *)
+
+val byte_size : ('a, 'b, 'c) t -> int
+(** [byte_size a] is [a]'s byte length. *)
+```
+
+The function `byte_size` can simply be implemented by exposing the existing C function `caml_ba_byte_size`
 
 ### Junior Jobs
 
