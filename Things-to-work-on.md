@@ -426,7 +426,7 @@ is not handled correctly (and can result in a segmentation fault).
 * Mantis: http://caml.inria.fr/mantis/view.php?id=6263
 * Mentor: Jeremy
 * Who is working on this:
-* What needs to be done: Add the following function to the `Bigarray` API:
+* What needs to be done: Add the following functions to the `Bigarray` API:
 
 ```
 val kind_byte_size : ('a, 'b) kind -> int
@@ -437,6 +437,15 @@ val byte_size : ('a, 'b, 'c) t -> int
 ```
 
 The function `byte_size` can simply be implemented by exposing the existing C function `caml_ba_byte_size`
+
+### Move `Bigarray` library to the standard library
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: http://caml.inria.fr/mantis/view.php?id=6139
+* Mentor: Jeremy, Anil
+* Who is working on this:
+* What needs to be done: The `Bigarray` library needs to be moved to the standard library and the ``Bigarray.*.map_file` functions to the `Unix` module.
+
 
 ### Junior Jobs
 
