@@ -161,23 +161,6 @@ This should also be the default way to print out value specifications. This prop
 * Status: 
 
 
-### Punning for object copying
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* Mantis: None
-* Mentor: 
-* Who is working on this: 
-* What needs to be done: Add punning for instance variable bindings in the object copying construct.  The syntax
-```ocaml
-{< x; y >}
-```
-should be equivalent to the expanded form
-```ocaml
-{< x = x; y = y >}
-```
-* Status: 
-
-
 ### Convert camlp4 extensions to use extension points
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
@@ -247,17 +230,6 @@ let f = function A x -> (x : int * int)
 let g (x : int * int) = A x
 ```
 This requires copying the constructor's fields into a fresh tuple. There is no new syntax required for this change, but the type-checker must be changed to allow a single argument to n-ary constructors. The compilation of pattern matching and expressions must also be changed to support the creation/destruction of the associated tuple.
-* Status: 
-
-
-### Document new Printexc values
-* Expertise: ★☆☆☆☆
-* Time: ★★☆☆☆
-* Mantis: None
-* Mentor: 
-* Who is working on this: 
-* What needs to be done: 
-`Printexc.get_raw_backtrace` in particular is new but is not marked as such in the ocamldoc at http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printexc.html.
 * Status: 
 
 
@@ -337,6 +309,78 @@ Warning: Element bear not found
 The ocamldoc code needs to be updated to propagate location information and include it in warning messages.
 
 
+### Support [] as a constructor name
+* Expertise: ★★☆☆☆
+* Time: ★☆☆☆☆
+* Mentor: Jeremy
+* Who is working on this:
+* What needs to be done:
+  The compact local open syntax `M.()` `M.[]` etc. makes it almost possible to override the list syntax, since `[x1; x2; ... xn]` desugars into `x1 :: x2 :: ... xn :: []`, and `::` and `[]` are resolved in the module M.  This doesn't quite work currently because `[]` is not allowed as a user-defined constructor name (although `::` is).  This change would give us convenient syntax for heterogeneous lists, for example:
+
+  ```ocaml
+  module H =
+  struct
+    type 'a hlist =
+       [] : unit hlist
+     | :: : 'a * 'b hlist -> ('a * 'b) hlist
+  end
+
+  let h = H.[1; "two"; false]
+  ```
+
+### Support compact syntax for recursive modules
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mentor: Jeremy
+* Who is working on this:
+* What needs to be done:
+  Recursive modules require both a signature and a definition:
+  ```ocaml
+  module rec M : S =
+  struct ... end
+  ```
+  This becomes quite unwieldy for recursive functors:
+  ```ocaml
+  module rec F : functor (X: S) -> T =
+  functor (X: S) -> struct end
+  ```
+  Recursive functors could be written more compactly with standard functor syntax along with a mandatory return module type:
+  ```ocaml
+  module rec F (X: S) : T =
+  struct end
+  ```
+  but this syntax is not currently accepted.
+
+### Improve first-class module subtyping errors
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mentor: Jeremy
+* Who is working on this:
+* What needs to be done:
+
+  OCaml 4.02 supports structural subtyping for first-class modules, so that you can write, for example:
+  ```ocaml
+  module type T = sig type t end
+  module type ST = sig type s and t end
+
+  let f (x : (module ST)) = (x:> (module T))
+  ```
+  The error messages for an invalid subyping coercion are currently much worse than the corresponding errors for functors.  For example, if you write
+  ```ocaml
+  module F (X : T) = (X : ST)
+  ```
+  then OCaml tells you exactly what went wrong:
+  ```
+  Error: Signature mismatch:
+         Modules do not match: sig type t = X.t end is not included in ST
+         The type `s' is required but not provided
+  ```
+  but if you write something analogous with first class modules the error message is less informative.
+  ```
+  Error: Type (module T) is not a subtype of (module ST) 
+  ```
+  The type checker needs to be updated to pass the information about why subtyping failed through to the user.
+
 ### OCamldoc error location format improvements
 * Expertise: ★☆☆☆☆
 * Time: ★★☆☆☆
@@ -381,7 +425,6 @@ match g e with
 ```
 There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis/view.php?id=6318).
 * Status: 
-
 
 ### Signatured open command ###
 * Expertise: ★★★☆☆
