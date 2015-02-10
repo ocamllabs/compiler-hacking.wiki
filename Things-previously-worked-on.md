@@ -1,5 +1,32 @@
 Some bugs and features that have been worked on previously:
 
+### Punning for object copying
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: None
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: Add punning for instance variable bindings in the object copying construct.  The syntax
+```ocaml
+{< x; y >}
+```
+should be equivalent to the expanded form
+```ocaml
+{< x = x; y = y >}
+```
+* Status: [merged](https://github.com/ocaml/ocaml/pull/88)
+
+### Document new Printexc values
+* Expertise: ★☆☆☆☆
+* Time: ★★☆☆☆
+* Mantis: None
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: 
+`Printexc.get_raw_backtrace` in particular is new but is not marked as such in the ocamldoc at http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printexc.html.
+* Status: [merged](https://github.com/ocaml/ocaml/pull/131)
+
+
 ### Existential types for exceptions
 * Expertise: ★★★★☆
 * Time: ★★★☆☆
