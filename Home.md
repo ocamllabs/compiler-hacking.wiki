@@ -11,6 +11,8 @@ This wiki contains information related to the OCaml Compiler Hacking Sessions at
 
 TBA
 
+(Sign up to the [mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive notifications.)
+
 ### Previous sessions
 
 * [2015-02-10 18:00](http://ocamllabs.github.io/compiler-hacking/2015/02/05/back-in-the-lab.html)
