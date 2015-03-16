@@ -9,10 +9,12 @@ This wiki contains information related to the OCaml Compiler Hacking Sessions at
 
 ### Next session:
 
-* [2014-09-30 18:30](http://ocamllabs.github.io/compiler-hacking/2014/09/23/compiler-hacking-by-the-river.html)
+TBA
 
 ### Previous sessions
 
+* [2015-02-10 18:00](http://ocamllabs.github.io/compiler-hacking/2015/02/05/back-in-the-lab.html)
+* [2014-09-30 18:30](http://ocamllabs.github.io/compiler-hacking/2014/09/23/compiler-hacking-by-the-river.html)
 * [2014-08-01 18:30](http://ocamllabs.github.io/compiler-hacking/2014/07/24/compiler-hacking-at-citrix.html)
 * [2014-06-25 18:30](http://ocamllabs.github.io/compiler-hacking/2014/06/20/sixth-compiler-hacking-session.html)
 * [2014-04-29 18:00](http://ocamllabs.github.io/compiler-hacking/2014/04/24/fifth-compiler-hacking-session.html)
