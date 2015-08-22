@@ -29,7 +29,7 @@ The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml di
 
 1. First, install Gabriel Scherer's [opam-compiler-conf](https://github.com/gasche/opam-compiler-conf) script
 
-2. Do the following to compilr and install your experimental compiler and switch to new compiler environment accordingly
+2. Do the following to compile and install your experimental compiler and switch to new compiler environment accordingly
 
    ```
      $ opam compiler-conf configure
