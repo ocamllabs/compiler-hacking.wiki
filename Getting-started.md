@@ -33,16 +33,21 @@ The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml di
 
    ```
      $ opam compiler-conf configure
-     $ make world.opt
+     $ make -j world.opt
      $ opam compiler-conf install 
      ...
    ```
 3. Now, we install merlin. ``new-typer`` branch eliminates some weird error. See [here](https://github.com/the-lambda-church/merlin/issues/397) for more detail
 
-```
-  $  opam pin add merlin https://github.com/the-lambda-church/merlin.git#new-typer
-```
+   ```
+     $  opam pin add merlin https://github.com/the-lambda-church/merlin.git#new-typer
+   ```
 
+4. When you are happy with your compiler and want to try it out, do
+   ```
+     $ make -j world.opt
+     $ opam compiler-conf reinstall
+   ```
 ## What to work on ##
 
 The [[Things to work on]] page has a list of suggested projects.  The [official OCaml bug-tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) lists many more reported issues and feature requests.  Tasks tagged [`junior_job`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=on&sortby=last_updated&dir=DESC&hide_status_id=90&tag_select=12) may be particularly suitable for the inexperienced, but the tagging is very far from exhaustive, so feel free to look around.  A couple more things worth knowing: 
