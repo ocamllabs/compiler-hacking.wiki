@@ -16,13 +16,31 @@ For significant chunks of work, forking the repository on GitHub will make it ea
 
 There are several people around who are familiar with git and happy to help, so don't be shy about asking for guidance if you're not sure what to do.
 
-## Building ##
+## Quickstart ##
 
 The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml distribution contains full instructions.  For the impatient, the following will build the bytecode compiler:
 
 ```
   $ ./configure
   $ make world
+```
+
+## Use Merlin when hacking compiler ##
+
+1. First, install Gabriel Scherer's [opam-compiler-conf](https://github.com/gasche/opam-compiler-conf) script
+
+2. Do the following to compilr and install your experimental compiler and switch to new compiler environment accordingly
+
+   ```
+     $ opam compiler-conf configure
+     $ make world.opt
+     $ opam compiler-conf install 
+     ...
+   ```
+3. Now, we install merlin. ``new-typer`` branch eliminates some weird error. See [here](https://github.com/the-lambda-church/merlin/issues/397) for more detail
+
+```
+  $  opam pin add merlin https://github.com/the-lambda-church/merlin.git#new-typer
 ```
 
 ## What to work on ##
