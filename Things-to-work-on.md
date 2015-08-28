@@ -143,7 +143,7 @@ Some bugs and features to work on:
 * Mantis: [6955](http://caml.inria.fr/mantis/view.php?id=6955)
 * Mentor: 
 * Who is working on this: 
-* What needs to be done: Add a description of the new `-opaque` option (added in [this pull request](https://github.com/ocaml/ocaml/pull/30)) to the [OCaml manual](https://github.com/ocaml/ocaml-manual) and to the `ocamlopt` man page. Add support for setting this option using the `OCAMLPARAM` environment variable. (implemented in a recent compiler hacking session).
+* What needs to be done: Add a description of the new `-opaque` option (added in [this pull request](https://github.com/ocaml/ocaml/pull/30)) to the [OCaml manual](https://github.com/ocaml/ocaml-manual) and to the `ocamlopt` man page. Add support for setting this option using the `OCAMLPARAM` environment variable.
 * Status:
 
 
