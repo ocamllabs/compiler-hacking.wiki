@@ -528,7 +528,7 @@ Some bugs and features to work on:
 * Mantis: http://caml.inria.fr/mantis/view.php?id=6139
 * Mentor: Jeremy, Anil
 * Who is working on this:
-* What needs to be done: The `Bigarray` library needs to be moved to the standard library and the ``Bigarray.*.map_file` functions to the `Unix` module.
+* What needs to be done: The `Bigarray` library needs to be moved to the standard library and the `Bigarray.*.map_file` functions to the `Unix` module.
 * Status:
 
 
