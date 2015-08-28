@@ -93,9 +93,9 @@ This is because patterns aren't allowed there, only variables. Really `_` should
 * Who is working on this: ?
 * What needs to be done: OCaml records support a functional update operation, which copies a record while providing new values for some fields:
 
-```ocaml
-{ r with x = 3 }
-```
+    ```ocaml
+    { r with x = 3 }
+    ```
 
   The form of the generated code depends on the number of fields in the record definition: for small numbers of fields the record is copied fieldwise; where there are more fields the generated code first copies the whole record then updates fields using `caml_modify`.  The task here is to measure the performance of the two approaches to determine the right point at which to switch from one to the other, then update the compiler accordingly.
 * Status:
@@ -109,14 +109,14 @@ This is because patterns aren't allowed there, only variables. Really `_` should
 * Mentor: Leo
 * Who is working on this: Jeremy
 * What needs to be done: Add support for the following syntax
-```ocaml
-val id: 'a . 'a -> 'a
-```
-which would mean the same as:
-```ocaml
-val id: 'a -> 'a
-```
-This should also be the default way to print out value specifications. This proposal should help users to appreciate the difference between the (universally quantified) type variables in value specifications and the (unification) type variables in regular type annotations (e.g. `(add : 'a -> 'a)`).
+    ```ocaml
+    val id: 'a . 'a -> 'a
+    ```
+  which would mean the same as:
+    ```ocaml
+    val id: 'a -> 'a
+    ```
+  This should also be the default way to print out value specifications. This proposal should help users to appreciate the difference between the (universally quantified) type variables in value specifications and the (unification) type variables in regular type annotations (e.g. `(add : 'a -> 'a)`).
 * Status:
 
 
@@ -150,16 +150,16 @@ This should also be the default way to print out value specifications. This prop
 * Mentor: Leo
 * Who is working on this: ???
 * What needs to be done: Polymorphic variant types can be used to build other polymorphic variant types:
-```ocaml
-type foo = [ `A of int | `B of float ]
-type bar = [ foo | `C of string ]
-```
-It would be useful to do the same thing with object types:
-```ocaml
-type foo = < a: int; b: float >
-type bar = < foo; c: string >
-```
-Note that this will only work for exact (closed) object types.
+    ```ocaml
+    type foo = [ `A of int | `B of float ]
+    type bar = [ foo | `C of string ]
+    ```
+  It would be useful to do the same thing with object types:
+    ```ocaml
+    type foo = < a: int; b: float >
+    type bar = < foo; c: string >
+    ```
+  Note that this will only work for exact (closed) object types.
 * Status:
 
 
@@ -171,21 +171,21 @@ Note that this will only work for exact (closed) object types.
 * Mentor: 
 * Who is working on this: 
 * What needs to be done: If a warning marked as an error is emitted in the top-level by a phrase which also triggers a regular error, then the warning-error will instead be raised for the next phrase. For example,
-```ocaml
-$ ocaml -w +A -warn-error +A 
-        OCaml version 4.02.0+dev5-2014-04-29
-
-# class c = object   method x = 1   end;;
-class c : object method x : int end
-
-# class e = object inherit c  method x = 3 method f = 1 + "x" end;;
-Warning 7: the method x is overridden.
-Error: This expression has type string but an expression was expected of type
-         int
-
-# ();;
-Error: Some fatal warnings were triggered (1 occurrences)
-```
+    ```ocaml
+    $ ocaml -w +A -warn-error +A 
+            OCaml version 4.02.0+dev5-2014-04-29
+    
+    # class c = object   method x = 1   end;;
+    class c : object method x : int end
+    
+    # class e = object inherit c  method x = 3 method f = 1 + "x" end;;
+    Warning 7: the method x is overridden.
+    Error: This expression has type string but an expression was expected of type
+             int
+    
+    # ();;
+    Error: Some fatal warnings were triggered (1 occurrences)
+    ```
 * Status: 
 
 
@@ -197,15 +197,15 @@ Error: Some fatal warnings were triggered (1 occurrences)
 * Mentor: Leo
 * Who is working on this: 
 * What needs to be done: Since we use the tuple syntax for n-ary constructors:
-```ocaml
-type t = A of int * int
-```
-it would make sense to let the user manipulate the argument as a real tuple:
-```ocaml
-let f = function A x -> (x : int * int)
-let g (x : int * int) = A x
-```
-This requires copying the constructor's fields into a fresh tuple. There is no new syntax required for this change, but the type-checker must be changed to allow a single argument to n-ary constructors. The compilation of pattern matching and expressions must also be changed to support the creation/destruction of the associated tuple.
+    ```ocaml
+    type t = A of int * int
+    ```
+  it would make sense to let the user manipulate the argument as a real tuple:
+    ```ocaml
+    let f = function A x -> (x : int * int)
+    let g (x : int * int) = A x
+    ```
+  This requires copying the constructor's fields into a fresh tuple. There is no new syntax required for this change, but the type-checker must be changed to allow a single argument to n-ary constructors. The compilation of pattern matching and expressions must also be changed to support the creation/destruction of the associated tuple.
 * Status: 
 
 
@@ -239,7 +239,8 @@ This requires copying the constructor's fields into a fresh tuple. There is no n
 * Mentor: Jeremy
 * Who is working on this: ???
 * What needs to be done:  various functions in the Array module report ```Invalid_argument "Array.make"``` when the arguments are invalid.  Instead they should report the function that was actually called by the user.  Files: [array.c](https://github.com/ocaml/ocaml/blob/trunk/byterun/array.c), [array.ml](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.ml), [array.mli](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.mli)
-This may involve factoring out the tests for negative array sizes etc. that currently appear in several places in the OCaml and C code.
+
+  This may involve factoring out the tests for negative array sizes etc. that currently appear in several places in the OCaml and C code.
 * Status:
 
 
@@ -284,17 +285,17 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: Currently ocamldoc reports warnings for problems such as unresolved cross-references, but does not report the location in the source where the problem occurred:
-```
-$ cat w.ml
-(** the function {!bar} is called by {!foo} *)
-let bar x = x + 1
-
-(** the function {!foo} calls {!bear} *)
-let foo x = bar x
-$ ocamldoc w.ml
-Warning: Element bear not found
-```
-The ocamldoc code needs to be updated to propagate location information and include it in warning messages.
+    ```
+    $ cat w.ml
+    (** the function {!bar} is called by {!foo} *)
+    let bar x = x + 1
+    
+    (** the function {!foo} calls {!bear} *)
+    let foo x = bar x
+    $ ocamldoc w.ml
+    Warning: Element bear not found
+    ```
+  The ocamldoc code needs to be updated to propagate location information and include it in warning messages.
 * Status:
 
 
@@ -307,16 +308,16 @@ The ocamldoc code needs to be updated to propagate location information and incl
 * What needs to be done:
   The compact local open syntax `M.()` `M.[]` etc. makes it almost possible to override the list syntax, since `[x1; x2; ... xn]` desugars into `x1 :: x2 :: ... xn :: []`, and `::` and `[]` are resolved in the module M.  This doesn't quite work currently because `[]` is not allowed as a user-defined constructor name (although `::` is).  This change would give us convenient syntax for heterogeneous lists, for example:
 
-  ```ocaml
-  module H =
-  struct
-    type 'a hlist =
+    ```ocaml
+    module H =
+    struct
+      type 'a hlist =
        [] : unit hlist
      | :: : 'a * 'b hlist -> ('a * 'b) hlist
-  end
+    end
 
-  let h = H.[1; "two"; false]
-  ```
+    let h = H.[1; "two"; false]
+    ```
 * Status:
 
 
@@ -328,20 +329,20 @@ The ocamldoc code needs to be updated to propagate location information and incl
 * Who is working on this:
 * What needs to be done:
   Recursive modules require both a signature and a definition:
-  ```ocaml
-  module rec M : S =
-  struct ... end
-  ```
+    ```ocaml
+    module rec M : S =
+    struct ... end
+    ```
   This becomes quite unwieldy for recursive functors:
-  ```ocaml
-  module rec F : functor (X: S) -> T =
-  functor (X: S) -> struct end
-  ```
+    ```ocaml
+    module rec F : functor (X: S) -> T =
+    functor (X: S) -> struct end
+    ```
   Recursive functors could be written more compactly with standard functor syntax along with a mandatory return module type:
-  ```ocaml
-  module rec F (X: S) : T =
-  struct end
-  ```
+    ```ocaml
+    module rec F (X: S) : T =
+    struct end
+    ```
   but this syntax is not currently accepted.
 * Status:
 
@@ -355,26 +356,26 @@ The ocamldoc code needs to be updated to propagate location information and incl
 * What needs to be done:
 
   OCaml 4.02 supports structural subtyping for first-class modules, so that you can write, for example:
-  ```ocaml
-  module type T = sig type t end
-  module type ST = sig type s and t end
-
-  let f (x : (module ST)) = (x:> (module T))
-  ```
+    ```ocaml
+    module type T = sig type t end
+    module type ST = sig type s and t end
+    
+    let f (x : (module ST)) = (x:> (module T))
+    ```
   The error messages for an invalid subyping coercion are currently much worse than the corresponding errors for functors.  For example, if you write
-  ```ocaml
-  module F (X : T) = (X : ST)
-  ```
+    ```ocaml
+    module F (X : T) = (X : ST)
+    ```
   then OCaml tells you exactly what went wrong:
-  ```
-  Error: Signature mismatch:
-         Modules do not match: sig type t = X.t end is not included in ST
-         The type `s' is required but not provided
-  ```
+    ```
+    Error: Signature mismatch:
+           Modules do not match: sig type t = X.t end is not included in ST
+           The type `s' is required but not provided
+    ```
   but if you write something analogous with first class modules the error message is less informative.
-  ```
-  Error: Type (module T) is not a subtype of (module ST) 
-  ```
+    ```
+    Error: Type (module T) is not a subtype of (module ST) 
+    ```
   The type checker needs to be updated to pass the information about why subtyping failed through to the user.
 * Status:
 
@@ -398,11 +399,11 @@ The ocamldoc code needs to be updated to propagate location information and incl
 * Mentor:
 * Who is working on this: dsheets and [@thizanne](https://github.com/thizanne) and [@mbouaziz](https://github.com/mbouaziz)
 * What needs to be done: add support for `char`-style range for integers (`int`, `int32`, `int64` and `nativeint`)
-```ocaml
-let f = function
-  | 0..100 -> true
-  | _ -> false
-```
+    ```ocaml
+    let f = function
+      | 0..100 -> true
+      | _ -> false
+    ```
 * Status:
 
 
@@ -414,20 +415,20 @@ let f = function
 * Mentor: Jeremy
 * Who is working on this: Jeremy
 * What needs to be done: The [handler-case](https://github.com/ocamllabs/compiler-hacking/wiki/Things-previously-worked-on#add-handler-case-exception-syntax) construct extends the `match` construct with exception handling:
-```ocaml
-match g e with
-  | (x, Some y) -> f x y
-  | (x, None) -> f x ""
-  | exception Invalid_argument _ -> f [] ""
-```
-We could extend `lazy` patterns in a similar way:
-```ocaml
-match g e with
-  | x, lazy (Some y) -> f x y
-  | x, lazy None -> f x ""
-  | _, lazy (exception Invalid_argument _) -> f [] ""
-```
-There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis/view.php?id=6318).
+    ```ocaml
+    match g e with
+      | (x, Some y) -> f x y
+      | (x, None) -> f x ""
+      | exception Invalid_argument _ -> f [] ""
+    ```
+  We could extend `lazy` patterns in a similar way:
+    ```ocaml
+    match g e with
+      | x, lazy (Some y) -> f x y
+      | x, lazy None -> f x ""
+      | _, lazy (exception Invalid_argument _) -> f [] ""
+    ```
+  There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis/view.php?id=6318).
 * Status: 
 
 
@@ -439,26 +440,26 @@ There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis
 * Mentor: Leo
 * Who is working on this: Stephen
 * What needs to be done: Add a version of `open` which accepts a path and a signature, and only adds the members of the module that are in the signature into the environement.
-```ocaml
-module type S = sig val x : int end
-
-module M = struct let x = 3 let y = 4 end
-
-open (M : S)
-
-(* Only M.x has been added to the environment as x *)
-```
+    ```ocaml
+    module type S = sig val x : int end
+    
+    module M = struct let x = 3 let y = 4 end
+    
+    open (M : S)
+    
+    (* Only M.x has been added to the environment as x *)
+    ```
 * Status: There is a patch ([signatured-open](https://github.com/lpw25/ocaml/tree/signatured-open)) that allows the above code. However, it does not yet take account of changes in the ordering of module items, so code such as
-```ocaml
-module type S = sig val y : int val x : int end
+    ```ocaml
+    module type S = sig val y : int val x : int end
+    
+    module M = struct let x = 3 let y = 4 end
+    
+    open (M : S)
 
-module M = struct let x = 3 let y = 4 end
-
-open (M : S)
-
-let z = x - y
-```
-is not handled correctly (and can result in a segmentation fault).
+    let z = x - y
+    ```
+  is not handled correctly (and can result in a segmentation fault).
 * Status:
 
 
@@ -483,15 +484,15 @@ is not handled correctly (and can result in a segmentation fault).
 * Who is working on this:
 * What needs to be done: Add the following functions to the `Bigarray` API:
 
-```
-val kind_byte_size : ('a, 'b) kind -> int
-(** [kind_byte_size k] is the byte length of an element of kind [k]. *)
+    ```
+    val kind_byte_size : ('a, 'b) kind -> int
+    (** [kind_byte_size k] is the byte length of an element of kind [k]. *)
 
-val byte_size : ('a, 'b, 'c) t -> int
-(** [byte_size a] is [a]'s byte length. *)
-```
+    val byte_size : ('a, 'b, 'c) t -> int
+    (** [byte_size a] is [a]'s byte length. *)
+    ```
 
-The function `byte_size` can simply be implemented by exposing the existing C function `caml_ba_byte_size`
+  The function `byte_size` can simply be implemented by exposing the existing C function `caml_ba_byte_size`
 * Status:
 
 
