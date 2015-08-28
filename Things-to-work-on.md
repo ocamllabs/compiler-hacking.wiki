@@ -18,6 +18,7 @@ Some bugs and features to work on:
 * Mentor: Leo
 * Who is working on this: 
 * What needs to be done: Currently, you cannot use `_` in recursive bindings:
+
     ```ocaml
     # let rec _ = () and x = 3;;
     Characters 8-9:
@@ -25,6 +26,7 @@ Some bugs and features to work on:
               ^
     Error: Only variables are allowed as left-hand side of `let rec'
     ```
+
   This is because patterns aren't allowed there, only variables. Really `_` should be considered a variable in this context.
 * Status:
 
