@@ -26,6 +26,8 @@ Characters 8-9:
 Error: Only variables are allowed as left-hand side of `let rec'
 ```
 This is because patterns aren't allowed there, only variables. Really `_` should be considered a variable in this context.
+* Status:
+
 
 
 <a name="tailrec"></a>
@@ -53,7 +55,7 @@ This is because patterns aren't allowed there, only variables. Really `_` should
    ```
 
    The suggested approach is to implement `[@tailrec]` in terms of `[@tailcall]`.
-
+* Status:
 
 
 
@@ -64,6 +66,7 @@ This is because patterns aren't allowed there, only variables. Really `_` should
 * Mentor: 
 * Who is working on this: 
 * What needs to be done: No debug information is inserted for used in backtraces for %revapply and %apply primitives.
+* Status:
 
 
 
@@ -81,6 +84,7 @@ This is because patterns aren't allowed there, only variables. Really `_` should
 * Status: 
 
 
+
 ### Improve performance of record functional update
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
@@ -94,6 +98,7 @@ This is because patterns aren't allowed there, only variables. Really `_` should
 ```
 
 The form of the generated code depends on the number of fields in the record definition: for small numbers of fields the record is copied fieldwise; where there are more fields the generated code first copies the whole record then updates fields using `caml_modify`.  The task here is to measure the performance of the two approaches to determine the right point at which to switch from one to the other, then update the compiler accordingly.
+* Status:
 
 
 
@@ -112,6 +117,8 @@ which would mean the same as:
 val id: 'a -> 'a
 ```
 This should also be the default way to print out value specifications. This proposal should help users to appreciate the difference between the (universally quantified) type variables in value specifications and the (unification) type variables in regular type annotations (e.g. `(add : 'a -> 'a)`).
+* Status:
+
 
 
 ### Document the "curried" functor syntax
@@ -124,6 +131,7 @@ This should also be the default way to print out value specifications. This prop
 * Status: 
 
 
+
 ### Convert camlp4 extensions to use extension points
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
@@ -131,6 +139,8 @@ This should also be the default way to print out value specifications. This prop
 * Mentor: 
 * Who is working on this: ???
 * What needs to be done: OCaml 4.02 adds support for [extension points](https://github.com/ocaml/ocaml/blob/trunk/experimental/frisch/extension_points.txt) as a partial replacement for camlp4. A number of popular camlp4 extensions (e.g. [pa_macro](http://docs.camlcity.org/docs/godisrc/camlp5-6.07.tgz/camlp5-6.07/ocaml_src/meta/pa_macro.ml)) would be very suitable for reimplementation using extension points. Peter Zotov has written a [guide to writing extension points](http://whitequark.org/blog/2014/04/16/a-guide-to-extension-points-in-ocaml/) which could be a good starting point.
+* Status:
+
 
 
 ### Support extending existing object types
@@ -150,6 +160,8 @@ type foo = < a: int; b: float >
 type bar = < foo; c: string >
 ```
 Note that this will only work for exact (closed) object types.
+* Status:
+
 
 
 ### Warnings-as-errors not properly flushed in the toplevel
@@ -177,6 +189,7 @@ Error: Some fatal warnings were triggered (1 occurrences)
 * Status: 
 
 
+
 ### Make the argument of n-ary constructors behave as a tuple
 * Expertise: ★★★★☆
 * Time: ★★★★☆
@@ -196,6 +209,7 @@ This requires copying the constructor's fields into a fresh tuple. There is no n
 * Status: 
 
 
+
 ### Name clashes ###
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
@@ -206,6 +220,7 @@ This requires copying the constructor's fields into a fresh tuple. There is no n
 * Status: Stephen added a list of the remaining name clashes to the mantis issue, and added a patch to stop `marshall_flags` from being exported.
 
 
+
 ### Archive manipulation tool
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
@@ -213,6 +228,8 @@ This requires copying the constructor's fields into a fresh tuple. There is no n
 * Mentor: ?
 * Who is working on this: 
 * What needs to be done: It would be useful to have a tool that could extract, list, and describe object files (`.cmo`) within an archive file (`.cma`), in the spirit of [GNU ar](http://sourceware.org/binutils/docs/binutils/ar.html).
+* Status:
+
 
 
 ### Fix the function reported in the Invalid_argument exception in the Array module
@@ -223,6 +240,8 @@ This requires copying the constructor's fields into a fresh tuple. There is no n
 * Who is working on this: ???
 * What needs to be done:  various functions in the Array module report ```Invalid_argument "Array.make"``` when the arguments are invalid.  Instead they should report the function that was actually called by the user.  Files: [array.c](https://github.com/ocaml/ocaml/blob/trunk/byterun/array.c), [array.ml](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.ml), [array.mli](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.mli)
 This may involve factoring out the tests for negative array sizes etc. that currently appear in several places in the OCaml and C code.
+* Status:
+
 
 
 ### Improve time printing and parsing functions ###
@@ -232,6 +251,8 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: investigate supporting the printf/scanf-like functions [strftime](http://pubs.opengroup.org/onlinepubs/009695399/functions/strftime.html) and [strptime](http://pubs.opengroup.org/onlinepubs/009695399/functions/strptime.html).  It may be worth investigating Benoit Vaugon's [new implementation of format strings based on GADTs](http://caml.inria.fr/mantis/view.php?id=6017) for inspiration.
+* Status:
+
 
 
 ### Fix documentation of printf's treatment of width specifiers
@@ -241,6 +262,8 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
+* Status:
+
 
 
 ### Fix evaluation order for function arguments
@@ -251,6 +274,8 @@ This may involve factoring out the tests for negative array sizes etc. that curr
 * Who is working on this: 
 * What needs to be done: The manual says that in a function call with multiple arguments all the arguments should be evaluated before the call.  However, sometimes the generated code calls the function before evaluating all the arguments.  The behaviour should be changed to match the manual.  See the [bug report](http://caml.inria.fr/mantis/view.php?id=6136) for details.
 * Status: 
+
+
 
 ### Give location information for warnings in ocamldoc
 * Expertise: ★☆☆☆☆
@@ -270,6 +295,8 @@ $ ocamldoc w.ml
 Warning: Element bear not found
 ```
 The ocamldoc code needs to be updated to propagate location information and include it in warning messages.
+* Status:
+
 
 
 ### Support [] as a constructor name
@@ -290,6 +317,9 @@ The ocamldoc code needs to be updated to propagate location information and incl
 
   let h = H.[1; "two"; false]
   ```
+* Status:
+
+
 
 ### Support compact syntax for recursive modules
 * Expertise: ★★☆☆☆
@@ -313,6 +343,9 @@ The ocamldoc code needs to be updated to propagate location information and incl
   struct end
   ```
   but this syntax is not currently accepted.
+* Status:
+
+
 
 ### Improve first-class module subtyping errors
 * Expertise: ★★☆☆☆
@@ -343,6 +376,9 @@ The ocamldoc code needs to be updated to propagate location information and incl
   Error: Type (module T) is not a subtype of (module ST) 
   ```
   The type checker needs to be updated to pass the information about why subtyping failed through to the user.
+* Status:
+
+
 
 ### OCamldoc error location format improvements
 * Expertise: ★☆☆☆☆
@@ -351,6 +387,8 @@ The ocamldoc code needs to be updated to propagate location information and incl
 * Mentor: Daniel Buenzli
 * Who is working on this: ???
 * What needs to be done: The format in which ocamldoc reports error locations is inconvenient for tools such as Emacs, which parse error messages and navigate to the reported source location.  See the [Mantis bug](http://caml.inria.fr/mantis/view.php?id=4518) for more details.
+* Status:
+
 
 
 ### Integer range patterns
@@ -365,6 +403,9 @@ let f = function
   | 0..100 -> true
   | _ -> false
 ```
+* Status:
+
+
 
 ### `exception` in lazy patterns
 * Expertise: ★★★☆☆
@@ -388,6 +429,8 @@ match g e with
 ```
 There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis/view.php?id=6318).
 * Status: 
+
+
 
 ### Signatured open command ###
 * Expertise: ★★★☆☆
@@ -416,6 +459,9 @@ open (M : S)
 let z = x - y
 ```
 is not handled correctly (and can result in a segmentation fault).
+* Status:
+
+
 
 <a name="ocamldebug-dynlink"></a>
 ### have ocamldebug work with dynlinked code
@@ -425,6 +471,9 @@ is not handled correctly (and can result in a segmentation fault).
 * Mentor:
 * Who is working on this:
 * What needs to be done: Enable the bytecode debugger to break into code loaded from Dynlink. This would enable debugging Coq plugins for example.
+* Status:
+
+
 
 ### Add `Bigarray.[kind_]byte_size` functions
 * Expertise: ★☆☆☆☆
@@ -443,6 +492,9 @@ val byte_size : ('a, 'b, 'c) t -> int
 ```
 
 The function `byte_size` can simply be implemented by exposing the existing C function `caml_ba_byte_size`
+* Status:
+
+
 
 ### Move `Bigarray` library to the standard library
 * Expertise: ★★☆☆☆
@@ -451,6 +503,8 @@ The function `byte_size` can simply be implemented by exposing the existing C fu
 * Mentor: Jeremy, Anil
 * Who is working on this:
 * What needs to be done: The `Bigarray` library needs to be moved to the standard library and the ``Bigarray.*.map_file` functions to the `Unix` module.
+* Status:
+
 
 
 ### Junior Jobs
