@@ -97,7 +97,7 @@ This is because patterns aren't allowed there, only variables. Really `_` should
 { r with x = 3 }
 ```
 
-The form of the generated code depends on the number of fields in the record definition: for small numbers of fields the record is copied fieldwise; where there are more fields the generated code first copies the whole record then updates fields using `caml_modify`.  The task here is to measure the performance of the two approaches to determine the right point at which to switch from one to the other, then update the compiler accordingly.
+  The form of the generated code depends on the number of fields in the record definition: for small numbers of fields the record is copied fieldwise; where there are more fields the generated code first copies the whole record then updates fields using `caml_modify`.  The task here is to measure the performance of the two approaches to determine the right point at which to switch from one to the other, then update the compiler accordingly.
 * Status:
 
 
