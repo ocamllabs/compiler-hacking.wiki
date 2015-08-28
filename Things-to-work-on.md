@@ -1,6 +1,7 @@
 See [[ Getting started ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
 
 * [Bugs and features](#bugsandfeatures)
+* ["Junior Jobs"](#juniorjobs)
 * [Large projects](#largeprojects)
 * [[ OPAM bulk logs ]]
 * [Code review of existing pull requests](#codereview)
@@ -542,8 +543,8 @@ Some bugs and features to work on:
 * Status:
 
 
-
-### Junior Jobs
+<a name="juniorjobs"></a>
+## "Junior Jobs"
 
 The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of tasks that are resolvable by people unfamiliar with OCaml internals.  These are listed under the tag [`junior job`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=1&sortby=last_updated&dir=DESC&highlight_changed=24&hide_status_id=90&tag_string=junior_job).
 
