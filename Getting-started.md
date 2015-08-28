@@ -29,7 +29,7 @@ The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml di
 
 1. First, install Gabriel Scherer's [opam-compiler-conf](https://github.com/gasche/opam-compiler-conf) script
 
-2. Do the following to compile and install your experimental compiler and switch to new compiler environment accordingly
+2. Do the following to compile and install your experimental compiler. Switch to new compiler environment accordingly
 
    ```
      $ opam compiler-conf configure
@@ -37,6 +37,9 @@ The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml di
      $ opam compiler-conf install 
      ...
    ```
+   Optionally, verify you are indeed using experimental compiler by checking ``ocaml -version``. Merlin has to use 
+   your experimental compiler to do typing on the source code of your experimental compiler. 
+
 3. Now, we install merlin. ``new-typer`` branch eliminates some weird error. See [here](https://github.com/the-lambda-church/merlin/issues/397) for more detail
 
    ```
