@@ -80,7 +80,7 @@ This is because patterns aren't allowed there, only variables. Really `_` should
 
   Unfortunately, `-dsource` (implemented in `parsing/pprintast.ml`) has degenerated over time.  The task here is to find and fix cases where the generated output doesn't match the input source, as with Mantis bugs [6464](http://caml.inria.fr/mantis/view.php?id=6464) and [6469](http://caml.inria.fr/mantis/view.php?id=6469).
 
-`parsing/pprintast.ml` is currently written using objects and methods. However, this is unnecessary and needlessly complicates the code. Refactoring it to be a set of mutually recursive functions would be a definite improvement to the clarity of the code.
+  `parsing/pprintast.ml` is currently written using objects and methods. However, this is unnecessary and needlessly complicates the code. Refactoring it to be a set of mutually recursive functions would be a definite improvement to the clarity of the code.
 * Status: 
 
 
