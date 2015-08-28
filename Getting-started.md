@@ -35,7 +35,6 @@ The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml di
      $ opam compiler-conf configure
      $ make -j world.opt
      $ opam compiler-conf install 
-     ...
    ```
    Optionally, verify you are indeed using experimental compiler by checking ``ocaml -version``. Merlin has to use 
    your experimental compiler to do typing on the source code of your experimental compiler. 
@@ -46,11 +45,15 @@ The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml di
      $  opam pin add merlin https://github.com/the-lambda-church/merlin.git#new-typer
    ```
 
-4. When you are happy with your compiler and want to try it out, do
+4. Try use Merlin to type compiler source code. If that does not work out, try restart your editor.
+
+5. When you are happy with your compiler and want to try it out, do
    ```
      $ make -j world.opt
      $ opam compiler-conf reinstall
    ```
+   
+   The last command will also compile Merlin (and all packages) again using new compiler. 
 
 ## What to work on ##
 
