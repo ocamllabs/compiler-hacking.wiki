@@ -111,13 +111,17 @@ Some bugs and features to work on:
 * Mentor: Leo
 * Who is working on this: Jeremy
 * What needs to be done: Add support for the following syntax
+
     ```ocaml
     val id: 'a . 'a -> 'a
     ```
+
   which would mean the same as:
+
     ```ocaml
     val id: 'a -> 'a
     ```
+
   This should also be the default way to print out value specifications. This proposal should help users to appreciate the difference between the (universally quantified) type variables in value specifications and the (unification) type variables in regular type annotations (e.g. `(add : 'a -> 'a)`).
 * Status:
 
@@ -152,15 +156,19 @@ Some bugs and features to work on:
 * Mentor: Leo
 * Who is working on this: ???
 * What needs to be done: Polymorphic variant types can be used to build other polymorphic variant types:
+
     ```ocaml
     type foo = [ `A of int | `B of float ]
     type bar = [ foo | `C of string ]
     ```
+
   It would be useful to do the same thing with object types:
+
     ```ocaml
     type foo = < a: int; b: float >
     type bar = < foo; c: string >
     ```
+
   Note that this will only work for exact (closed) object types.
 * Status:
 
@@ -173,6 +181,7 @@ Some bugs and features to work on:
 * Mentor: 
 * Who is working on this: 
 * What needs to be done: If a warning marked as an error is emitted in the top-level by a phrase which also triggers a regular error, then the warning-error will instead be raised for the next phrase. For example,
+
     ```ocaml
     $ ocaml -w +A -warn-error +A 
             OCaml version 4.02.0+dev5-2014-04-29
@@ -199,14 +208,18 @@ Some bugs and features to work on:
 * Mentor: Leo
 * Who is working on this: 
 * What needs to be done: Since we use the tuple syntax for n-ary constructors:
+
     ```ocaml
     type t = A of int * int
     ```
+
   it would make sense to let the user manipulate the argument as a real tuple:
+
     ```ocaml
     let f = function A x -> (x : int * int)
     let g (x : int * int) = A x
     ```
+
   This requires copying the constructor's fields into a fresh tuple. There is no new syntax required for this change, but the type-checker must be changed to allow a single argument to n-ary constructors. The compilation of pattern matching and expressions must also be changed to support the creation/destruction of the associated tuple.
 * Status: 
 
@@ -287,6 +300,7 @@ Some bugs and features to work on:
 * Mentor: ???
 * Who is working on this: ???
 * What needs to be done: Currently ocamldoc reports warnings for problems such as unresolved cross-references, but does not report the location in the source where the problem occurred:
+
     ```
     $ cat w.ml
     (** the function {!bar} is called by {!foo} *)
@@ -297,6 +311,7 @@ Some bugs and features to work on:
     $ ocamldoc w.ml
     Warning: Element bear not found
     ```
+
   The ocamldoc code needs to be updated to propagate location information and include it in warning messages.
 * Status:
 
@@ -331,20 +346,26 @@ Some bugs and features to work on:
 * Who is working on this:
 * What needs to be done:
   Recursive modules require both a signature and a definition:
+
     ```ocaml
     module rec M : S =
     struct ... end
     ```
+
   This becomes quite unwieldy for recursive functors:
+
     ```ocaml
     module rec F : functor (X: S) -> T =
     functor (X: S) -> struct end
     ```
+
   Recursive functors could be written more compactly with standard functor syntax along with a mandatory return module type:
+
     ```ocaml
     module rec F (X: S) : T =
     struct end
     ```
+
   but this syntax is not currently accepted.
 * Status:
 
@@ -358,26 +379,34 @@ Some bugs and features to work on:
 * What needs to be done:
 
   OCaml 4.02 supports structural subtyping for first-class modules, so that you can write, for example:
+
     ```ocaml
     module type T = sig type t end
     module type ST = sig type s and t end
     
     let f (x : (module ST)) = (x:> (module T))
     ```
+
   The error messages for an invalid subyping coercion are currently much worse than the corresponding errors for functors.  For example, if you write
+
     ```ocaml
     module F (X : T) = (X : ST)
     ```
+
   then OCaml tells you exactly what went wrong:
+
     ```
     Error: Signature mismatch:
            Modules do not match: sig type t = X.t end is not included in ST
            The type `s' is required but not provided
     ```
+
   but if you write something analogous with first class modules the error message is less informative.
+
     ```
     Error: Type (module T) is not a subtype of (module ST) 
     ```
+
   The type checker needs to be updated to pass the information about why subtyping failed through to the user.
 * Status:
 
@@ -401,6 +430,7 @@ Some bugs and features to work on:
 * Mentor:
 * Who is working on this: dsheets and [@thizanne](https://github.com/thizanne) and [@mbouaziz](https://github.com/mbouaziz)
 * What needs to be done: add support for `char`-style range for integers (`int`, `int32`, `int64` and `nativeint`)
+
     ```ocaml
     let f = function
       | 0..100 -> true
@@ -417,19 +447,23 @@ Some bugs and features to work on:
 * Mentor: Jeremy
 * Who is working on this: Jeremy
 * What needs to be done: The [handler-case](https://github.com/ocamllabs/compiler-hacking/wiki/Things-previously-worked-on#add-handler-case-exception-syntax) construct extends the `match` construct with exception handling:
+
     ```ocaml
     match g e with
       | (x, Some y) -> f x y
       | (x, None) -> f x ""
       | exception Invalid_argument _ -> f [] ""
     ```
+
   We could extend `lazy` patterns in a similar way:
+
     ```ocaml
     match g e with
       | x, lazy (Some y) -> f x y
       | x, lazy None -> f x ""
       | _, lazy (exception Invalid_argument _) -> f [] ""
     ```
+
   There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis/view.php?id=6318).
 * Status: 
 
@@ -442,6 +476,7 @@ Some bugs and features to work on:
 * Mentor: Leo
 * Who is working on this: Stephen
 * What needs to be done: Add a version of `open` which accepts a path and a signature, and only adds the members of the module that are in the signature into the environement.
+
     ```ocaml
     module type S = sig val x : int end
     
@@ -452,6 +487,7 @@ Some bugs and features to work on:
     (* Only M.x has been added to the environment as x *)
     ```
 * Status: There is a patch ([signatured-open](https://github.com/lpw25/ocaml/tree/signatured-open)) that allows the above code. However, it does not yet take account of changes in the ordering of module items, so code such as
+
     ```ocaml
     module type S = sig val y : int val x : int end
     
@@ -462,7 +498,6 @@ Some bugs and features to work on:
     let z = x - y
     ```
   is not handled correctly (and can result in a segmentation fault).
-* Status:
 
 
 
