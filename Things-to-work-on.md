@@ -501,18 +501,6 @@ Some bugs and features to work on:
 
 
 
-<a name="ocamldebug-dynlink"></a>
-### have ocamldebug work with dynlinked code
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: [PR#6317](http://caml.inria.fr/mantis/view.php?id=6317)
-* Mentor:
-* Who is working on this:
-* What needs to be done: Enable the bytecode debugger to break into code loaded from Dynlink. This would enable debugging Coq plugins for example.
-* Status:
-
-
-
 ### Add `Bigarray.[kind_]byte_size` functions
 * Expertise: ★☆☆☆☆
 * Time: ★☆☆☆☆
