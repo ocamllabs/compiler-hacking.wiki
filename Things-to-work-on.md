@@ -12,6 +12,30 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 
 Some bugs and features to work on:
 
+### Warn when a `let rec` function is not recursive
+* Expertise: 
+* Time: 
+* Mantis: 
+* Mentor:
+* Who is working on this: 
+* What needs to be done: Currently, there is no warning when a recursive functions are not invoked recursively. This could lead to difficult to debug behaviors. For example:
+
+    ```ocaml
+    # let foo x = print_int x;;
+    val foo : int -> unit = <fun>
+    # let rec loop = function
+        | [] -> ()
+        | x::xs -> foo (x);; (* Recursive call missed? *)
+    val loop : int list -> unit = <fun>
+    ```
+The following warning should be displayed:
+
+    ```ocaml
+    Warning ??: Recursive function 'loop' is not invoked recursively.
+    ```
+
+* Status:
+
 ### Allow recursive bindings with `_`
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
