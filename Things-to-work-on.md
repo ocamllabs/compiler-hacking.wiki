@@ -13,8 +13,8 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 Some bugs and features to work on:
 
 ### Warn when a `let rec` function is not recursive
-* Expertise: 
-* Time: 
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
 * Mantis: 
 * Mentor:
 * Who is working on this: 
@@ -33,6 +33,22 @@ The following warning should be displayed:
     ```ocaml
     Warning ??: Recursive function 'loop' is not invoked recursively.
     ```
+
+There is a range of possibilities for warning about groups of functions bound with 'let rec'.  For example, it might be helpful to issue a warning indicating that the following group
+
+```ocaml
+    let rec x = fun () -> (x; ())
+    and y = fun () -> (z; ())
+    and z = fun () -> (y; ())
+```
+
+can be broken up into two cliques:
+
+```ocaml
+    let rec x = fun () -> (x; ()) in
+    let rec y = fun () -> (z; ())
+    and z = fun () -> (y; ())
+```
 
 * Status:
 
