@@ -372,7 +372,7 @@ can be broken up into two cliques:
 * Expertise: ★★☆☆☆
 * Time: ★☆☆☆☆
 * Mentor: Jeremy
-* Who is working on this:
+* Who is working on this: [@marklrh](https://github.com/marklrh)
 * What needs to be done:
   The compact local open syntax `M.()` `M.[]` etc. makes it almost possible to override the list syntax, since `[x1; x2; ... xn]` desugars into `x1 :: x2 :: ... xn :: []`, and `::` and `[]` are resolved in the module M.  This doesn't quite work currently because `[]` is not allowed as a user-defined constructor name (although `::` is).  This change would give us convenient syntax for heterogeneous lists, for example:
 
@@ -386,7 +386,7 @@ can be broken up into two cliques:
 
     let h = H.[1; "two"; false]
     ```
-* Status:
+* Status: See [pull request 234](https://github.com/ocaml/ocaml/pull/234) 
 
 
 
@@ -557,7 +557,7 @@ can be broken up into two cliques:
 * Time: ★☆☆☆☆
 * Mantis: http://caml.inria.fr/mantis/view.php?id=6263
 * Mentor: Jeremy
-* Who is working on this:
+* Who is working on this: [@marklrh](https://github.com/marklrh)
 * What needs to be done: Add the following functions to the `Bigarray` API:
 
     ```
@@ -569,7 +569,7 @@ can be broken up into two cliques:
     ```
 
   The function `byte_size` can simply be implemented by exposing the existing C function `caml_ba_byte_size`
-* Status:
+* Status: See [pull request 235](https://github.com/ocaml/ocaml/pull/235)
 
 
 
