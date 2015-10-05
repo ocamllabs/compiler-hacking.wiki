@@ -39,10 +39,9 @@ The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml di
    Optionally, verify you are indeed using experimental compiler by checking ``ocaml -version``. Merlin has to use 
    your experimental compiler to do typing on the source code of your experimental compiler. 
 
-3. Now, we install merlin. ``new-typer`` branch eliminates some weird error. See [here](https://github.com/the-lambda-church/merlin/issues/397) for more detail
-
+3. Now, we install merlin's ``browse-node`` branch. This branch eliminates some weird error.  
    ```
-     $  opam pin add merlin https://github.com/the-lambda-church/merlin.git#new-typer
+     $  opam pin add merlin https://github.com/the-lambda-church/merlin.git#browse-node
    ```
 
 4. Try use Merlin to type compiler source code. If that does not work out, try restart your editor.
