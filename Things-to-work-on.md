@@ -584,13 +584,7 @@ See [[ OPAM bulk logs ]]
 
 A number of existing pull requests, some from earlier compiler hacking sessions, are awaiting code review.  The core developers have limited time for thoroughly reviewing every proposal, so an "external" review is likely to increase the chances and speed of a proposal being accepted and merged.
 
-There are a few dozen open requests at the [GitHub OCaml repository](https://github.com/ocaml/ocaml/pulls).  Here are some you might like to look at:
-
-* [Infix constructors](https://github.com/ocaml/ocaml/pull/76)
-* [Improved (type) error messages](https://github.com/ocaml/ocaml/pull/102)
-* [The unloadable runtime proposal](https://github.com/ocaml/ocaml/pull/71)
-* [Simplify the definition and use of custom index operators](https://github.com/ocaml/ocaml/pull/69)
-* [Improve the representation of labelled arguments in the compiler](https://github.com/ocaml/ocaml/pull/25)
+There are a few dozen open requests at the [GitHub OCaml repository](https://github.com/ocaml/ocaml/pulls).
 
 <a name="otherthings"></a>
 ## More
