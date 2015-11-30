@@ -12,6 +12,14 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 
 Some bugs and features to work on:
 
+### Investigate why the OCaml 4.02.3 compiler is sometimes much slower than 4.01.0
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: http://caml.inria.fr/mantis/view.php?id=7067
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: Compiling [tsdl](http://erratique.ch/software/tsdl) takes significantly (30 times!) longer with OCaml 4.02.3 than with 4.01.0.  One way to track down the source of the slowdown is to use [git bisect](https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git#Binary-Search) on the compiler sources.  The [opam-compiler-conf script](https://github.com/gasche/opam-compiler-conf) may prove useful.
+
 ### Make ocamlobjinfo work with the flambda branch
 * Expertise: ★★★☆☆
 * Time: ★★★★☆
