@@ -25,7 +25,9 @@ Some bugs and features to work on:
 * Mantis: http://caml.inria.fr/mantis/view.php?id=7067
 * Mentor: 
 * Who is working on this: 
-* What needs to be done: Compiling [tsdl](http://erratique.ch/software/tsdl) takes significantly (30 times!) longer with OCaml 4.02.3 than with 4.01.0.  One way to track down the source of the slowdown is to use [git bisect](https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git#Binary-Search) on the compiler sources.  The [opam-compiler-conf script](https://github.com/gasche/opam-compiler-conf) may prove useful.
+* What needs to be done: Compiling [tsdl](http://erratique.ch/software/tsdl) takes significantly (30 times!) longer with OCaml 4.02.3 than with 4.01.0.  One way to track down the source of the slowdown is to use [git bisect](https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git#Binary-Search) on the compiler sources.  The [opam-compiler-conf script](https://github.com/gasche/opam-compiler-conf) may prove useful.  
+  
+  **Update**: The slowdown could be narrowed to the range between 4.01.0 and 4.02.0+rc1. However, during bisecting in this range, compiler fails to build for some commits for different reasons... 
 
 ### Investigate the performance of flambda on the [tsdl example](#performanceregression)
 * Expertise: ★★☆☆☆
