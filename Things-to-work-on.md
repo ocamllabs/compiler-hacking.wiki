@@ -12,6 +12,12 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 
 Some bugs and features to work on:
 
+### Test/benchmark FLambda on existing OCaml programs
+* Expertise: ★☆☆☆☆
+* Time: ★★☆☆☆
+* Mentor: Leo
+* What needs to be done: The FLambda branch adds a whole new optimising phase to the OCaml compiler, intended to improve inlining in particular. It is being actively tested and benchmarked in order for it to be merged upstream in the next couple of weeks (in time for the OCaml 4.03 release). This effort would be greatly helped by testing and benchmarking existing OCaml programs with FLambda and OCaml trunk. Flambda can be found [here](https://github.com/chambart/ocaml-1) in the flambda_trunk branch. Any issues or regressions can be reported [here](https://github.com/OCamlPro/flambda-task-force).
+
 <a name="performanceregression"></a>
 ### Investigate why the OCaml 4.02.3 compiler is sometimes much slower than 4.01.0
 * Expertise: ★★☆☆☆
