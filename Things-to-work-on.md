@@ -12,6 +12,14 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 
 Some bugs and features to work on:
 
+### Make ocamlobjinfo work with the flambda branch
+* Expertise: ★★★☆☆
+* Time: ★★★★☆
+* Issue: https://github.com/OCamlPro/flambda-task-force/issues/92
+* Mentor: Leo
+* Who is working on this: 
+* See the [issue](https://github.com/OCamlPro/flambda-task-force/issues/92) for details.
+
 ### Warn when a `let rec` function is not recursive
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
