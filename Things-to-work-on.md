@@ -16,9 +16,22 @@ Some bugs and features to work on:
 * Expertise: ★★★☆☆
 * Time: ★★★★☆
 * Issue: https://github.com/OCamlPro/flambda-task-force/issues/92
-* Mentor: Leo
+* Mentor: Mark/Leo
 * Who is working on this: 
 * See the [issue](https://github.com/OCamlPro/flambda-task-force/issues/92) for details.
+
+  The worst part of this is probably fixing the Makefiles.  They must
+  be fixed properly (in particular, the lists of object files making
+  up Flambda should not be duplicated, but shared with the toplevel
+  Makefile.shared).
+
+  The rest is easy: in the Cmx_format.unit_infos type there is a field
+  called ui_export_info, of type Export_info.t.  The Export_info
+  module has a printer that can be used with Format, e.g.
+
+  ```ocaml
+    Format.eprintf "%a" Export_info.print_all cmx.ui_export_info
+  ```
 
 ### Warn when a `let rec` function is not recursive
 * Expertise: ★★★☆☆
