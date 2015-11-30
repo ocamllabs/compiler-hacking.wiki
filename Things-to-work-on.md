@@ -12,6 +12,7 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 
 Some bugs and features to work on:
 
+<a name="performanceregression"></a>
 ### Investigate why the OCaml 4.02.3 compiler is sometimes much slower than 4.01.0
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
@@ -19,6 +20,22 @@ Some bugs and features to work on:
 * Mentor: 
 * Who is working on this: 
 * What needs to be done: Compiling [tsdl](http://erratique.ch/software/tsdl) takes significantly (30 times!) longer with OCaml 4.02.3 than with 4.01.0.  One way to track down the source of the slowdown is to use [git bisect](https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git#Binary-Search) on the compiler sources.  The [opam-compiler-conf script](https://github.com/gasche/opam-compiler-conf) may prove useful.
+
+### Investigate the performance of flambda on the [tsdl example](#performanceregression)
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: http://caml.inria.fr/mantis/view.php?id=7067
+* Mentor: Mark/Leo
+* Who is working on this: 
+* What needs to be done: Besides tracking down the [performance problem in 4.02.3](#performanceregression), it would be useful to investigate how the flambda branch performs on the same code.
+
+  The `flambda` branch is available in the [`chambart/ocaml-1`](https://github.com/chambart/ocaml-1) fork.  Please use the flags: `-inline 50 -inline-call-cost 50 -unroll 1`.  If it takes ages:
+
+    (a) compile with -dtimings to see which part of the compiler is taking ages;
+
+    (b) if it is the middle-end passes taking ages, please set `FLAMBDA_VERBOSE` in the environment to some value, rerun the compilation with `-dflambda` and save the stderr; if it's the backend, just use `-dflambda` without the environment variable and save the stderr.
+
+    (c) Report findings to the [flambda issue tracker](https://github.com/OCamlPro/flambda-task-force/issues).
 
 ### Make ocamlobjinfo work with the flambda branch
 * Expertise: ★★★☆☆
