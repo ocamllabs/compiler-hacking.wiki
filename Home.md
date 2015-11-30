@@ -9,7 +9,7 @@ This wiki contains information related to the OCaml Compiler Hacking Sessions at
 
 ### Next session:
 
-* [2015-11-30](http://ocamllabs.github.io/compiler-hacking/2015/11/24/compiler-hacking-at-pembroke.html)
+* [2015-11-30 18:00](http://ocamllabs.github.io/compiler-hacking/2015/11/24/compiler-hacking-at-pembroke.html)
 
 (Sign up to the [mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive notifications.)
 
