@@ -609,7 +609,7 @@ can be broken up into two cliques:
     ```
 
   The function `byte_size` can simply be implemented by exposing the existing C function `caml_ba_byte_size`
-* Status: See [pull request 235](https://github.com/ocaml/ocaml/pull/235)
+* Status: See [pull request 236](https://github.com/ocaml/ocaml/pull/236)
 
 
 
