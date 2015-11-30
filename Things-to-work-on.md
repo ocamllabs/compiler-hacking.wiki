@@ -195,7 +195,7 @@ can be broken up into two cliques:
 * Time: ★★★☆☆
 * Mantis: [6217](http://caml.inria.fr/mantis/view.php?id=6217)
 * Mentor: 
-* Who is working on this: ?
+* Who is working on this: [Armaël](https://github.com/Armael)
 * What needs to be done: OCaml records support a functional update operation, which copies a record while providing new values for some fields:
 
     ```ocaml
