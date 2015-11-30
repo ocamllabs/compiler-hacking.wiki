@@ -37,6 +37,16 @@ Some bugs and features to work on:
 
     (c) Report findings to the [flambda issue tracker](https://github.com/OCamlPro/flambda-task-force/issues).
 
+### Support segmentation faults in the FLambda branch
+* Expertise: ★★★★☆
+* Time: ★★☆☆☆
+* Issue: https://github.com/OCamlPro/flambda-task-force/issues/24
+* Mentor: Mark/Leo
+* Who is working on this: 
+* See the [issue](https://github.com/OCamlPro/flambda-task-force/issues/24) for details.
+
+  It's sometimes useful for debugging purposes to have a way of reliably triggering segfaults.  The current approach (coercing `0` to a pointer and then writing to it) is statically detected as an error with the flambda branch, so a new approach is needed.
+
 ### Make ocamlobjinfo work with the flambda branch
 * Expertise: ★★★☆☆
 * Time: ★★★★☆
