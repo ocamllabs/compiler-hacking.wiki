@@ -392,7 +392,7 @@ can be broken up into two cliques:
 * Time: ★★★☆☆
 * Mantis: [5901](http://caml.inria.fr/mantis/view.php?id=5901) 
 * Mentor: ???
-* Who is working on this: superbobry 
+* Who is working on this: superbobry, lijunsong
 * What needs to be done: Currently ocamldoc reports warnings for problems such as unresolved cross-references, but does not report the location in the source where the problem occurred:
 
     ```
