@@ -43,10 +43,6 @@ The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml di
    ```
      $  opam install merlin
    ```
-   You can use ``opam pin`` to install a specific version. Take this example:
-   ```
-     $ opam pin add merlin https://github.com/the-lambda-church/merlin.git#new-typer
-   ```
 
 4. Try use Merlin to type compiler source code. If that does not work out, try restart your editor.
 
