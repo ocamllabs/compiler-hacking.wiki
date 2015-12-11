@@ -626,6 +626,17 @@ can be broken up into two cliques:
 * Status:
 
 
+
+### Shrinkwrap optimisation for native code
+* Expertise: ★★★★☆
+* Time: ★★☆☆☆
+* Mantis: 
+* Mentor: Stephen
+* Who is working on this: Stephen?
+* What needs to be done: Prologue/epilogue code need only be inserted around the parts of a function's body that actually use the stack. This would make the common case of caml_apply{1,2,3,N} a bit shorter.
+* Status:
+
+
 <a name="juniorjobs"></a>
 ## "Junior Jobs"
 
