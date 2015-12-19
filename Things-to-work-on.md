@@ -63,7 +63,7 @@ Some bugs and features to work on:
 * Time: ★★★★☆
 * Issue: https://github.com/OCamlPro/flambda-task-force/issues/92
 * Mentor: Mark/Leo
-* Who is working on this: 
+* Who is working on this: [@marklrh](https://github.com/marklrh)
 * See the [issue](https://github.com/OCamlPro/flambda-task-force/issues/92) for details.
 
   The worst part of this is probably fixing the Makefiles.  They must
@@ -78,6 +78,7 @@ Some bugs and features to work on:
   ```ocaml
     Format.eprintf "%a" Export_info.print_all cmx.ui_export_info
   ```
+* Status: Makefile is fixed.
 
 ### Warn when a `let rec` function is not recursive
 * Expertise: ★★★☆☆
