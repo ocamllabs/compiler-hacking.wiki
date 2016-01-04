@@ -1,36 +1,24 @@
 See [[ Getting started ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
 
-* [Bugs and features](#bugsandfeatures)
+* [Flambda projects](#flambda)
+* [Other bugs and features](#bugsandfeatures)
 * ["Junior Jobs"](#juniorjobs)
 * [Large projects](#largeprojects)
 * [[ OPAM bulk logs ]]
 * [Code review of existing pull requests](#codereview)
 * [Other things to work on](#otherthings)
 
-<a name="bugsandfeatures"></a>
-## Bugs & Features
+<a name="flambda"></a>
+## FLambda projects
 
-Some bugs and features to work on:
+The
+[compiler-hacking label](https://github.com/OCamlPro/flambda-task-force/labels/compiler-hacking) in the flambda repository includes additional suggestions.
 
 ### Test/benchmark FLambda on existing OCaml programs
 * Expertise: ★☆☆☆☆
 * Time: ★★☆☆☆
 * Mentor: Leo
 * What needs to be done: The FLambda branch adds a whole new optimising phase to the OCaml compiler, intended to improve inlining in particular. It is being actively tested and benchmarked in order for it to be merged upstream in the next couple of weeks (in time for the OCaml 4.03 release). This effort would be greatly helped by testing and benchmarking existing OCaml programs with FLambda and OCaml trunk. Flambda can be found [here](https://github.com/chambart/ocaml-1) in the flambda_trunk branch. Any issues or regressions can be reported [here](https://github.com/OCamlPro/flambda-task-force).
-
-<a name="performanceregression"></a>
-### Investigate why the OCaml 4.02.3 compiler is sometimes much slower than 4.01.0
-* Expertise: ★★☆☆☆
-* Time: ★★★☆☆
-* Mantis: http://caml.inria.fr/mantis/view.php?id=7067
-* Mentor: 
-* Who is working on this: 
-* What needs to be done: Compiling [tsdl](http://erratique.ch/software/tsdl) takes significantly (30 times!) longer with OCaml 4.02.3 than with 4.01.0.  One way to track down the source of the slowdown is to use [git bisect](https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git#Binary-Search) on the compiler sources.  The [opam-compiler-conf script](https://github.com/gasche/opam-compiler-conf) may prove useful.  
-  
-  **Update**: The slowdown could be narrowed to the range between 4.01.0 and 4.02.0+rc1. However, during bisecting in this range, compiler fails to build for some commits for different reasons...
-
-  **Update**: the commit [da96fcb]
-    (https://github.com/ocaml/ocaml/commit/da96fcb1d0df19a764c36774cc5cbae7a7827026) caused the problem
 
 ### Investigate the performance of flambda on the [tsdl example](#performanceregression)
 * Expertise: ★★☆☆☆
@@ -79,6 +67,26 @@ Some bugs and features to work on:
     Format.eprintf "%a" Export_info.print_all cmx.ui_export_info
   ```
 * Status: Makefile is fixed.
+
+<a name="bugsandfeatures"></a>
+## Bugs & Features
+
+Some bugs and features to work on:
+
+<a name="performanceregression"></a>
+### Investigate why the OCaml 4.02.3 compiler is sometimes much slower than 4.01.0
+* Expertise: ★★☆☆☆
+* Time: ★★★☆☆
+* Mantis: http://caml.inria.fr/mantis/view.php?id=7067
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: Compiling [tsdl](http://erratique.ch/software/tsdl) takes significantly (30 times!) longer with OCaml 4.02.3 than with 4.01.0.  One way to track down the source of the slowdown is to use [git bisect](https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git#Binary-Search) on the compiler sources.  The [opam-compiler-conf script](https://github.com/gasche/opam-compiler-conf) may prove useful.  
+  
+  **Update**: The slowdown could be narrowed to the range between 4.01.0 and 4.02.0+rc1. However, during bisecting in this range, compiler fails to build for some commits for different reasons...
+
+  **Update**: the commit [da96fcb]
+    (https://github.com/ocaml/ocaml/commit/da96fcb1d0df19a764c36774cc5cbae7a7827026) caused the problem
+
 
 ### Warn when a `let rec` function is not recursive
 * Expertise: ★★★☆☆
@@ -642,7 +650,6 @@ can be broken up into two cliques:
 ## "Junior Jobs"
 
 The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of tasks that are resolvable by people unfamiliar with OCaml internals.  These are listed under the tag [`junior job`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=1&sortby=last_updated&dir=DESC&highlight_changed=24&hide_status_id=90&tag_string=junior_job).
-
 
 <a name="largeprojects"></a>
 ## Large projects
