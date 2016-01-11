@@ -1,0 +1,51 @@
+##Compiler Hacking Session: Upcoming Mid Jan 2016, Date and Location TBD
+
+flambda special
+
+-------
+
+##Compiler Hacking Session: 30th November 2015: Write Up
+
+What a success!! We were all able to enjoy the beauty and history of Pembroke College whilst working hard on the compiler. Rest assured - all of those extra cheese scones went to a good home at Jimmy's Shelter :) 
+
+We had a range of abilities and familiarity with OCaml this time, and it was a great collaborative group atmosphere. 
+
+**Beginners**
+
+* Thomas Haggett was finally enticed to the dark side that is OCaml, and contributed support for SmartOS/Illumos. He is by no means a beginner, but new to OCaml.
+
+* Gemma Gordon pitched in by submitting her first PR to [ocaml.org](http://ocaml.org/) from scratch. Assistance was certainly required (!) but we did come across some holes in the onboarding documentation that could be addressed.
+
+**Intermediate/Advanced**
+
+**flambda**
+
+* [flambda] opam switch:
+  https://github.com/ocaml/opam-repository/pull/5208
+  https://github.com/ocaml/opam-repository/pull/5209
+
+* [flambda] Irmin tests' compilation never complete
+  https://github.com/OCamlPro/flambda-task-force/issues/95
+
+* [flambda] compilation of irmin-skeleton is ~25% slower
+   https://github.com/OCamlPro/flambda-task-force/issues/96
+
+* [flambda] Compilation does not terminate (#97)
+   https://github.com/OCamlPro/flambda-task-force/issues/97
+
+* [flambda] slow compilation of tsdl
+   https://github.com/OCamlPro/flambda-task-force/issues/98
+
+**Attempting to type algebraic effects**
+
+**OPAM security signing infra**
+
+* Hannes continued some testing and patches for a signed repository library, to-be-integrated into opam.  This is in sort-of alpha-stage, early testers, comments and feedback welcome (still needs test cases and proper library documentation) at https://github.com/hannesm/conex
+
+**Misc**
+
+* David Sheets was working on refactoring the OCaml source pprint to eliminate objects/classes. We think it was compiling before he left...
+
+* Armael got to work on improving the performance of record functional update.
+
+* Although 5000 miles away, Runhang helped tracking compiler performance regression and testing flambda against tsdl.
