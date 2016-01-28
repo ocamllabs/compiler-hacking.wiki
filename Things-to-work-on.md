@@ -46,27 +46,6 @@ The
 
   It's sometimes useful for debugging purposes to have a way of reliably triggering segfaults.  The current approach (coercing `0` to a pointer and then writing to it) is statically detected as an error with the flambda branch, so a new approach is needed.
 
-### Make ocamlobjinfo work with the flambda branch
-* Expertise: ★★★☆☆
-* Time: ★★★★☆
-* Issue: https://github.com/OCamlPro/flambda-task-force/issues/92
-* Mentor: Mark/Leo
-* Who is working on this: [@marklrh](https://github.com/marklrh)
-* See the [issue](https://github.com/OCamlPro/flambda-task-force/issues/92) for details.
-
-  The worst part of this is probably fixing the Makefiles.  They must
-  be fixed properly (in particular, the lists of object files making
-  up Flambda should not be duplicated, but shared with the toplevel
-  Makefile.shared).
-
-  The rest is easy: in the Cmx_format.unit_infos type there is a field
-  called ui_export_info, of type Export_info.t.  The Export_info
-  module has a printer that can be used with Format, e.g.
-
-  ```ocaml
-    Format.eprintf "%a" Export_info.print_all cmx.ui_export_info
-  ```
-* Status: Makefile is fixed.
 
 <a name="bugsandfeatures"></a>
 ## Bugs & Features
@@ -601,28 +580,6 @@ can be broken up into two cliques:
     let z = x - y
     ```
   is not handled correctly (and can result in a segmentation fault).
-
-
-
-### Add `Bigarray.[kind_]byte_size` functions
-* Expertise: ★☆☆☆☆
-* Time: ★☆☆☆☆
-* Mantis: http://caml.inria.fr/mantis/view.php?id=6263
-* Mentor: Jeremy
-* Who is working on this: [@marklrh](https://github.com/marklrh)
-* What needs to be done: Add the following functions to the `Bigarray` API:
-
-    ```
-    val kind_byte_size : ('a, 'b) kind -> int
-    (** [kind_byte_size k] is the byte length of an element of kind [k]. *)
-
-    val byte_size : ('a, 'b, 'c) t -> int
-    (** [byte_size a] is [a]'s byte length. *)
-    ```
-
-  The function `byte_size` can simply be implemented by exposing the existing C function `caml_ba_byte_size`
-* Status: See [pull request 236](https://github.com/ocaml/ocaml/pull/236)
-
 
 
 ### Move `Bigarray` library to the standard library
