@@ -1,5 +1,28 @@
 Some bugs and features that have been worked on previously:
 
+
+
+### Support [] as a constructor name
+* Expertise: ★★☆☆☆
+* Time: ★☆☆☆☆
+* Mentor: Jeremy
+* Who is working on this: [@marklrh](https://github.com/marklrh)
+* What needs to be done:
+  The compact local open syntax `M.()` `M.[]` etc. makes it almost possible to override the list syntax, since `[x1; x2; ... xn]` desugars into `x1 :: x2 :: ... xn :: []`, and `::` and `[]` are resolved in the module M.  This doesn't quite work currently because `[]` is not allowed as a user-defined constructor name (although `::` is).  This change would give us convenient syntax for heterogeneous lists, for example:
+
+    ```ocaml
+    module H =
+    struct
+      type 'a hlist =
+       [] : unit hlist
+     | :: : 'a * 'b hlist -> ('a * 'b) hlist
+    end
+
+    let h = H.[1; "two"; false]
+    ```
+* Status: [merged](https://github.com/ocaml/ocaml/pull/234) 
+
+
 ### Add `Bigarray.[kind_]byte_size` functions
 * Expertise: ★☆☆☆☆
 * Time: ★☆☆☆☆
