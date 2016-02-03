@@ -105,7 +105,7 @@ can be broken up into two cliques:
     and z = fun () -> (y; ())
 ```
 
-* Status:
+* Status: Unused warning is implemented in Warning 39. Suggesting grouping isn't implemented yet.
 
 ### Allow recursive bindings with `_`
 * Expertise: ★★★☆☆
@@ -303,7 +303,7 @@ can be broken up into two cliques:
     # ();;
     Error: Some fatal warnings were triggered (1 occurrences)
     ```
-* Status: 
+* Status: Fixed by commit 837bcd6. 
 
 
 
