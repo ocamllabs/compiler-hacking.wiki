@@ -51,6 +51,13 @@ The
 ## Bugs & Features
 
 Some bugs and features to work on:
+### Fix reordering oflinker options
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: http://caml.inria.fr/mantis/view.php?id=7150
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: When invoking the linker, ocamlopt reorders the user-specified and library-embedded options, changing the order of the library search path.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=7150) for more details.
 
 <a name="performanceregression"></a>
 ### Investigate why the OCaml 4.02.3 compiler is sometimes much slower than 4.01.0
