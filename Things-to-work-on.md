@@ -51,6 +51,15 @@ The
 ## Bugs & Features
 
 Some bugs and features to work on:
+
+### Change tuples to records in the Typeclass module
+* Expertise: ★☆☆☆☆
+* Time: ★★☆☆☆
+* Mantis: 
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: Some of the code in the [typeclass](https://github.com/ocaml/ocaml/blob/trunk/typing/typeclass.mli) module is quite tuple-heavy.  For example, the [class_declarations](https://github.com/ocaml/ocaml/blob/b61fe71bf19ddf8d50c0dbe794267c38ad2aa2ff/typing/typeclass.mli#L20-L26) function returns a list of 12-tuples.  As @gasche [points out](https://github.com/ocaml/ocaml/pull/556#discussion_r60398045), the code would be clearer if the large tuples were converted to records.
+
 ### Fix reordering of linker options
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
