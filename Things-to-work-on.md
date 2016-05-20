@@ -208,20 +208,6 @@ can be broken up into two cliques:
 
 
 
-### Improve `-dsource`
-* Expertise: ★★☆☆☆
-* Time: ★★★☆☆
-* Mantis: [6464](http://caml.inria.fr/mantis/view.php?id=6464) and [6469](http://caml.inria.fr/mantis/view.php?id=6469), but there are probably more bugs in `-dsource` than these two examples.
-* Mentor: 
-* Who is working on this: [dsheets](https://github.com/dsheets/) and [marklrh](https://github.com/marklrh/)
-* What needs to be done: The `-dsource` flag to the compiler prints out the final form of the input source code; it's useful for developing syntax extensions, for example.  The source code produced is not always identical to the input source, but it should be strongly semantically equivalent: compiling it should (probably) give output which is identical to the results of compiling the original source.
-
-  Unfortunately, `-dsource` (implemented in `parsing/pprintast.ml`) has degenerated over time.  The task here is to find and fix cases where the generated output doesn't match the input source, as with Mantis bugs [6464](http://caml.inria.fr/mantis/view.php?id=6464) and [6469](http://caml.inria.fr/mantis/view.php?id=6469).
-
-  `parsing/pprintast.ml` is currently written using objects and methods. However, this is unnecessary and needlessly complicates the code. Refactoring it to be a set of mutually recursive functions would be a definite improvement to the clarity of the code.
-* Status: Switched to mutual recursive functions already. Now trying to fix problems in Mantis bug [7200](http://caml.inria.fr/mantis/view.php?id=7200)
-
-
 
 ### Improve performance of record functional update
 * Expertise: ★★☆☆☆
