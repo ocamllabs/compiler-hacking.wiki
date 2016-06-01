@@ -9,12 +9,13 @@ This wiki contains information related to the OCaml Compiler Hacking Sessions at
 
 ### Next session:
 
-* [2016-05-31 19:00](http://ocamllabs.github.io/compiler-hacking/2016/05/20/spring-compiler-hacking.html)
+TBA
 
 (Sign up to the [mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive notifications.)
 
 ### Previous sessions
 
+* [2016-05-31 19:00](http://ocamllabs.github.io/compiler-hacking/2016/05/20/spring-compiler-hacking.html)
 * [2016-02-17 19:00](http://ocamllabs.github.io/compiler-hacking/2016/02/09/compiler-hacking-returns-to-pembroke.html)
 * [2015-11-30 18:00](http://ocamllabs.github.io/compiler-hacking/2015/11/24/compiler-hacking-at-pembroke.html)
 * [2015-08-28 18:00](http://ocamllabs.github.io/compiler-hacking/2015/08/20/mini-workshop.html)
