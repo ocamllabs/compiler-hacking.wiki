@@ -20,22 +20,6 @@ The
 * Mentor: Leo
 * What needs to be done: The FLambda branch adds a whole new optimising phase to the OCaml compiler, intended to improve inlining in particular. It is being actively tested and benchmarked in order for it to be merged upstream in the next couple of weeks (in time for the OCaml 4.03 release). This effort would be greatly helped by testing and benchmarking existing OCaml programs with FLambda and OCaml trunk. Flambda can be found [here](https://github.com/chambart/ocaml-1) in the flambda_trunk branch. Any issues or regressions can be reported [here](https://github.com/OCamlPro/flambda-task-force).
 
-### Investigate the performance of flambda on the [tsdl example](#performanceregression)
-* Expertise: ★★☆☆☆
-* Time: ★★★☆☆
-* Mantis: http://caml.inria.fr/mantis/view.php?id=7067
-* Mentor: Mark/Leo
-* Who is working on this: 
-* What needs to be done: Besides tracking down the [performance problem in 4.02.3](#performanceregression), it would be useful to investigate how the flambda branch performs on the same code.
-
-  The `flambda` branch is available in the [`chambart/ocaml-1`](https://github.com/chambart/ocaml-1) fork.  Please use the flags: `-inline 50 -inline-call-cost 50 -unroll 1`.  If it takes ages:
-
-    (a) compile with -dtimings to see which part of the compiler is taking ages;
-
-    (b) if it is the middle-end passes taking ages, please set `FLAMBDA_VERBOSE` in the environment to some value, rerun the compilation with `-dflambda` and save the stderr; if it's the backend, just use `-dflambda` without the environment variable and save the stderr.
-
-    (c) Report findings to the [flambda issue tracker](https://github.com/OCamlPro/flambda-task-force/issues).
-
 ### Support segmentation faults in the FLambda branch
 * Expertise: ★★★★☆
 * Time: ★★☆☆☆
@@ -82,21 +66,6 @@ val print_t : Format.formatter -> t -> unit = <fun>
 # B;;
 - : t = <printer print_t raised an exception>
 ```
-
-<a name="performanceregression"></a>
-### Investigate why the OCaml 4.02.3 compiler is sometimes much slower than 4.01.0
-* Expertise: ★★☆☆☆
-* Time: ★★★☆☆
-* Mantis: http://caml.inria.fr/mantis/view.php?id=7067
-* Mentor: 
-* Who is working on this: 
-* What needs to be done: Compiling [tsdl](http://erratique.ch/software/tsdl) takes significantly (30 times!) longer with OCaml 4.02.3 than with 4.01.0.  One way to track down the source of the slowdown is to use [git bisect](https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git#Binary-Search) on the compiler sources.  The [opam-compiler-conf script](https://github.com/gasche/opam-compiler-conf) may prove useful.  
-  
-  **Update**: The slowdown could be narrowed to the range between 4.01.0 and 4.02.0+rc1. However, during bisecting in this range, compiler fails to build for some commits for different reasons...
-
-  **Update**: the commit [da96fcb]
-    (https://github.com/ocaml/ocaml/commit/da96fcb1d0df19a764c36774cc5cbae7a7827026) caused the problem
-
 
 ### Warn when a `let rec` function is not recursive
 * Expertise: ★★★☆☆
