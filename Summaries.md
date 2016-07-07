@@ -1,6 +1,9 @@
-##Compiler Hacking Session: Upcoming Mid Jan 2016, Date and Location TBD
+##Compiler Hacking at Citrix: July 7 2016
 
-flambda special
+Euan very kindly hosted this summer event at the Citrix offices over at the Science Park.
+
+
+
 
 -------
 
