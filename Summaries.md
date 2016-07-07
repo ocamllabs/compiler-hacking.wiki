@@ -7,10 +7,12 @@ Daniel Hillerstrom came down from Edinburgh to visit, and we had lots of people 
 
 Anil fixed the Filesystem module to not [raise an exception at link time](https://github.com/ocaml/ocaml/pull/674)
 
+dbuenzli fixed [MPR7179](http://caml.inria.fr/mantis/view.php?id=7178), [GPR](https://github.com/ocaml/ocaml/pull/675).
+
 **Projects**  
 
 - Olivier Nicole worked on adding macro support to `ocamlopt`, `ocamlc.opt` and `ocamlopt.opt`.
-- dbuenzli is working on [MPR7179](http://caml.inria.fr/mantis/view.php?id=7178) and is very annoyed by a bootstrapping problem on trunk
+
 
 -------
 
