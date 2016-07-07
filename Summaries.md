@@ -2,7 +2,11 @@
 
 The OCaml Compiler Hacking session was held at Citrix this time - thanks Euan for providing the venue and drinks!
 
+**People**  
 Daniel Hillerstrom came down from Edinburgh to visit, and we had lots of people from Citrix join the fun too.
+
+**Projects**  
+
 
 
 -------
