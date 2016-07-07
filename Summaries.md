@@ -9,7 +9,7 @@ Anil fixed the Filesystem module to not [raise an exception at link time](https:
 
 **Projects**  
 
-
+Olivier Nicole worked on adding macro support to `ocamlopt`, `ocamlc.opt` and `ocamlopt.opt`.
 
 -------
 
