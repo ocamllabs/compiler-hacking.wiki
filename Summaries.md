@@ -5,6 +5,8 @@ The OCaml Compiler Hacking session was held at Citrix this time - thanks Euan fo
 **People**  
 Daniel Hillerstrom came down from Edinburgh to visit, and we had lots of people from Citrix join the fun too.
 
+Anil fixed the Filesystem module to not [raise an exception at link time](https://github.com/ocaml/ocaml/pull/674)
+
 **Projects**  
 
 
