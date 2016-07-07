@@ -1,8 +1,8 @@
 ##Compiler Hacking at Citrix: July 7 2016
 
-Euan very kindly hosted this summer event at the Citrix offices over at the Science Park.
+The OCaml Compiler Hacking session was held at Citrix this time - thanks Euan for providing the venue and drinks!
 
-
+Daniel Hillerstrom came down from Edinburgh to visit, and we had lots of people from Citrix join the fun too.
 
 
 -------
