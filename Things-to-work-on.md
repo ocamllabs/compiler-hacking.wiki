@@ -1,3 +1,5 @@
+### NB: This page is not actively maintained.  There is no guarantee that the suggested projects here will be merged upstream when completed.  To avoid disappointment, consider contacting the OCaml developers before starting work on anything listed here.
+
 See [[ Getting started ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
 
 * [Flambda projects](#flambda)
@@ -175,7 +177,7 @@ can be broken up into two cliques:
 * Time: ★★★☆☆
 * Mantis: None
 * Mentor: Leo
-* Who is working on this: Jeremy
+* Who is working on this:
 * What needs to be done: Add support for the following syntax
 
     ```ocaml
@@ -191,16 +193,6 @@ can be broken up into two cliques:
   This should also be the default way to print out value specifications. This proposal should help users to appreciate the difference between the (universally quantified) type variables in value specifications and the (unification) type variables in regular type annotations (e.g. `(add : 'a -> 'a)`).
 * Status:
 
-
-
-### Document the "curried" functor syntax
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* Mantis: None
-* Mentor: 
-* Who is working on this: 
-* What needs to be done: update the grammar and text of the [OCaml manual](https://github.com/ocaml/ocaml-manual) to describe the [abbreviated functor syntax](https://github.com/ocaml/ocaml/commit/9e410c0cfec2dcd9b1cda21050c593da55703e50) ([see also](https://github.com/ocaml/ocaml/commit/3d1c1adaf392f1c740c8c2015b9d1032ef3226c5)) (implemented in a recent compiler hacking session).
-* Status: 
 
 
 ### Document the `-opaque` option of `ocamlopt` and add `OCAMLPARAM` support
@@ -299,19 +291,6 @@ can be broken up into two cliques:
 
 
 
-### Fix the function reported in the Invalid_argument exception in the Array module
-* Expertise: ★★☆☆☆
-* Time: ★★★☆☆
-* Mantis: [4950](http://caml.inria.fr/mantis/view.php?id=4950)
-* Mentor: Jeremy
-* Who is working on this: ???
-* What needs to be done:  various functions in the Array module report ```Invalid_argument "Array.make"``` when the arguments are invalid.  Instead they should report the function that was actually called by the user.  Files: [array.c](https://github.com/ocaml/ocaml/blob/trunk/byterun/array.c), [array.ml](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.ml), [array.mli](https://github.com/ocaml/ocaml/blob/trunk/stdlib/array.mli)
-
-  This may involve factoring out the tests for negative array sizes etc. that currently appear in several places in the OCaml and C code.
-* Status:
-
-
-
 ### Improve time printing and parsing functions ###
 * Expertise: ★★★★☆
 * Time: ★★★★☆
@@ -331,17 +310,6 @@ can be broken up into two cliques:
 * Who is working on this: ???
 * What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
 * Status:
-
-
-
-### Fix evaluation order for function arguments
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: [6316](http://caml.inria.fr/mantis/view.php?id=6136)
-* Mentor: 
-* Who is working on this: 
-* What needs to be done: The manual says that in a function call with multiple arguments all the arguments should be evaluated before the call.  However, sometimes the generated code calls the function before evaluating all the arguments.  The behaviour should be changed to match the manual.  See the [bug report](http://caml.inria.fr/mantis/view.php?id=6136) for details.
-* Status: 
 
 
 
@@ -366,79 +334,6 @@ can be broken up into two cliques:
 
   The ocamldoc code needs to be updated to propagate location information and include it in warning messages.
 * Status: see [comments](http://caml.inria.fr/mantis/view.php?id=5901) on Mantis.
-
-
-### Support compact syntax for recursive modules
-* Expertise: ★★☆☆☆
-* Time: ★★★☆☆
-* Mentor: Jeremy
-* Who is working on this:
-* What needs to be done:
-  Recursive modules require both a signature and a definition:
-
-    ```ocaml
-    module rec M : S =
-    struct ... end
-    ```
-
-  This becomes quite unwieldy for recursive functors:
-
-    ```ocaml
-    module rec F : functor (X: S) -> T =
-    functor (X: S) -> struct end
-    ```
-
-  Recursive functors could be written more compactly with standard functor syntax along with a mandatory return module type:
-
-    ```ocaml
-    module rec F (X: S) : T =
-    struct end
-    ```
-
-  but this syntax is not currently accepted.
-* Status:
-
-
-
-### Improve first-class module subtyping errors
-* Expertise: ★★☆☆☆
-* Time: ★★★☆☆
-* Mentor: Jeremy
-* Who is working on this:
-* What needs to be done:
-
-  OCaml 4.02 supports structural subtyping for first-class modules, so that you can write, for example:
-
-    ```ocaml
-    module type T = sig type t end
-    module type ST = sig type s and t end
-    
-    let f (x : (module ST)) = (x:> (module T))
-    ```
-
-  The error messages for an invalid subyping coercion are currently much worse than the corresponding errors for functors.  For example, if you write
-
-    ```ocaml
-    module F (X : T) = (X : ST)
-    ```
-
-  then OCaml tells you exactly what went wrong:
-
-    ```
-    Error: Signature mismatch:
-           Modules do not match: sig type t = X.t end is not included in ST
-           The type `s' is required but not provided
-    ```
-
-  but if you write something analogous with first class modules the error message is less informative.
-
-    ```
-    Error: Type (module T) is not a subtype of (module ST) 
-    ```
-
-  The type checker needs to be updated to pass the information about why subtyping failed through to the user.
-* Status:
-
 
 
 ### OCamldoc error location format improvements
@@ -466,35 +361,6 @@ can be broken up into two cliques:
       | _ -> false
     ```
 * Status:
-
-
-
-### `exception` in lazy patterns
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: [6423](http://caml.inria.fr/mantis/view.php?id=6423)
-* Mentor: Jeremy
-* Who is working on this: Jeremy
-* What needs to be done: The [handler-case](https://github.com/ocamllabs/compiler-hacking/wiki/Things-previously-worked-on#add-handler-case-exception-syntax) construct extends the `match` construct with exception handling:
-
-    ```ocaml
-    match g e with
-      | (x, Some y) -> f x y
-      | (x, None) -> f x ""
-      | exception Invalid_argument _ -> f [] ""
-    ```
-
-  We could extend `lazy` patterns in a similar way:
-
-    ```ocaml
-    match g e with
-      | x, lazy (Some y) -> f x y
-      | x, lazy None -> f x ""
-      | _, lazy (exception Invalid_argument _) -> f [] ""
-    ```
-
-  There's some relevant discussion under [Mantis 6318](http://caml.inria.fr/mantis/view.php?id=6318).
-* Status: 
 
 
 
@@ -527,17 +393,6 @@ can be broken up into two cliques:
     let z = x - y
     ```
   is not handled correctly (and can result in a segmentation fault).
-
-
-### Move `Bigarray` library to the standard library
-* Expertise: ★★☆☆☆
-* Time: ★★★☆☆
-* Mantis: http://caml.inria.fr/mantis/view.php?id=6139
-* Mentor: Jeremy, Anil
-* Who is working on this:
-* What needs to be done: The `Bigarray` library needs to be moved to the standard library and the `Bigarray.*.map_file` functions to the `Unix` module.
-* Status:
-
 
 
 ### Shrinkwrap optimisation for native code
