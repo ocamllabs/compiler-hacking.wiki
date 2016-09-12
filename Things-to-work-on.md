@@ -318,7 +318,7 @@ can be broken up into two cliques:
 * Time: ★★★☆☆
 * Mantis: [5901](http://caml.inria.fr/mantis/view.php?id=5901) 
 * Mentor: ???
-* Who is working on this: superbobry
+* Who is working on this: @superbobry
 * What needs to be done: Currently ocamldoc reports warnings for problems such as unresolved cross-references, but does not report the location in the source where the problem occurred:
 
     ```
@@ -334,17 +334,6 @@ can be broken up into two cliques:
 
   The ocamldoc code needs to be updated to propagate location information and include it in warning messages.
 * Status: see [comments](http://caml.inria.fr/mantis/view.php?id=5901) on Mantis.
-
-
-### OCamldoc error location format improvements
-* Expertise: ★☆☆☆☆
-* Time: ★★☆☆☆
-* Mantis: [4518](http://caml.inria.fr/mantis/view.php?id=4518)
-* Mentor: Daniel Buenzli
-* Who is working on this: ???
-* What needs to be done: The format in which ocamldoc reports error locations is inconvenient for tools such as Emacs, which parse error messages and navigate to the reported source location.  See the [Mantis bug](http://caml.inria.fr/mantis/view.php?id=4518) for more details.
-* Status:
-
 
 
 ### Integer range patterns
