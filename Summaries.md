@@ -1,4 +1,20 @@
-##Compiler Hacking at Citrix: July 7 2016
+## Compiler Hacking @ Pembroke November 9 2016
+
+A few topics to hack on this evening are:
+
+- "Junior jobs" in Mantis for the core OCaml compiler; https://caml.inria.fr/mantis/view_all_bug_page.php -- suitable for beginners.
+
+- Using MirageOS 3 from the development tree and reporting bugs https://github.com/mirage/mirage-dev. The MirageOS3 release is in full swing, and we would like to port libraries to topkg and get them up on http://docs.mirage.io.
+
+- Configuring the Merlin editor and getting Fred and Gemma more feedback on the roadmap for the next release due in a few months: https://github.com/the-lambda-church/merlin/projects/1
+
+- Trying out the recent release of OCaml 4.04 (e.g. flambda) and the Spacetime debugger
+
+- And anything else that captures your interest. A number of us are newcomers to these evenings, so please do feel free to mingle and ask questions of more regular attendees!
+
+----
+
+## Compiler Hacking at Citrix: July 7 2016
 
 The OCaml Compiler Hacking session was held at Citrix this time - thanks Euan for providing the venue and drinks!
 
