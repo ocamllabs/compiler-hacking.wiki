@@ -14,7 +14,7 @@ The basic idea of this runtime is to allow multiple OCaml runtimes
 (called contexts) to exist in the same process, and then to allow 
 these contexts to share their major heap.
 
-See [[ Multicore runtime ]] for a more detailed discussion.
+See [[ OCaml Multicore runtime ]] for a more detailed discussion.
 
 ## Parallel programming models
 
