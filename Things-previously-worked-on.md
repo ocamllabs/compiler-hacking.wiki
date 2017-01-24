@@ -1,6 +1,13 @@
 Some bugs and features that have been worked on previously:
 
-
+### Insert debug info for %revapply and %apply primitives
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: [6258](http://caml.inria.fr/mantis/view.php?id=6258)
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: No debug information is inserted for used in backtraces for %revapply and %apply primitives.
+* Status: resolved
 
 ### Support [] as a constructor name
 * Expertise: ★★☆☆☆
