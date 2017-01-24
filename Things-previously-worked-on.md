@@ -1,5 +1,14 @@
 Some bugs and features that have been worked on previously:
 
+### Fix reordering of linker options
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: http://caml.inria.fr/mantis/view.php?id=7150
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: When invoking the linker, ocamlopt reorders the user-specified and library-embedded options, changing the order of the library search path.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=7150) for more details.
+* Status: closed
+
 ### Insert debug info for %revapply and %apply primitives
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
