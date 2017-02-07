@@ -374,6 +374,18 @@ can be broken up into two cliques:
 * Status:
 
 
+
+### Expressions like 3#0;; are ignored by the toplevel and the compiler
+* Expertise: ?
+* Time: ?
+* Mantis: https://caml.inria.fr/mantis/view.php?id=6604
+* Mentor:
+* Who is working on this: marek
+* What needs to be done:
+* Status:
+
+
+
 <a name="juniorjobs"></a>
 ## "Junior Jobs"
 
