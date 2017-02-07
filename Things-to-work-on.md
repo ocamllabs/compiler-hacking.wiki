@@ -381,8 +381,8 @@ can be broken up into two cliques:
 * Mantis: https://caml.inria.fr/mantis/view.php?id=6604
 * Mentor:
 * Who is working on this: marek
-* What needs to be done:
-* Status:
+* What needs to be done: #[lineno] is actually a lexer directive that consumes the rest of the line. It seems to be mostly used as # [lineno] [filename], so the idea is to make the [filename] argument mandatory and report all other invocations as warnings.
+* Status: I've managed to find my way around the codebase and I've compiled the stricter version of the directive, which WFM. If I can use it to also `make bootstrap` I'll open a pull request with the proposed change.
 
 
 
