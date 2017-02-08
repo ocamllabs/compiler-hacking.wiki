@@ -67,7 +67,7 @@ val print_t : Format.formatter -> t -> unit = <fun>
 * Time: ★★★☆☆
 * Mantis: 
 * Mentor:
-* Who is working on this: 
+* Who is working on this: [@objmagic](https://github.com/objmagic)
 * What needs to be done: Currently, there is no warning when a recursive functions are not invoked recursively. This could lead to difficult to debug behaviors. For example:
 
     ```ocaml
@@ -100,7 +100,9 @@ can be broken up into two cliques:
     and z = fun () -> (y; ())
 ```
 
-* Status: Unused warning is implemented in Warning 39. Suggesting grouping isn't implemented yet.
+* Status:
+  * Unused `rec` warning is implemented in Warning 39.
+  * Suggesting grouping could invoke a [SCC](https://github.com/ocaml/ocaml/blob/4.04.0/utils/strongly_connected_components.mli) on the existing [`pat_slot_list`](https://github.com/ocaml/ocaml/blob/4.04.0/typing/typecore.ml#L4018) to identify cliques. However, one needs to collect [identifier (Ident.t) of every pattern](https://github.com/ocaml/ocaml/blob/4.04.0/typing/typedtree.mli#L68) in `pat_slot_list`. This comes as a problem since validity of let-rec patterns will be checked only at [a later stage (bytecode compilation)](https://github.com/ocaml/ocaml/blob/trunk/bytecomp/translcore.ml#L1240) (this piece of code also shows how one should collect identifiers from let-rec patterns). One possible solution is to move check of validity of let-rec patterns to earlier stage (type-checking).
 
 ### Allow recursive bindings with `_`
 * Expertise: ★★★☆☆
