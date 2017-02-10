@@ -38,30 +38,6 @@ The
 
 Some bugs and features to work on:
 
-### Toplevel should not swallow exception in installed custom printers
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* Mantis: http://caml.inria.fr/mantis/view.php?id=7060
-* Mentor: 
-* Who is working on this: 
-* What needs to be done: See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=7060) for details.  Here's an example of the current, undesirable behaviour:
-
-```
-# type t = A | B;;
-type t = A | B
-# let print_t fmt t = match t with A -> Format.fprintf fmt "A";;
-Characters 20-60:
-  let print_t fmt t = match t with A -> Format.fprintf fmt "A";;
-                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Warning 8: this pattern-matching is not exhaustive.
-Here is an example of a value that is not matched:
-B
-val print_t : Format.formatter -> t -> unit = <fun>
-# #install_printer print_t;;
-# B;;
-- : t = <printer print_t raised an exception>
-```
-
 ### Warn when a `let rec` function is not recursive
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
