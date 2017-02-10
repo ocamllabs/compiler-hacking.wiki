@@ -1,5 +1,30 @@
 Some bugs and features that have been worked on previously:
 
+### Toplevel should not swallow exception in installed custom printers
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: http://caml.inria.fr/mantis/view.php?id=7060
+* Mentor: 
+* Who is working on this: [@tadeuzagallo](https://github.com/tadeuzagallo)
+* What needs to be done: See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=7060) for details.  Here's an example of the current, undesirable behaviour:
+
+```
+# type t = A | B;;
+type t = A | B
+# let print_t fmt t = match t with A -> Format.fprintf fmt "A";;
+Characters 20-60:
+  let print_t fmt t = match t with A -> Format.fprintf fmt "A";;
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Warning 8: this pattern-matching is not exhaustive.
+Here is an example of a value that is not matched:
+B
+val print_t : Format.formatter -> t -> unit = <fun>
+# #install_printer print_t;;
+# B;;
+- : t = <printer print_t raised an exception>
+```
+* Status: resolved
+
 ### Fix reordering of linker options
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
@@ -21,8 +46,8 @@ Some bugs and features that have been worked on previously:
 ### Support [] as a constructor name
 * Expertise: ★★☆☆☆
 * Time: ★☆☆☆☆
-* Mentor: Jeremy
-* Who is working on this: [@marklrh](https://github.com/marklrh)
+* Mentor: [@yallop](https://github.com/yallop)
+* Who is working on this: [@objmagic](https://github.com/objmagic)
 * What needs to be done:
   The compact local open syntax `M.()` `M.[]` etc. makes it almost possible to override the list syntax, since `[x1; x2; ... xn]` desugars into `x1 :: x2 :: ... xn :: []`, and `::` and `[]` are resolved in the module M.  This doesn't quite work currently because `[]` is not allowed as a user-defined constructor name (although `::` is).  This change would give us convenient syntax for heterogeneous lists, for example:
 
@@ -43,8 +68,8 @@ Some bugs and features that have been worked on previously:
 * Expertise: ★☆☆☆☆
 * Time: ★☆☆☆☆
 * Mantis: http://caml.inria.fr/mantis/view.php?id=6263
-* Mentor: Jeremy
-* Who is working on this: [@marklrh](https://github.com/marklrh)
+* Mentor: [@yallop](https://github.com/yallop)
+* Who is working on this: [@objmagic](https://github.com/objmagic)
 * What needs to be done: Add the following functions to the `Bigarray` API:
 
     ```
