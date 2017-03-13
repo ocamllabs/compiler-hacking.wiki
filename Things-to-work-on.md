@@ -180,7 +180,7 @@ can be broken up into two cliques:
 * Time: ★★★☆☆
 * Mantis: None
 * Mentor: Leo
-* Who is working on this: ???
+* Who is working on this: [@objmagic](https://github.com/objmagic)
 * What needs to be done: Polymorphic variant types can be used to build other polymorphic variant types:
 
     ```ocaml
