@@ -196,7 +196,7 @@ can be broken up into two cliques:
     ```
 
   Note that this will only work for exact (closed) object types.
-* Status:
+* Status: [GPR#1118](https://github.com/ocaml/ocaml/pull/1118)
 
 
 
