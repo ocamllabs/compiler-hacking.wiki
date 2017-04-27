@@ -36,8 +36,7 @@ The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml di
      $ make -j world.opt
      $ opam compiler-conf install 
    ```
-   Optionally, verify you are indeed using experimental compiler by checking ``ocaml -version``. Merlin has to use 
-   your experimental compiler to do typing on the source code of your experimental compiler. 
+   Optionally, verify you are indeed using experimental compiler by checking ``ocaml -version``.
 
 3. Now, we install Merlin. Use ``opam info merlin`` to make sure available version of Merlin is **at least version 2.3**. Otherwise, run ``opam update``
    ```
