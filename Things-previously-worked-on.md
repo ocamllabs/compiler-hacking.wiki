@@ -1,5 +1,82 @@
 Some bugs and features that have been worked on previously:
 
+### Integer range patterns
+* Expertise: ?
+* Time: ?
+* Mantis: None
+* Mentor:
+* Who is working on this: dsheets and [@thizanne](https://github.com/thizanne) and [@mbouaziz](https://github.com/mbouaziz)
+* What needs to be done: add support for `char`-style range for integers (`int`, `int32`, `int64` and `nativeint`)
+
+    ```ocaml
+    let f = function
+      | 0..100 -> true
+      | _ -> false
+    ```
+* Status: Resolved
+
+### Fix documentation of printf's treatment of width specifiers
+* Expertise: ★☆☆☆☆
+* Time: ★★☆☆☆
+* Mantis: [4799](http://caml.inria.fr/mantis/view.php?id=4799)
+* Mentor: ???
+* Who is working on this: ???
+* What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
+* Status: Resolved
+
+### Name clashes ###
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: [1956](http://caml.inria.fr/mantis/view.php?id=1956)
+* Mentor: ???
+* Who is working on this: [@stedolan](https://github.com/stedolan)
+* What needs to be done: Check all external names have a "caml_" prefix and add C macros for backwards compatibility.
+* Status: [Resolved](https://github.com/ocaml/ocaml/pull/973)
+
+### Warnings-as-errors not properly flushed in the toplevel
+* Expertise: ★★☆☆☆
+* Time: ★★☆☆☆
+* Mantis: [6396](http://caml.inria.fr/mantis/view.php?id=6396)
+* Mentor: 
+* Who is working on this: 
+* What needs to be done: If a warning marked as an error is emitted in the top-level by a phrase which also triggers a regular error, then the warning-error will instead be raised for the next phrase. For example,
+
+    ```ocaml
+    $ ocaml -w +A -warn-error +A 
+            OCaml version 4.02.0+dev5-2014-04-29
+    
+    # class c = object   method x = 1   end;;
+    class c : object method x : int end
+    
+    # class e = object inherit c  method x = 3 method f = 1 + "x" end;;
+    Warning 7: the method x is overridden.
+    Error: This expression has type string but an expression was expected of type
+             int
+    
+    # ();;
+    Error: Some fatal warnings were triggered (1 occurrences)
+    ```
+* Status: Fixed by commit 837bcd6. 
+
+### Allow recursive bindings with `_`
+* Expertise: ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: 
+* Mentor: Leo
+* Who is working on this: [@OlivierNicole](https://github.com/OlivierNicole)
+* What needs to be done: Currently, you cannot use `_` in recursive bindings:
+
+    ```ocaml
+    # let rec _ = () and x = 3;;
+    Characters 8-9:
+      let rec _ = () and x = 3;;
+              ^
+    Error: Only variables are allowed as left-hand side of `let rec'
+    ```
+
+  This is because patterns aren't allowed there, only variables. Really `_` should be considered a variable in this context.
+* Status: [Rejected](https://github.com/ocaml/ocaml/pull/519)
+
 ### Toplevel should not swallow exception in installed custom printers
 * Expertise: ★★☆☆☆
 * Time: ★★☆☆☆
