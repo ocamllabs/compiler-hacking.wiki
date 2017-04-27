@@ -80,26 +80,6 @@ can be broken up into two cliques:
   * Unused `rec` warning is implemented in Warning 39.
   * Suggesting grouping could invoke a [SCC](https://github.com/ocaml/ocaml/blob/4.04.0/utils/strongly_connected_components.mli) on the existing [`pat_slot_list`](https://github.com/ocaml/ocaml/blob/4.04.0/typing/typecore.ml#L4018) to identify cliques. However, one needs to collect [identifier (Ident.t) of every pattern](https://github.com/ocaml/ocaml/blob/4.04.0/typing/typedtree.mli#L68) in `pat_slot_list`. This comes as a problem since validity of let-rec patterns will be checked only at [a later stage (bytecode compilation)](https://github.com/ocaml/ocaml/blob/trunk/bytecomp/translcore.ml#L1240) (this piece of code also shows how one should collect identifiers from let-rec patterns). One possible solution is to move check of validity of let-rec patterns to earlier stage (type-checking) (See [GPR#556](https://github.com/ocaml/ocaml/pull/556/files))
 
-### Allow recursive bindings with `_`
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: 
-* Mentor: Leo
-* Who is working on this: 
-* What needs to be done: Currently, you cannot use `_` in recursive bindings:
-
-    ```ocaml
-    # let rec _ = () and x = 3;;
-    Characters 8-9:
-      let rec _ = () and x = 3;;
-              ^
-    Error: Only variables are allowed as left-hand side of `let rec'
-    ```
-
-  This is because patterns aren't allowed there, only variables. Really `_` should be considered a variable in this context.
-* Status:
-
-
 
 <a name="tailrec"></a>
 ### Add support for `[@tailrec]` annotations
@@ -199,45 +179,6 @@ can be broken up into two cliques:
 * Status: [GPR#1118](https://github.com/ocaml/ocaml/pull/1118)
 
 
-
-### Warnings-as-errors not properly flushed in the toplevel
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* Mantis: [6396](http://caml.inria.fr/mantis/view.php?id=6396)
-* Mentor: 
-* Who is working on this: 
-* What needs to be done: If a warning marked as an error is emitted in the top-level by a phrase which also triggers a regular error, then the warning-error will instead be raised for the next phrase. For example,
-
-    ```ocaml
-    $ ocaml -w +A -warn-error +A 
-            OCaml version 4.02.0+dev5-2014-04-29
-    
-    # class c = object   method x = 1   end;;
-    class c : object method x : int end
-    
-    # class e = object inherit c  method x = 3 method f = 1 + "x" end;;
-    Warning 7: the method x is overridden.
-    Error: This expression has type string but an expression was expected of type
-             int
-    
-    # ();;
-    Error: Some fatal warnings were triggered (1 occurrences)
-    ```
-* Status: Fixed by commit 837bcd6. 
-
-
-
-### Name clashes ###
-* Expertise: ★★☆☆☆
-* Time: ★★☆☆☆
-* Mantis: [1956](http://caml.inria.fr/mantis/view.php?id=1956)
-* Mentor: ???
-* Who is working on this: ???
-* What needs to be done: Check all external names have a "caml_" prefix and add C macros for backwards compatibility.
-* Status: Stephen added a list of the remaining name clashes to the mantis issue, and added a patch to stop `marshall_flags` from being exported.
-
-
-
 ### Archive manipulation tool
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
@@ -248,7 +189,6 @@ can be broken up into two cliques:
 * Status:
 
 
-
 ### Improve time printing and parsing functions ###
 * Expertise: ★★★★☆
 * Time: ★★★★☆
@@ -257,18 +197,6 @@ can be broken up into two cliques:
 * Who is working on this: ???
 * What needs to be done: investigate supporting the printf/scanf-like functions [strftime](http://pubs.opengroup.org/onlinepubs/009695399/functions/strftime.html) and [strptime](http://pubs.opengroup.org/onlinepubs/009695399/functions/strptime.html).  It may be worth investigating Benoit Vaugon's [new implementation of format strings based on GADTs](http://caml.inria.fr/mantis/view.php?id=6017) for inspiration.
 * Status:
-
-
-
-### Fix documentation of printf's treatment of width specifiers
-* Expertise: ★☆☆☆☆
-* Time: ★★☆☆☆
-* Mantis: [4799](http://caml.inria.fr/mantis/view.php?id=4799)
-* Mentor: ???
-* Who is working on this: ???
-* What needs to be done: document [printf](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Printf.html)'s treatment of width specifiers for the format specifiers `%b`, `%c` and `%a`.  Investigate the interaction of width specifiers with other format specifiers.  See the [Mantis issue](http://caml.inria.fr/mantis/view.php?id=4799) for details.
-* Status:
-
 
 
 ### Give location information for warnings in ocamldoc
@@ -294,30 +222,13 @@ can be broken up into two cliques:
 * Status: see [comments](http://caml.inria.fr/mantis/view.php?id=5901) on Mantis.
 
 
-### Integer range patterns
-* Expertise: ?
-* Time: ?
-* Mantis: None
-* Mentor:
-* Who is working on this: dsheets and [@thizanne](https://github.com/thizanne) and [@mbouaziz](https://github.com/mbouaziz)
-* What needs to be done: add support for `char`-style range for integers (`int`, `int32`, `int64` and `nativeint`)
-
-    ```ocaml
-    let f = function
-      | 0..100 -> true
-      | _ -> false
-    ```
-* Status:
-
-
-
 ### Signatured open command ###
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
 * Mantis: None
 * Mentor: Leo
-* Who is working on this: Stephen
-* What needs to be done: Add a version of `open` which accepts a path and a signature, and only adds the members of the module that are in the signature into the environement.
+* Who is working on this: [@stedolan](https://github.com/stedolan), [@objmagic](https://github.com/objmagic)
+* What needs to be done: Add a version of `open` which accepts a path and a signature, and only adds the members of the module that are in the signature into the environment.
 
     ```ocaml
     module type S = sig val x : int end
@@ -351,8 +262,6 @@ can be broken up into two cliques:
 * What needs to be done: Prologue/epilogue code need only be inserted around the parts of a function's body that actually use the stack. This would make the common case of caml_apply{1,2,3,N} a bit shorter.
 * Status:
 
-
-
 ### Expressions like 3#0;; are ignored by the toplevel and the compiler
 * Expertise: ?
 * Time: ?
@@ -360,9 +269,7 @@ can be broken up into two cliques:
 * Mentor:
 * Who is working on this: marek
 * What needs to be done: #[lineno] is actually a lexer directive that consumes the rest of the line. It seems to be mostly used as # [lineno] [filename], so the idea is to make the [filename] argument mandatory and report all other invocations as warnings.
-* Status: I've managed to find my way around the codebase and I've compiled the stricter version of the directive, which WFM. If I can use it to also `make bootstrap` I'll open a pull request with the proposed change.
-
-
+* Status: I've managed to find my way around the codebase and I've compiled the stricter version of the directive, which WFM. If I can use it to also `make bootstrap` I'll open a pull request with the proposed change. [GitHub PR 931](https://github.com/ocaml/ocaml/pull/931)
 
 <a name="juniorjobs"></a>
 ## "Junior Jobs"
