@@ -11,7 +11,7 @@ In an effort to highlight some areas needing attention, we've added these jobs:
 * [Code Review](https://github.com/ocaml/ocaml/pull/1152)
 * [Solve](https://github.com/ocaml/ocaml/pull/1080)
 * Implement Unix._exit and change the testcase in this [MPR](https://caml.inria.fr/mantis/view.php?id=7132)
-* Try to fix this [MPR](https://caml.inria.fr/mantis/view.php?id=3468) - **NB** Only part 2 needs doing
+* [MPR](https://caml.inria.fr/mantis/view.php?id=3468) - **NB** Only part 2 needs doing
 * [MPR](https://caml.inria.fr/mantis/view.php?id=6504)
 * Look through Mantis and fix issues marked as bugs (not "features" etc)
 * Code review for GH PRs
