@@ -2,6 +2,26 @@
 
 See [[ Getting started ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
 
+----
+
+**New: Added 16th May 2017**
+
+In an effort to highlight some areas needing attention, we've added these jobs:
+
+* [Code Review](https://github.com/ocaml/ocaml/pull/1152)
+* [Solve](https://github.com/ocaml/ocaml/pull/1080)
+* Implement Unix._exit and change the testcase in this [MPR](https://caml.inria.fr/mantis/view.php?id=7132)
+* Try to fix this [MPR](https://caml.inria.fr/mantis/view.php?id=3468) - **NB** Only part 2 needs doing
+* [MPR](https://caml.inria.fr/mantis/view.php?id=6504)
+* Look through Mantis and fix issues marked as bugs (not "features" etc)
+* Code review for GH PRs
+* Multicore [Good First Tasks](https://github.com/ocamllabs/ocaml-multicore/labels/Good%20first%20task)
+
+----
+**Prior to 16th May 2017**
+
+These are a mixture of jobs/projects, some which are up to date and others less so. Worth a look through :)
+
 * [Flambda projects](#flambda)
 * [Multicore projects](#multicore)
 * [Other bugs and features](#bugsandfeatures)
