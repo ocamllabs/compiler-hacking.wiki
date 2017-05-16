@@ -20,7 +20,7 @@ In an effort to highlight some areas needing attention, we've added these jobs:
 ----
 **Prior to 16th May 2017**
 
-These are a mixture of jobs/projects, some which are up to date and others less so. Worth a look through :)
+These are a mixture of jobs/projects, some of which are up to date and others less so. Worth a look through :)
 
 * [Flambda projects](#flambda)
 * [Multicore projects](#multicore)
