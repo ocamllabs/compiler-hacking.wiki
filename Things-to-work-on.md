@@ -1,4 +1,4 @@
-### NB: This page is not actively maintained.  There is no guarantee that the suggested projects here will be merged upstream when completed.  To avoid disappointment, consider contacting the OCaml developers before starting work on anything listed here.  The upstream OCaml bug tracker also maintains a list of [junior jobs](http://caml.inria.fr/mantis/search.php?project_id=1&resolution_id[]=10&resolution_id[]=30&sticky_issues=on&sortby=last_updated&dir=DESC&hide_status_id=-2&tag_string=junior_job) suitable for newcomers.
+### NB: This page is sporadically maintained.  There is no guarantee that the suggested projects here will be merged upstream when completed.  To avoid disappointment, consider contacting the OCaml developers before starting work on anything listed here.  The upstream OCaml bug tracker also maintains a list of [junior jobs](http://caml.inria.fr/mantis/search.php?project_id=1&resolution_id[]=10&resolution_id[]=30&sticky_issues=on&sortby=last_updated&dir=DESC&hide_status_id=-2&tag_string=junior_job) suitable for newcomers.
 
 See [[ Getting started ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
 
@@ -8,9 +8,9 @@ See [[ Getting started ]] for OCaml installation instructions and other importan
 
 In an effort to highlight some areas needing attention, we've added these jobs:
 
-* [Code Review](https://github.com/ocaml/ocaml/pull/1152)
-* [Solve](https://github.com/ocaml/ocaml/pull/1080)
-* Implement Unix._exit and change the testcase in this [MPR](https://caml.inria.fr/mantis/view.php?id=7132)
+* [#1152 Code Review](https://github.com/ocaml/ocaml/pull/1152) or testing: this generalises dtimings to show allocations and top heap size. (Mentor: Mark Shinwell, difficulty: ★★★☆☆)
+* [#1080 needs solving](https://github.com/ocaml/ocaml/pull/1080) to figure out if SpaceTime should be built for bytecode-only libraries. (Mentor: Mark Shinwell, David Allsopp, difficulty:  ★★☆☆☆)
+* Implement Unix._exit and change the testcase in this [MPR](https://caml.inria.fr/mantis/view.php?id=7132) (Mentor: Mark Shinwell, difficulty:  ★★☆☆☆)
 * [MPR](https://caml.inria.fr/mantis/view.php?id=3468) - **NB** Only part 2 needs doing
 * [MPR](https://caml.inria.fr/mantis/view.php?id=6504)
 * Look through Mantis and fix issues marked as bugs (not "features" etc)
