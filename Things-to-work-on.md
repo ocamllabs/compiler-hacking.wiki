@@ -3,6 +3,7 @@
 See [[ Getting started ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
 
 * [Flambda projects](#flambda)
+* [Multicore projects](#multicore)
 * [Other bugs and features](#bugsandfeatures)
 * ["Junior Jobs"](#juniorjobs)
 * [Large projects](#largeprojects)
@@ -270,6 +271,11 @@ can be broken up into two cliques:
 * Who is working on this: marek
 * What needs to be done: #[lineno] is actually a lexer directive that consumes the rest of the line. It seems to be mostly used as # [lineno] [filename], so the idea is to make the [filename] argument mandatory and report all other invocations as warnings.
 * Status: I've managed to find my way around the codebase and I've compiled the stricter version of the directive, which WFM. If I can use it to also `make bootstrap` I'll open a pull request with the proposed change. [GitHub PR 931](https://github.com/ocaml/ocaml/pull/931)
+
+<a name="multicore"></a>
+## Multicore projects
+
+A list of `Good first task`s is available [here](https://github.com/ocamllabs/ocaml-multicore/issues?q=is%3Aissue+is%3Aopen+label%3A%22Good+first+task%22).
 
 <a name="juniorjobs"></a>
 ## "Junior Jobs"
