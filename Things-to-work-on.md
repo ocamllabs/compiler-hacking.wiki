@@ -11,11 +11,11 @@ In an effort to highlight some areas needing attention, we've added these jobs:
 * [#1152 Code Review](https://github.com/ocaml/ocaml/pull/1152) or testing: this generalises dtimings to show allocations and top heap size. (Mentor: Mark Shinwell, difficulty: ★★★☆☆)
 * [#1080 needs solving](https://github.com/ocaml/ocaml/pull/1080) to figure out if SpaceTime should be built for bytecode-only libraries. (Mentor: Mark Shinwell, David Allsopp, difficulty:  ★★☆☆☆)
 * Implement Unix._exit and change the testcase in this [MPR](https://caml.inria.fr/mantis/view.php?id=7132) (Mentor: Mark Shinwell, difficulty:  ★★☆☆☆)
-* [MPR](https://caml.inria.fr/mantis/view.php?id=3468) - **NB** Only part 2 needs doing
-* [MPR](https://caml.inria.fr/mantis/view.php?id=6504)
-* Look through Mantis and fix issues marked as bugs (not "features" etc)
-* Code review for GH PRs
-* Multicore [Good First Tasks](https://github.com/ocamllabs/ocaml-multicore/labels/Good%20first%20task)
+* Figure out how to get built-in identifiers like `Sys_error` in the documentation, from [MPR#3468](https://caml.inria.fr/mantis/view.php?id=3468) -- only part 2 needs doing (Mentor: David Allsopp, difficulty:  ★★★☆☆).
+* Document the environment variable `CAML_DEBUG_SOCKET` in [MPR#6504](https://caml.inria.fr/mantis/view.php?id=6504) (Mentor: David Allsopp, difficulty:  ★☆☆☆☆)
+* Look through Mantis and fix issues marked as bugs (not "features" etc).
+* Code review for GH PRs.
+* Multicore [Good First Tasks](https://github.com/ocamllabs/ocaml-multicore/labels/Good%20first%20task).
 
 ----
 **Prior to 16th May 2017**
