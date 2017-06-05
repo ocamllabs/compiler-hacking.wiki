@@ -1,4 +1,4 @@
-This wiki contains information related to the OCaml Compiler Hacking Sessions at OCaml Labs.
+This wiki contains information related to OCaml Compiler Hacking Sessions.
 
 ### [[ Getting started ]]
 ### [[ Things to work on ]]
