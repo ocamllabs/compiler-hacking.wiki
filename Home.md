@@ -11,7 +11,7 @@ This wiki contains information related to OCaml Compiler Hacking Sessions.
 
 TBA
 
-(Sign up to the [mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive notifications.)
+(Sign up to the [Cambridge UK compiler hacking mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive notifications about Cambridge, UK compiler hacking sessions.)
 
 ### Previous sessions
 
