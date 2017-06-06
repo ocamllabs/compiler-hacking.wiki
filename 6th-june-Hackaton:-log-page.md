@@ -1,3 +1,5 @@
+See also the [main wiki page for the MIT event](https://github.com/ocamllabs/compiler-hacking/wiki/6th-june-Hackaton:-temporary-organization-page)
+
 ## How to edit this page
 
 If you participate to the hackaton, please **add yourself below** when you start, and **edit your line** before leaving with information on what you have done. If you can leave an email address if you wish.
