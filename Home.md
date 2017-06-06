@@ -1,11 +1,20 @@
 This wiki contains information related to OCaml Compiler Hacking Sessions. The topic has broadened from just the OCaml Compiler, and now includes other relevant tasks and projects in the wider OCaml world.
 
-### [[ Getting started ]]
-### [[ Things to work on ]]
-### [[ Things previously worked on ]]
-### [[ OPAM bulk logs ]]
-### [[ Documenting compiler internals | Compiler documentation ]]
-### [[ Contribute to OCaml.org ]]
+### OCaml Compiler
+* [[ Getting started ]]
+* [[ Things to work on ]]
+* [[ Things previously worked on ]]
+
+### Documentation
+* [[ Documenting compiler internals | Compiler documentation ]]
+
+### Opam
+* [[ OPAM bulk logs ]]
+
+### OCaml Community Infrastructure
+* [[ Contribute to OCaml.org ]]
+
+----
 
 ### Next session:
 
