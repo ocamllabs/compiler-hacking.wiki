@@ -16,7 +16,7 @@ If you haven't done much, just say so! This is just fine, and it's helpful for o
 - jar -- hello werld
 - dudelson [out to dinner] -- continue work on [my GSoC project](https://github.com/mirage/irmin/issues/415)
 - eaubin -- [merlin issue](https://github.com/ocaml/merlin/issues/647)
-- yomimono (remotely)
+- yomimono -- reading lwt.ml rewrite pr
 - cpitclaudel -- Looking at js_of_ocaml
 - persianturtle (persianturtle at gmail) -- Experimenting with bucklescript / Reason
 - henrytill -- tbd
