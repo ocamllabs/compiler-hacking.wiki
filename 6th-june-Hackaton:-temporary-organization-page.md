@@ -1,6 +1,6 @@
 # Important stuff
 
-If you participate to this hackaton, add yourself to [the distributed log page](https://github.com/ocamllabs/compiler-hacking/wiki/6th-june-Hackaton:-log-page) to track what has done.
+If you participate to this hackaton, add yourself to [the distributed log page](https://github.com/ocamllabs/compiler-hacking/wiki/6th-june-Hackaton:-log-page) to record your participation.
 
 # Where
 
