@@ -8,3 +8,4 @@ If you haven't done much, just say so! This is just fine, and it's helpful for o
 
 - gasche (gabriel.scherer at gmail): co-organizing the event -- currently writing Wiki pages
 - pirbo -- beta testing this wiki
+- bthom -- testing the RISC-V backend
