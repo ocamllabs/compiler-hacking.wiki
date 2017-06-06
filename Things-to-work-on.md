@@ -1,6 +1,11 @@
-### NB: This page is sporadically maintained.  There is no guarantee that the suggested projects here will be merged upstream when completed.  To avoid disappointment, consider contacting the OCaml developers before starting work on anything listed here.  The upstream OCaml bug tracker also maintains a list of [junior jobs](http://caml.inria.fr/mantis/search.php?project_id=1&resolution_id[]=10&resolution_id[]=30&sticky_issues=on&sortby=last_updated&dir=DESC&hide_status_id=-2&tag_string=junior_job) suitable for newcomers.
+### NB: This page is sporadically maintained.  There is no guarantee that the suggested projects here will be merged upstream when completed.  To avoid disappointment, consider contacting the OCaml developers before starting work on anything listed here.
 
 See [[ Getting started ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
+
+----
+
+## Junior Jobs
+The upstream OCaml bug tracker maintains a list of [junior jobs](http://caml.inria.fr/mantis/search.php?project_id=1&resolution_id[]=10&resolution_id[]=30&sticky_issues=on&sortby=last_updated&dir=DESC&hide_status_id=-2&tag_string=junior_job) suitable for newcomers.
 
 ----
 
