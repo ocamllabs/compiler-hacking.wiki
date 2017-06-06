@@ -14,5 +14,5 @@ If you haven't done much, just say so! This is just fine, and it's helpful for o
 - jfeser -- working on debugger printing
 - JSmith-BitFlipper -- TBD
 - jar -- hello werld
-- dudelson -- TBD
+- dudelson -- continue work on [my GSoC project](https://github.com/mirage/irmin/issues/415)
 - eaubin -- [merlin issue](https://github.com/ocaml/merlin/issues/647)
