@@ -38,6 +38,10 @@ If you have used the asynchronous library Lwt before, they have a major [Pull Re
 
 We have a new surprisingly effective (afl-based) fuzzed called Crowbar, and you can run it on the library of your choice to find and report plenty of bugs. See this [blog post](https://somerandomidiot.com/blog/2017/04/26/crowbar-dhcp/)!
 
+## Profiling a SAT solver
+
+The pure OCaml SAT solver [mSAT](https://github.com/Gbury/mSAT) has an issue about performance improvement: [#8](https://github.com/Gbury/mSAT/issues/8) that could be fun to look at.
+
 # Food
 
 Mass Ave.:
