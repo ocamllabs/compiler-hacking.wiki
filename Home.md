@@ -5,6 +5,9 @@ This wiki contains information related to OCaml Compiler Hacking Sessions. The t
 * [[ Things to work on ]]
 * [[ Things previously worked on ]]
 
+### Multicore
+* [Good first tasks](https://github.com/ocamllabs/ocaml-multicore/labels/Good%20first%20task)
+
 ### Documentation
 * [[ Documenting compiler internals | Compiler documentation ]]
 
