@@ -34,6 +34,10 @@ The ocaml.org website is community-maintained; it is as good as we make it. The 
 
 If you have used the asynchronous library Lwt before, they have a major [Pull Request (#354)](https://github.com/ocsigen/lwt/pull/354) that they need help reviewing. The point of the change is to make the system more accessible to non-experts, so *non-expert feedback helps a lot*.
 
+## Fuzzing code!
+
+We have a new surprisingly effective (afl-based) fuzzed called Crowbar, and you can run it on the library of your choice to find and report plenty of bugs. See this [blog post](https://somerandomidiot.com/blog/2017/04/26/crowbar-dhcp/)!
+
 # Food
 
 Mass Ave.:
