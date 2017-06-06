@@ -15,3 +15,4 @@ If you haven't done much, just say so! This is just fine, and it's helpful for o
 - JSmith-BitFlipper -- TBD
 - jar -- hello werld
 - dudelson -- TBD
+- eaubin -- [merlin issue](https://github.com/ocaml/merlin/issues/647)
