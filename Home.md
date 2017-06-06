@@ -2,7 +2,7 @@ This wiki contains information related to OCaml Compiler Hacking Sessions. The t
 
 ### Next session:
 
-* [6th June, Cambridge MIT **USA**](https://github.com/ocamllabs/compiler-hacking/wiki/6th-june-Hackaton:-temporary-organization-page) + [log wiki page](https://github.com/ocamllabs/compiler-hacking/wiki/6th-june-Hackaton:-log-page)
+* [6th June, Cambridge MIT **USA**](https://github.com/ocamllabs/compiler-hacking/wiki/6th-june-Hackaton:-temporary-organization-page) + [log wiki page](https://github.com/ocamllabs/compiler-hacking/wiki/6th-June-Hackathon:-log-page)
 
 Sign up to the [Cambridge UK compiler hacking mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive notifications about Cambridge, UK compiler hacking sessions.
 
