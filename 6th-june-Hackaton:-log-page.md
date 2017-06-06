@@ -1,1 +1,1 @@
-- @gasche: co-organizing the event -- currently writing Wiki pages
+- gasche (gabriel.scherer at gmail): co-organizing the event -- currently writing Wiki pages
