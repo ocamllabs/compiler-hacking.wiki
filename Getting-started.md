@@ -6,7 +6,7 @@
 
 ## Where to find the OCaml sources ##
 
-The recommended approach is to use the [GitHub mirror of the OCaml SVN tree](https://github.com/ocaml/ocaml/).  The `git clone` command will give you a local copy of the tree:
+Just clone the official [Github repository](https://github.com/ocaml/ocaml/) to get a local copy of the sources:
 
 ```
    $ git clone https://github.com/ocaml/ocaml.git
@@ -18,12 +18,14 @@ There are several people around who are familiar with git and happy to help, so 
 
 ## Quickstart ##
 
-The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml distribution contains full instructions.  For the impatient, the following will build the bytecode compiler:
+The [INSTALL](https://github.com/ocaml/ocaml/blob/trunk/INSTALL) in the OCaml distribution contains full instructions.  For the impatient, the following will build the compiler:
 
 ```
   $ ./configure
-  $ make world
+  $ make world.opt
 ```
+
+See the [HACKING.adoc](https://github.com/ocaml/ocaml/blob/trunk/HACKING.adoc) file for more information on the source tree.
 
 ## Use Merlin when hacking compiler ##
 
