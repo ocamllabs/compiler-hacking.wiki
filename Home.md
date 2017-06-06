@@ -1,5 +1,15 @@
 This wiki contains information related to OCaml Compiler Hacking Sessions. The topic has broadened from just the OCaml Compiler, and now includes other relevant tasks and projects in the wider OCaml world.
 
+### Next session:
+
+* [6th June, Cambridge MIT **USA**](http://www.ccs.neu.edu/home/gasche/tmp/ocaml-hacking-session-june-6-2017/announce.html)
+
+Sign up to the [Cambridge UK compiler hacking mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive notifications about Cambridge, UK compiler hacking sessions.
+
+View the [OCaml Discourse Forum](https://discuss.ocaml.org/c/community) for news of global OCaml hack events. 
+
+----
+
 ### OCaml Compiler
 * [[ Getting started ]]
 * [[ Things to work on ]]
@@ -18,14 +28,6 @@ This wiki contains information related to OCaml Compiler Hacking Sessions. The t
 * [[ Contribute to OCaml.org ]]
 
 ----
-
-### Next session:
-
-* [6th June, Cambridge MIT **USA**](http://www.ccs.neu.edu/home/gasche/tmp/ocaml-hacking-session-june-6-2017/announce.html)
-
-Sign up to the [Cambridge UK compiler hacking mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive notifications about Cambridge, UK compiler hacking sessions.
-
-View the [OCaml Discourse Forum](https://discuss.ocaml.org/c/community) for news of global OCaml hack events. 
 
 ### Previous sessions
 
