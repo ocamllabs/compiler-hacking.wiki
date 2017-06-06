@@ -25,3 +25,7 @@ Other tasks that are super-useful and accessible to beginners (in fact very good
 ## OCaml.org website
 
 The ocaml.org website is community-maintained; it is as good as we make it. The people doing the bulk of the work right now would welcome help, and they have an [issue](https://github.com/ocaml/ocaml.org/issues/824) to track things that you can do to help!
+
+## Lwt
+
+If you have used the asynchronous library Lwt before, they have a major [Pull Request (#354)](https://github.com/ocsigen/lwt/pull/354) that they need help reviewing. The point of the change is to make the system more accessible to non-experts, so *non-expert feedback helps a lot*.
