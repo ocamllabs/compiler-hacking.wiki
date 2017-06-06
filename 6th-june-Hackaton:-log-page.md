@@ -2,6 +2,8 @@
 
 If you participate to the hackaton, please **add yourself below** when you start, and **edit your line** before leaving with information on what you have done. If you can leave an email address if you wish.
 
+If you haven't done much, just say so! This is just fine, and it's helpful for organizers to know who was there.
+
 ## This page
 
 - gasche (gabriel.scherer at gmail): co-organizing the event -- currently writing Wiki pages
