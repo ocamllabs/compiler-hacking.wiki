@@ -19,5 +19,5 @@ If you haven't done much, just say so! This is just fine, and it's helpful for o
 - yomimono -- reading lwt.ml rewrite pr
 - cpitclaudel -- Looking at js_of_ocaml
 - persianturtle (persianturtle at gmail) -- Experimenting with bucklescript / Reason
-- henrytill -- some ocamlbuild documentation tweak (adding example, looking at #217)
+- henrytill -- some ocamlbuild documentation tweaks (adding example, looking at #217)
 - mpwd -- working on ocamlbuild examples
