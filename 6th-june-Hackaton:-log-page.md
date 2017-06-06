@@ -18,3 +18,4 @@ If you haven't done much, just say so! This is just fine, and it's helpful for o
 - eaubin -- [merlin issue](https://github.com/ocaml/merlin/issues/647)
 - yomimono (remotely)
 - cpitclaudel -- Looking at js_of_ocaml
+- persianturtle (persianturtle at gmail) -- Experimenting with bucklescript / Reason
