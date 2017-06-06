@@ -11,3 +11,4 @@ If you haven't done much, just say so! This is just fine, and it's helpful for o
 - bthom -- testing the RISC-V backend
 - jfeser -- working on debugger printing
 - JSmith-BitFlipper -- TBD
+- jar -- hello werld
