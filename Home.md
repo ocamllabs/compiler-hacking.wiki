@@ -15,6 +15,10 @@ TBA
 
 ### Previous sessions
 
+* [2017-05-16 18:30](http://ocamllabs.io/compiler-hacking/2017/04/18/seventeenth-compiler-hacking-may.html)
+* [2017-02-07 18:30](http://ocamllabs.io/compiler-hacking/2017/01/24/february-compiler-hacking.html)
+* [2016-11-01 18:30](http://ocamllabs.io/compiler-hacking/2016/11/01/fifteenth-compiler-hacking-evening.html)
+* [2016-06-26 19:00](http://ocamllabs.io/compiler-hacking/2016/06/26/summer-at-citrix.html)
 * [2016-05-31 19:00](http://ocamllabs.github.io/compiler-hacking/2016/05/20/spring-compiler-hacking.html)
 * [2016-02-17 19:00](http://ocamllabs.github.io/compiler-hacking/2016/02/09/compiler-hacking-returns-to-pembroke.html)
 * [2015-11-30 18:00](http://ocamllabs.github.io/compiler-hacking/2015/11/24/compiler-hacking-at-pembroke.html)
