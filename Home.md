@@ -26,6 +26,7 @@ View the [OCaml Discourse Forum](https://discuss.ocaml.org/c/community) for news
 
 ### OCaml Community Infrastructure
 * [[ Contribute to OCaml.org ]]
+* [Tasks and references](https://github.com/ocaml/ocaml.org/issues/824)
 
 ----
 
