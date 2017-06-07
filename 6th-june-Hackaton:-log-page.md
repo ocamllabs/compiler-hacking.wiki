@@ -9,7 +9,7 @@ If you haven't done much, just say so! This is just fine, and it's helpful for o
 ## This page
 
 - gasche (gabriel.scherer at gmail): co-organizing the event -- currently writing Wiki pages
-- pirbo -- beta testing this wiki
+- pirbo -- Mantis 7255: polymorphic install_printer in ocamdebug
 - bthom -- testing the RISC-V backend
 - jfeser -- working on debugger printing
 - JSmith-BitFlipper -- TBD
