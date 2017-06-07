@@ -22,3 +22,4 @@ If you haven't done much, just say so! This is just fine, and it's helpful for o
 - henrytill -- some ocamlbuild documentation tweaks (adding example, looking at #217)
 - mpwd -- working on ocamlbuild examples
 - cobbal -- looking around
+- phink -- with-syntax ?
