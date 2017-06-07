@@ -23,3 +23,4 @@ If you haven't done much, just say so! This is just fine, and it's helpful for o
 - mpwd -- working on ocamlbuild examples
 - cobbal -- looking around
 - phink -- with-syntax ?
+- objmagic -- compile compiler of OCaml with new language feature into js to prepare a IOCaml notebook
