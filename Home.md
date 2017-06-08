@@ -1,8 +1,6 @@
 This wiki contains information related to OCaml Compiler Hacking Sessions. The topic has broadened from just the OCaml Compiler, and now includes other relevant tasks and projects in the wider OCaml world.
 
-### Next session:
-
-* [6th June, Cambridge MIT **USA**](https://github.com/ocamllabs/compiler-hacking/wiki/6th-june-Hackaton:-temporary-organization-page) + [log wiki page](https://github.com/ocamllabs/compiler-hacking/wiki/6th-june-Hackaton:-log-page)
+----
 
 Sign up to the [Cambridge UK compiler hacking mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive notifications about Cambridge, UK compiler hacking sessions.
 
@@ -32,20 +30,22 @@ View the [OCaml Discourse Forum](https://discuss.ocaml.org/c/community) for news
 
 ### Previous sessions
 
-* [2017-05-16 18:30](http://ocamllabs.io/compiler-hacking/2017/04/18/seventeenth-compiler-hacking-may.html)
-* [2017-02-07 18:30](http://ocamllabs.io/compiler-hacking/2017/01/24/february-compiler-hacking.html)
-* [2016-11-01 18:30](http://ocamllabs.io/compiler-hacking/2016/11/01/fifteenth-compiler-hacking-evening.html)
-* [2016-06-26 19:00](http://ocamllabs.io/compiler-hacking/2016/06/26/summer-at-citrix.html)
-* [2016-05-31 19:00](http://ocamllabs.github.io/compiler-hacking/2016/05/20/spring-compiler-hacking.html)
-* [2016-02-17 19:00](http://ocamllabs.github.io/compiler-hacking/2016/02/09/compiler-hacking-returns-to-pembroke.html)
-* [2015-11-30 18:00](http://ocamllabs.github.io/compiler-hacking/2015/11/24/compiler-hacking-at-pembroke.html)
-* [2015-08-28 18:00](http://ocamllabs.github.io/compiler-hacking/2015/08/20/mini-workshop.html)
-* [2015-02-10 18:00](http://ocamllabs.github.io/compiler-hacking/2015/02/05/back-in-the-lab.html)
-* [2014-09-30 18:30](http://ocamllabs.github.io/compiler-hacking/2014/09/23/compiler-hacking-by-the-river.html)
-* [2014-08-01 18:30](http://ocamllabs.github.io/compiler-hacking/2014/07/24/compiler-hacking-at-citrix.html)
-* [2014-06-25 18:30](http://ocamllabs.github.io/compiler-hacking/2014/06/20/sixth-compiler-hacking-session.html)
-* [2014-04-29 18:00](http://ocamllabs.github.io/compiler-hacking/2014/04/24/fifth-compiler-hacking-session.html)
-* [2014-02-18 18:00](http://ocamllabs.github.io/compiler-hacking/2014/02/11/fourth-compiler-hacking-session.html)
-* [2013-11-06 18:00](http://ocamllabs.github.io/compiler-hacking/2013/10/30/third-compiler-hacking-session.html)
-* [2013-07-30 18:00](https://lists.cam.ac.uk/pipermail/cl-mirage/2013-September/msg00009.html)
-* [2013-09-18 18:00](http://ocamllabs.github.io/compiler-hacking/2013/09/17/compiler-hacking-july-2013.html)
+
+* [2017-06-06 17:00, Cambridge (MA, USA)](https://github.com/ocamllabs/compiler-hacking/wiki/6th-june-Hackaton:-log-page)
+* [2017-05-16 18:30, Cambridge (UK)](http://ocamllabs.io/compiler-hacking/2017/04/18/seventeenth-compiler-hacking-may.html)
+* [2017-02-07 18:30, Cambridge (UK)](http://ocamllabs.io/compiler-hacking/2017/01/24/february-compiler-hacking.html)
+* [2016-11-01 18:30, Cambridge (UK)](http://ocamllabs.io/compiler-hacking/2016/11/01/fifteenth-compiler-hacking-evening.html)
+* [2016-06-26 19:00, Cambridge (UK)](http://ocamllabs.io/compiler-hacking/2016/06/26/summer-at-citrix.html)
+* [2016-05-31 19:00, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2016/05/20/spring-compiler-hacking.html)
+* [2016-02-17 19:00, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2016/02/09/compiler-hacking-returns-to-pembroke.html)
+* [2015-11-30 18:00, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2015/11/24/compiler-hacking-at-pembroke.html)
+* [2015-08-28 18:00, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2015/08/20/mini-workshop.html)
+* [2015-02-10 18:00, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2015/02/05/back-in-the-lab.html)
+* [2014-09-30 18:30, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2014/09/23/compiler-hacking-by-the-river.html)
+* [2014-08-01 18:30, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2014/07/24/compiler-hacking-at-citrix.html)
+* [2014-06-25 18:30, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2014/06/20/sixth-compiler-hacking-session.html)
+* [2014-04-29 18:00, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2014/04/24/fifth-compiler-hacking-session.html)
+* [2014-02-18 18:00, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2014/02/11/fourth-compiler-hacking-session.html)
+* [2013-11-06 18:00, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2013/10/30/third-compiler-hacking-session.html)
+* [2013-07-30 18:00, Cambridge (UK)](https://lists.cam.ac.uk/pipermail/cl-mirage/2013-September/msg00009.html)
+* [2013-09-18 18:00, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2013/09/17/compiler-hacking-july-2013.html)
