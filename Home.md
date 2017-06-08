@@ -9,7 +9,7 @@ View the [OCaml Discourse Forum](https://discuss.ocaml.org/c/community) for news
 ----
 
 ### OCaml Compiler
-* [[ Getting started ]]
+* [[ Getting started hacking the compiler ]]
 * [[ Things to work on ]]
 * [[ Things previously worked on ]]
 
