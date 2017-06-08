@@ -35,7 +35,7 @@ View the [OCaml Discourse Forum](https://discuss.ocaml.org/c/community) for news
 ### Previous sessions
 
 
-* [2017-06-06 17:00, Cambridge (MA, USA)](https://github.com/ocamllabs/compiler-hacking/wiki/6th-june-Hackaton:-log-page)
+* [2017-06-06 17:00, Cambridge (MA, USA)](https://github.com/ocamllabs/compiler-hacking/wiki/6th-June-2017-session:-log-page)
 * [2017-05-16 18:30, Cambridge (UK)](http://ocamllabs.io/compiler-hacking/2017/04/18/seventeenth-compiler-hacking-may.html)
 * [2017-02-07 18:30, Cambridge (UK)](http://ocamllabs.io/compiler-hacking/2017/01/24/february-compiler-hacking.html)
 * [2016-11-01 18:30, Cambridge (UK)](http://ocamllabs.io/compiler-hacking/2016/11/01/fifteenth-compiler-hacking-evening.html)
