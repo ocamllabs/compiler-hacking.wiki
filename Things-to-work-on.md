@@ -18,7 +18,7 @@ The [multicore runtime project](https://github.com/ocamllabs/ocaml-multicore) ha
 
 The [ocaml.org website](https://ocaml.org) has a [tracking issue](https://github.com/ocaml/ocaml.org/issues/824).
 
-The [lwt](https://github.com/ocsigen/lwt) asynchronous library has a major [Pull Request (#354)](https://github.com/ocsigen/lwt/pull/354) that they need help reviewing. The point of the change is to make the system more accessible to non-experts, so *non-expert feedback helps a lot*.
+The [lwt](https://github.com/ocsigen/lwt) asynchronous library has a [specific page for new contributors](https://github.com/ocsigen/lwt#contributing).
 
 The pure OCaml SAT solver [mSAT](https://github.com/Gbury/mSAT) has an issue about performance improvement: [#8](https://github.com/Gbury/mSAT/issues/8) that could be fun to look at.
 
