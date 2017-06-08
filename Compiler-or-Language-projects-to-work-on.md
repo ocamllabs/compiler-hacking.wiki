@@ -1,6 +1,10 @@
 ### NB: This page is sporadically maintained.  There is no guarantee that the suggested projects here will be merged upstream when completed.  To avoid disappointment, consider contacting the OCaml developers before starting work on anything listed here.
 
-See [[ Getting started hacking the compiler ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
+See [[ Getting started hacking the compiler ]] for OCaml installation instructions and other important details.
+
+Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; if you choose to work on something that's not currently listed, it would be helpful if you could add it.
+
+Collaboration is strongly encouraged!  Please indicate if you would be willing to act as a mentor, etc.
 
 ----
 
