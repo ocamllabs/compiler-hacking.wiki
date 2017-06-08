@@ -1,12 +1,6 @@
-See also the [main wiki page for the MIT event](https://github.com/ocamllabs/compiler-hacking/wiki/6th-june-Hackaton:-temporary-organization-page)
+The 6th June hackaton happened on June 6th, with a bulk of people meeting at MIT in Cambridge, MA, UK, and some other people participating at other locations -- plus the generally helpful folks on the #ocaml IRC channel that were implicitly participating.
 
-## How to edit this page
-
-If you participate to the hackaton, please **add yourself below** when you start, and **edit your line** before leaving with information on what you have done. If you can leave an email address if you wish.
-
-If you haven't done much, just say so! This is just fine, and it's helpful for organizers to know who was there.
-
-## This page
+## Activity log
 
 - gasche -- worked on the OCaml manual examples [MPR#7551](https://caml.inria.fr/mantis/view.php?id=7551), resulted in a feature request implemented by Octachron in [GPR#](https://github.com/ocaml/ocaml/pull/1194), but the original issue still stands
 - pirbo -- [MPR#7255](https://caml.inria.fr/mantis/view.php?id=7255): polymorphic install_printer in ocamdebug (was a feature/bugfix request from jfeser also participating)
