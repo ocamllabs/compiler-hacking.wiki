@@ -1,6 +1,10 @@
-This wiki contains information related to OCaml Compiler Hacking Sessions. The topic has broadened from just the OCaml Compiler, and now includes other relevant tasks and projects in the wider OCaml world.
+This wiki contains information related to OCaml Hacking Sessions, during which participants play gather to contribute to projects of the OCaml ecosystem (including the OCaml compiler implementation) by contributing code, documentation, questions, blog posts, or just trying things out and having fun.
 
-----
+While events are usually organized from one physical place where people are invited to meet, it is of course fine to participate from anywhere else. Use the IRC channel (#ocaml on Freenode) or the [OCaml Discourse Forum](https://discuss.ocaml.org/) to discuss online during a hackaton.
+
+### Next events
+
+- Belgium, 1-2 July 2017: see [blog post](https://blog.danny-willems.be/ocamlreason-compiler-hacking-sessions-first-announcement/) and [forum thread](https://discuss.ocaml.org/t/ocaml-hacking-session-in-belgium-1-2-july/374)
 
 Sign up to the [Cambridge UK compiler hacking mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive notifications about Cambridge, UK compiler hacking sessions.
 
