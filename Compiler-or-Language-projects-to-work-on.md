@@ -6,6 +6,8 @@ Please keep this page updated: if you're working on an issue, edit the *Who is w
 
 Collaboration is strongly encouraged!  Please indicate if you would be willing to act as a mentor, etc.
 
+If you complete a project, or notice that a project has been completed, please move it to the [[ Compiler or Language projects previously worked on ]] wiki page.
+
 ----
 
 **New: Added 16th May 2017**
