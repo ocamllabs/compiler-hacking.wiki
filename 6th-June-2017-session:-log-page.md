@@ -2,7 +2,7 @@ The 6th June hackaton happened on June 6th, organized by Gabriel Scherer, Thomas
 
 ## Activity log
 
-- gasche -- worked on the OCaml manual examples [MPR#7551](https://caml.inria.fr/mantis/view.php?id=7551), resulted in a feature request implemented by Octachron in [GPR#](https://github.com/ocaml/ocaml/pull/1194), but the original issue still stands
+- gasche -- worked on the OCaml manual examples [MPR#7551](https://caml.inria.fr/mantis/view.php?id=7551), resulted in a feature request implemented by Octachron in [GPR#1194](https://github.com/ocaml/ocaml/pull/1194), but the original issue still stands
 - pirbo -- [MPR#7255](https://caml.inria.fr/mantis/view.php?id=7255): polymorphic install_printer in ocamdebug (was a feature/bugfix request from jfeser also participating)
 - bthom -- testing the [RISC-V backend](https://github.com/nojb/riscv-ocaml) (very preliminary hacking towards a cross-compiler setup)
 - jfeser -- working on debugger printing (porting [MPR#6792](https://caml.inria.fr/mantis/view.php?id=6792) to the current trunk and testing it)
