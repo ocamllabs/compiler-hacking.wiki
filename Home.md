@@ -12,23 +12,9 @@ View the [OCaml Discourse Forum](https://discuss.ocaml.org/c/community) for news
 
 ----
 
-### OCaml Compiler
-* [[ Getting started hacking the compiler ]]
-* [[ Things to work on ]]
-* [[ Things previously worked on ]]
+## Things to work on
 
-### Multicore
-* [Good first tasks](https://github.com/ocamllabs/ocaml-multicore/labels/Good%20first%20task)
-
-### Documentation
-* [[ Documenting compiler internals | Compiler documentation ]]
-
-### Opam
-* [[ OPAM bulk logs ]]
-
-### OCaml Community Infrastructure
-* [[ Contribute to OCaml.org ]]
-* [Tasks and references](https://github.com/ocaml/ocaml.org/issues/824)
+The [[Things to work on]] wiki page has contribution ideas. Feel free to work on them outside of a planned event.
 
 ----
 
