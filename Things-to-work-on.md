@@ -6,7 +6,7 @@ A couple more things worth knowing:
  * the `assigned` state doesn't necessarily mean that you should not work on the issue, since many bugs are auto-assigned by area of responsibility, and patches may still be welcome
  * issues in the `resolved/suspended` state are not considered closed; the core developer team isn't intending to work on such issues further but, again, patches may still be welcome
 
-The [[Compiler or Language projects to work on]] wiki page has a list of suggested projects that tend to be larger chunks of work (probably not something you can finish in one evening, but it's fine to start now and finish later). Past entries moved to the list of [[Things previously worked on]].
+The [[Compiler or Language projects to work on]] wiki page has a list of suggested projects that tend to be larger chunks of work (probably not something you can finish in one evening, but it's fine to start now and finish later). Past entries moved to the list of [[Compiler or Language projects previously worked on]].
 
 Other tasks that are super-useful and accessible to beginners (in fact very good way to learn around) are to **review [pull requests](https://github.com/ocaml/ocaml/pulls)**, **document [code](https://github.com/ocaml/ocaml)** and contribute to the **[manual](http://caml.inria.fr/pub/docs/manual-ocaml/)**. If you wonder how to do any of these, ask someone!
 
