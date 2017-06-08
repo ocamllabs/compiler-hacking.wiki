@@ -2,7 +2,7 @@
 
 The [official OCaml bug-tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) lists many more reported issues and feature requests.  Tasks tagged [`junior_job`](https://caml.inria.fr/mantis/search.php?project_id=1&status_id[]=10&status_id[]=20&status_id[]=30&status_id[]=40&status_id[]=50&sticky_issues=on&sortby=last_updated&dir=DESC&hide_status_id=-2&tag_string=junior_job) may be particularly suitable for the inexperienced, but the tagging is very far from exhaustive, so feel free to look around.
 
-The [[Compiler or Language projects to work on] wiki page has a list of suggested projects that tend to be larger chunks of work (probably not something you can finish in one evening, but it's fine to start now and finish later). Past entries moved to the list of [[Things previously worked on]].
+The [[Compiler or Language projects to work on]] wiki page has a list of suggested projects that tend to be larger chunks of work (probably not something you can finish in one evening, but it's fine to start now and finish later). Past entries moved to the list of [[Things previously worked on]].
 
 Other tasks that are super-useful and accessible to beginners (in fact very good way to learn around) are to **review [pull requests](https://github.com/ocaml/ocaml/pulls)**, **document [code](https://github.com/ocaml/ocaml)** and contribute to the **[manual](http://caml.inria.fr/pub/docs/manual-ocaml/)**. If you wonder how to do any of these, ask someone!
 
