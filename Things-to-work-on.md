@@ -14,7 +14,7 @@ Other tasks that are super-useful and accessible to beginners (in fact very good
 
 The [ocaml compiler](https://caml.inria.fr/mantis/search.php?project_id=1&status_id[]=10&status_id[]=20&status_id[]=30&status_id[]=40&status_id[]=50&sticky_issues=on&sortby=last_updated&dir=DESC&hide_status_id=-2&tag_string=junior_job) (see also above).
 
-The [multicore runtime project](https://github.com/ocamllabs/ocaml-multicore) has a [list of proposed "first tasks"](https://github.com/ocamllabs/ocaml-multicore/labels/Good%20first%20task). See our dedicated [[ Multicore OCaml ]] wiki page.
+The [multicore runtime project](https://github.com/ocamllabs/ocaml-multicore) has a [list of proposed "first tasks"](https://github.com/ocamllabs/ocaml-multicore/labels/Good%20first%20task). See also the dedicated [[ Multicore OCaml ]] and [[ OCaml Multicore Runtime ]] wiki pages.
 
 The [ocaml.org website](https://ocaml.org) has a [tracking issue](https://github.com/ocaml/ocaml.org/issues/824).
 
