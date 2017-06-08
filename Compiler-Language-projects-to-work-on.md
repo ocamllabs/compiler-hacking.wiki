@@ -1,11 +1,6 @@
 ### NB: This page is sporadically maintained.  There is no guarantee that the suggested projects here will be merged upstream when completed.  To avoid disappointment, consider contacting the OCaml developers before starting work on anything listed here.
 
-See [[ Getting started ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
-
-----
-
-## Junior Jobs
-The upstream OCaml bug tracker maintains a list of [junior jobs](http://caml.inria.fr/mantis/search.php?project_id=1&resolution_id[]=10&resolution_id[]=30&sticky_issues=on&sortby=last_updated&dir=DESC&hide_status_id=-2&tag_string=junior_job) suitable for newcomers.
+See [[ Getting started hacking the compiler ]] for OCaml installation instructions and other important details.  Please keep this page updated: if you're working on an issue, edit the *Who is working on this* field; put your name down as a *Mentor* if you're willing to act as one; add other projects that you're working on to the list.
 
 ----
 
@@ -297,16 +292,6 @@ can be broken up into two cliques:
 * What needs to be done: #[lineno] is actually a lexer directive that consumes the rest of the line. It seems to be mostly used as # [lineno] [filename], so the idea is to make the [filename] argument mandatory and report all other invocations as warnings.
 * Status: I've managed to find my way around the codebase and I've compiled the stricter version of the directive, which WFM. If I can use it to also `make bootstrap` I'll open a pull request with the proposed change. [GitHub PR 931](https://github.com/ocaml/ocaml/pull/931)
 
-<a name="multicore"></a>
-## Multicore projects
-
-A list of `Good first task`s is available [here](https://github.com/ocamllabs/ocaml-multicore/issues?q=is%3Aissue+is%3Aopen+label%3A%22Good+first+task%22).
-
-<a name="juniorjobs"></a>
-## "Junior Jobs"
-
-The [Mantis bug tracker](http://caml.inria.fr/mantis/view_all_bug_page.php) contains a list of tasks that are resolvable by people unfamiliar with OCaml internals.  These are listed under the tag [`junior job`](http://caml.inria.fr/mantis/search.php?project_id=1&sticky_issues=1&sortby=last_updated&dir=DESC&highlight_changed=24&hide_status_id=90&tag_string=junior_job).
-
 <a name="largeprojects"></a>
 ## Large projects
 
@@ -315,20 +300,3 @@ Here's a list of larger compiler-related projects.  We've outlined what needs to
 ### [[ Add a "with" syntax for patterns ]]
 ### [[ Value specifications in structures ]]
 ### [[ Document the compiler | Compiler documentation ]]
-
-<a name="opam-bulk-logs"></a>
-## OPAM bulk logs
-
-See [[ OPAM bulk logs ]]
-
-<a name="codereview"></a>
-## Code reviews
-
-A number of existing pull requests, some from earlier compiler hacking sessions, are awaiting code review.  The core developers have limited time for thoroughly reviewing every proposal, so an "external" review is likely to increase the chances and speed of a proposal being accepted and merged.
-
-There are a few dozen open requests at the [GitHub OCaml repository](https://github.com/ocaml/ocaml/pulls).
-
-<a name="otherthings"></a>
-## More
-* [[ Documenting compiler internals | Compiler documentation ]]
-* [[ Contribute to OCaml.org ]]
