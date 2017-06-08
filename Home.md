@@ -47,6 +47,7 @@ View the [OCaml Discourse Forum](https://discuss.ocaml.org/c/community) for news
 * [2015-02-10 18:00, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2015/02/05/back-in-the-lab.html)
 * [2014-09-30 18:30, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2014/09/23/compiler-hacking-by-the-river.html)
 * [2014-08-01 18:30, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2014/07/24/compiler-hacking-at-citrix.html)
+* [2014-07-19 18:30, Paris (FR)](https://github.com/ocamllabs/compiler-hacking/wiki/July-19th-2014:-log-page)
 * [2014-06-25 18:30, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2014/06/20/sixth-compiler-hacking-session.html)
 * [2014-04-29 18:00, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2014/04/24/fifth-compiler-hacking-session.html)
 * [2014-02-18 18:00, Cambridge (UK)](http://ocamllabs.github.io/compiler-hacking/2014/02/11/fourth-compiler-hacking-session.html)
