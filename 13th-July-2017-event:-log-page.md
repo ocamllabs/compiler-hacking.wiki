@@ -12,4 +12,7 @@ SML Ideas are here: https://github.com/ramLlama/hackday/wiki/July-13,-2017-Hack-
 
 - zack (zfc@cs.cmu.edu)
 
+- ivg (ivg@ieee.org)
+
+- oleg (okamenko@andrew.cmu.edu)
 - aantron: camel herding and propaganda
