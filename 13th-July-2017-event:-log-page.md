@@ -7,3 +7,5 @@ This event is being organized at CMU, see [the announce](http://www.ccs.neu.edu/
 - ram (ram.r@cs.cmu.edu): helping organization
 
 - sam (swestric@cs.cmu.edu)
+
+- zack (zfc@cs.cmu.edu)
