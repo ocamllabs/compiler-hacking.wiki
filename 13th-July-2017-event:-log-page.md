@@ -2,6 +2,6 @@ This event is being organized at CMU, see [the announce](http://www.ccs.neu.edu/
 
 # Activity log
 
-- gasche (gabriel.scherer at gmail): helping organization
+- gasche (gabriel.scherer at gmail): helping organization + 4.05 crowdsourced changelog
 
 - ram (ram.r@cs.cmu.edu): helping organization
