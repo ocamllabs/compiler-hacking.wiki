@@ -1,0 +1,5 @@
+This event is being organized at CMU, see [the announce](http://www.ccs.neu.edu/home/gasche/tmp/ml-languages-hacking-session-july-13-2017/announce.html).
+
+# Activity log
+
+- gasche (gabriel.scherer at gmail): helping organization
