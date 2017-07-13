@@ -1,5 +1,7 @@
 This event is being organized at CMU, see [the announce](http://www.ccs.neu.edu/home/gasche/tmp/ml-languages-hacking-session-july-13-2017/announce.html).
 
+SML Ideas are here: https://github.com/ramLlama/hackday/wiki/July-13,-2017-Hack-Day
+
 # Activity log
 
 - gasche (gabriel.scherer at gmail): helping organization + 4.05 crowdsourced changelog
@@ -9,5 +11,3 @@ This event is being organized at CMU, see [the announce](http://www.ccs.neu.edu/
 - sam (swestric@cs.cmu.edu)
 
 - zack (zfc@cs.cmu.edu)
-
-- adrien (adrien@guatto.org): helping organization
