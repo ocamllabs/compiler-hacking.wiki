@@ -18,3 +18,4 @@ SML Ideas are here: https://github.com/ramLlama/hackday/wiki/July-13,-2017-Hack-
 - aantron: camel herding and propaganda
 - cangiuli
 - sully (sully@msully.net): working on my finger tree library
+- adrien (adrien@guatto.org): compare MLton and OCaml
