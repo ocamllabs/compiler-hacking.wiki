@@ -16,7 +16,7 @@ SML Ideas are here: https://github.com/ramLlama/hackday/wiki/July-13,-2017-Hack-
 
 - oleg (okamenko@andrew.cmu.edu)
 - aantron: camel herding and propaganda, about [aantron/binaries](https://github.com/aantron/binaries/) for example
-- cangiuli
 - sully (sully@msully.net): working on my finger tree library
+- cangiuli (carlo@carloangiuli.com): working on sully's library
 - adrien (adrien@guatto.org): compare MLton and OCaml
 - mdellasa & terry
