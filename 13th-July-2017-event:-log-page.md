@@ -6,7 +6,7 @@ SML Ideas are here: https://github.com/ramLlama/hackday/wiki/July-13,-2017-Hack-
 
 - gasche (gabriel.scherer at gmail): helping organization, 4.05 [crowdsourced changelog](https://github.com/gasche/ocaml-releases-change-explanation/wiki/4.05.0-changes-explanation), 4.05 release announcement in ocaml.org: [ocaml.org#922](https://github.com/ocaml/ocaml.org/pull/922)
 
-- ram (ram.r@cs.cmu.edu): helping organization
+- ram (ram.r@cs.cmu.edu): helping organization, began work on separating MLton's memory manager from rest of runtime.
 
 - sam (swestric@cs.cmu.edu)
 
