@@ -12,7 +12,7 @@ SML Ideas are here: https://github.com/ramLlama/hackday/wiki/July-13,-2017-Hack-
 
 - zack (zfc@cs.cmu.edu): [lwt#446](https://github.com/ocsigen/lwt/pull/446)
 
-- ivg (ivg@ieee.org)
+- ivg (ivg@ieee.org): [lwt-parallel](https://github.com/ocaml/opam-repository/pull/9821)
 
 - oleg (okamenko@andrew.cmu.edu)
 - aantron: camel herding and propaganda, about [aantron/binaries](https://github.com/aantron/binaries/) for example
