@@ -10,7 +10,7 @@ SML Ideas are here: https://github.com/ramLlama/hackday/wiki/July-13,-2017-Hack-
 
 - sam (swestric@cs.cmu.edu): bug-fixing in vscode-sml syntax highlighting
 
-- zack (zfc@cs.cmu.edu): [lwt#446](https://github.com/ocsigen/lwt/pull/446)
+- zack (zfc@cs.cmu.edu): [lwt#446](https://github.com/ocsigen/lwt/pull/446) [lwt#340](https://github.com/ocsigen/lwt/issues/340)
 
 - ivg (ivg@ieee.org): [lwt-parallel](https://github.com/ocaml/opam-repository/pull/9821)
 
