@@ -8,7 +8,7 @@ SML Ideas are here: https://github.com/ramLlama/hackday/wiki/July-13,-2017-Hack-
 
 - ram (ram.r@cs.cmu.edu): helping organization, began work on separating MLton's memory manager from rest of runtime.
 
-- sam (swestric@cs.cmu.edu)
+- sam (swestric@cs.cmu.edu): bug-fixing in vscode-sml syntax highlighting
 
 - zack (zfc@cs.cmu.edu): [lwt#446](https://github.com/ocsigen/lwt/pull/446)
 
