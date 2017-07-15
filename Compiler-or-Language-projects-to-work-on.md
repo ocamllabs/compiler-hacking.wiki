@@ -14,7 +14,7 @@ If you complete a project, or notice that a project has been completed, please m
 
 In an effort to highlight some areas needing attention, we've added these jobs:
 
-* [#1152 Code Review](https://github.com/ocaml/ocaml/pull/1152) or testing: this generalises dtimings to show allocations and top heap size. (Mentor: Mark Shinwell, difficulty: ★★★☆☆)
+* <del>[#1152 Code Review](https://github.com/ocaml/ocaml/pull/1152) or testing: this generalises dtimings to show allocations and top heap size. (Mentor: Mark Shinwell, difficulty: ★★★☆☆)</del>
 * [#1080 needs solving](https://github.com/ocaml/ocaml/pull/1080) to figure out if SpaceTime should be built for bytecode-only libraries. (Mentor: Mark Shinwell, David Allsopp, difficulty:  ★★☆☆☆)
 * Implement Unix._exit and change the testcase in this [MPR](https://caml.inria.fr/mantis/view.php?id=7132) (Mentor: Mark Shinwell, difficulty:  ★★☆☆☆)
 * Figure out how to get built-in identifiers like `Sys_error` in the documentation, from [MPR#3468](https://caml.inria.fr/mantis/view.php?id=3468) -- only part 2 needs doing (Mentor: David Allsopp, difficulty:  ★★★☆☆).
