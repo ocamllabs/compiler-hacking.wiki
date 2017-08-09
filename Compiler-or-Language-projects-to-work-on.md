@@ -181,31 +181,6 @@ can be broken up into two cliques:
 * Status:
 
 
-
-### Support extending existing object types
-* Expertise: ★★★☆☆
-* Time: ★★★☆☆
-* Mantis: None
-* Mentor: Leo
-* Who is working on this: [@objmagic](https://github.com/objmagic)
-* What needs to be done: Polymorphic variant types can be used to build other polymorphic variant types:
-
-    ```ocaml
-    type foo = [ `A of int | `B of float ]
-    type bar = [ foo | `C of string ]
-    ```
-
-  It would be useful to do the same thing with object types:
-
-    ```ocaml
-    type foo = < a: int; b: float >
-    type bar = < foo; c: string >
-    ```
-
-  Note that this will only work for exact (closed) object types.
-* Status: [GPR#1118](https://github.com/ocaml/ocaml/pull/1118)
-
-
 ### Archive manipulation tool
 * Expertise: ★★☆☆☆
 * Time: ★★★☆☆
