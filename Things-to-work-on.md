@@ -41,4 +41,4 @@ The [ocaml-migrate-parsetree](https://github.com/let-def/ocaml-migrate-parsetree
 
 ### Crowbar testing
 
-We have a new surprisingly effective (afl-based) fuzzed called [Crowbar](https://github.com/stedolan/crowbar), and you can run it on the project of your choice to find and report plenty of bugs. See this [blog post](https://somerandomidiot.com/blog/2017/04/26/crowbar-dhcp/)!
+We have a new surprisingly effective (afl-based) fuzzer called [Crowbar](https://github.com/stedolan/crowbar), and you can run it on the project of your choice to find and report plenty of bugs. See this [blog post](https://somerandomidiot.com/blog/2017/04/26/crowbar-dhcp/)!
