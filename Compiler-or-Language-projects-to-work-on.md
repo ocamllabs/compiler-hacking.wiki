@@ -68,10 +68,10 @@ Some bugs and features to work on:
 ### Empty record and variant types
 * Expertise ★★★☆☆
 * Time: ★★★☆☆
-* Mantis: 
+* Mantis: [Mantis #7583](https://caml.inria.fr/mantis/view.php?id=7583)
 * Mentor:
 * Who is working on this: [@objmagic](https://github.com/objmagic)
-* What needs to be done: [Mantis #7583](https://caml.inria.fr/mantis/view.php?id=7583)
+* What needs to be done: Support empty record and empty variants type.
 * Status: 
   * Grammar has been extended. Need to work on later phases.  
   * [diff](https://github.com/ocaml/ocaml/compare/trunk...objmagic:empty-record-variants?expand=1)
