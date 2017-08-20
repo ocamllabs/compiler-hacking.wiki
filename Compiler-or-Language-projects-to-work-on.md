@@ -65,6 +65,17 @@ The
 
 Some bugs and features to work on:
 
+### Empty record and variant types
+* Expertise ★★★☆☆
+* Time: ★★★☆☆
+* Mantis: 
+* Mentor:
+* Who is working on this: [@objmagic](https://github.com/objmagic)
+* What needs to be done: [Mantis #7583](https://caml.inria.fr/mantis/view.php?id=7583)
+* Status: 
+  * Grammar has been extended. Need to work on later phases.  
+  * [diff](https://github.com/ocaml/ocaml/compare/trunk...objmagic:empty-record-variants?expand=1)
+
 ### Warn when a `let rec` function is not recursive
 * Expertise: ★★★☆☆
 * Time: ★★★☆☆
@@ -106,6 +117,7 @@ can be broken up into two cliques:
 * Status:
   * Unused `rec` warning is implemented in Warning 39.
   * Suggesting grouping could invoke a [SCC](https://github.com/ocaml/ocaml/blob/4.04.0/utils/strongly_connected_components.mli) on the existing [`pat_slot_list`](https://github.com/ocaml/ocaml/blob/4.04.0/typing/typecore.ml#L4018) to identify cliques. However, one needs to collect [identifier (Ident.t) of every pattern](https://github.com/ocaml/ocaml/blob/4.04.0/typing/typedtree.mli#L68) in `pat_slot_list`. This comes as a problem since validity of let-rec patterns will be checked only at [a later stage (bytecode compilation)](https://github.com/ocaml/ocaml/blob/trunk/bytecomp/translcore.ml#L1240) (this piece of code also shows how one should collect identifiers from let-rec patterns). One possible solution is to move check of validity of let-rec patterns to earlier stage (type-checking) (See [GPR#556](https://github.com/ocaml/ocaml/pull/556/files))
+  * [diff](https://github.com/ocaml/ocaml/compare/trunk...objmagic:suggest-grouping?expand=1)
 
 
 <a name="tailrec"></a>
