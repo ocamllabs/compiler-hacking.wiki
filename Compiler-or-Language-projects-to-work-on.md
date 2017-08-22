@@ -74,7 +74,7 @@ Some bugs and features to work on:
 * What needs to be done: Support empty record and empty variants type.
 * Status: 
   * [08/19] Grammar has been extended. Need to work on later phases.
-  * [08/21] If we consider `type t = {}` as record type, it seems impossible to determine `ty_expected` of `let x = {}`. `ty_expected` of a record value is determined when [unifying record labels](https://github.com/ocaml/ocaml/blob/4.04.0/typing/typecore.ml#L3337). However, empty record has no labels to be unified so `ty_expected` cannot be determined. 
+  * [08/21] If we consider `type t = {}` as record type, it seems impossible to determine `ty_expected` of `let x = {}`. `ty_expected` of a record value is [determined by record labels](https://github.com/ocaml/ocaml/blob/4.04.0/typing/typecore.ml#L3329). However, empty record has no labels to be unified so `ty_expected` cannot be determined. 
   * [diff](https://github.com/ocaml/ocaml/compare/trunk...objmagic:empty-record-variants?expand=1)
 
 ### Warn when a `let rec` function is not recursive
