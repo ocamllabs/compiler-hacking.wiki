@@ -4,7 +4,7 @@ While events are usually organized from one physical place where people are invi
 
 ### Next events
 
-- Belgium, 1-2 July 2017: see [blog post](https://blog.danny-willems.be/ocamlreason-compiler-hacking-sessions-first-announcement/) and [forum thread](https://discuss.ocaml.org/t/ocaml-hacking-session-in-belgium-1-2-july/374)
+- Cambridge, 7 December 2017: 19:30-22:30 [Thomas Gray Room](http://www.pem.cam.ac.uk/wp-content/uploads/2012/06/tgr3.jpg), [Pembroke College](https://www.google.co.uk/maps/place/Pembroke+College/@52.2018708,0.1177328,17z/data=!3m1!4b1!4m5!3m4!1s0x47d870a2a3162b45:0x178705666a5d2498!8m2!3d52.2018708!4d0.1199215)
 
 Sign up to the [Cambridge UK compiler hacking mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive notifications about Cambridge, UK compiler hacking sessions.
 
@@ -21,6 +21,7 @@ The [[Things to work on]] wiki page has contribution ideas. Feel free to work on
 ### Previous sessions
 
 
+* [2017-07-02 18:00, Belgium (BEL)](https://discuss.ocaml.org/t/ocaml-hacking-session-in-belgium-1-2-july/374)
 * [2017-06-06 17:00, Cambridge (MA, USA)](https://github.com/ocamllabs/compiler-hacking/wiki/6th-June-2017-session:-log-page)
 * [2017-05-16 18:30, Cambridge (UK)](http://ocamllabs.io/compiler-hacking/2017/04/18/seventeenth-compiler-hacking-may.html)
 * [2017-02-07 18:30, Cambridge (UK)](http://ocamllabs.io/compiler-hacking/2017/01/24/february-compiler-hacking.html)
