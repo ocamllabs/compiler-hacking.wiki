@@ -4,7 +4,7 @@ While events are usually organized from one physical place where people are invi
 
 ### Next events
 
-- Cambridge, 7 December 2017: 19:30-22:30 [Thomas Gray Room](http://www.pem.cam.ac.uk/wp-content/uploads/2012/06/tgr3.jpg), [Pembroke College](https://www.google.co.uk/maps/place/Pembroke+College/@52.2018708,0.1177328,17z/data=!3m1!4b1!4m5!3m4!1s0x47d870a2a3162b45:0x178705666a5d2498!8m2!3d52.2018708!4d0.1199215)
+- Cambridge, 7 December 2017: 19:00-22:30 [Thomas Gray Room](http://www.pem.cam.ac.uk/wp-content/uploads/2012/06/tgr3.jpg), [Pembroke College](https://www.google.co.uk/maps/place/Pembroke+College/@52.2018708,0.1177328,17z/data=!3m1!4b1!4m5!3m4!1s0x47d870a2a3162b45:0x178705666a5d2498!8m2!3d52.2018708!4d0.1199215)
 
 Sign up to the [Cambridge UK compiler hacking mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive notifications about Cambridge, UK compiler hacking sessions.
 
