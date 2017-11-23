@@ -21,7 +21,7 @@ Some bugs and features that have been worked on previously:
     ```
 
   Note that this will only work for exact (closed) object types.
-* Status: [GPR#1118](https://github.com/ocaml/ocaml/pull/1118)
+* Status: [Resolved](https://github.com/ocaml/ocaml/pull/1118)
 
 ### Integer range patterns
 * Expertise: ?
