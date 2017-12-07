@@ -3,6 +3,13 @@
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
 
+genspir 0.1  
+geoip 0.0.2  
+gg 0.9.0, 0.9.1  
+git 1.6.0 - 1.6.2  
+github 1.0.0, 1.1.0  
+glical 0.0.1, 0.0.2  
+glsurf 3.3, 3.3.1  
 google-drive-ocamlfuse 0.3 - 0.5.5, 0.5.25 - 0.6.21  
 gperftools 0.2  
 graphicspdf 1.1, 2.2.1  
