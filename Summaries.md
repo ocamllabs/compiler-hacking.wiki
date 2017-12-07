@@ -134,8 +134,8 @@ qrencode 0.1
 radare2 0.0.1  
 ranger 0.0.1  
 rer 2.0.1  
-redis 0.3.0 - 0.3.5  
-redis-lwt 0.3.4, 0.3.5  
+~~redis 0.3.0 - 0.3.5~~  
+~~redis-lwt 0.3.4, 0.3.5~~  
 redis-sync 0.3.4, 0.3.5  
 regstab 2.0.0  
 res 4.0.6   
