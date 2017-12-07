@@ -2,6 +2,28 @@
 
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
+
+qrencode 0.1  
+radare2 0.0.1  
+ranger 0.0.1  
+rer 2.0.1  
+redis 0.3.0 - 0.3.5  
+redis-lwt 0.3.4, 0.3.5  
+redis-sync 0.3.4, 0.3.5  
+regstab 2.0.0  
+res 4.0.6   
+rfc6287 1.0.2  
+rml 1.09.04  
+root1d 0.3   
+rpc 1.5.1, 1.5.3, 1.5.4   
+rtime 0.9.3  
+safepass 1.0, 1.2, 1.3   
+sawja 1.5.2  
+session-redis-lwt 0.4.0  
+shared-block-ring 2.3.0, 2.4.0  
+shcaml 0.2.0  
+should 0.1.0   
+simple-bmc 0.0.1  
 skkserv-lite 2.0, 2.0.1  
 slacko 0.9.0, 0.9.1, 0.10.0   
 snappy 0.1.0   
