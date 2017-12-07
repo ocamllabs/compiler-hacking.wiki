@@ -93,7 +93,7 @@ tdk 0.1.0
 testsimple 0.3.1   
 textwrap 0.1   
 tgls 0.8.3   
-thrift 0.9.0   
+~~thrift 0.9.0~~   
 topology 0.1.0   
 tptp 0.2.0, 0.3.0, 0.3.1   
 travis-senv 1.0.0   
