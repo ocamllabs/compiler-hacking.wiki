@@ -3,6 +3,10 @@
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
 
+
+oplay 1.0.0  
+optimization1d 0.5.1  
+orakuda 1.0.1 - 1.2.2  
 osbx 1.0.0 - 1.2.3  
 osc 0.1.0, 0.1.1  
 osdp 0.5.4  
