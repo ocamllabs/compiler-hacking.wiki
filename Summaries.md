@@ -3,6 +3,31 @@
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
 
+elf2json 1.0.0  
+erm_xml 0.3  
+erm_xmpp 0.2  
+estring 1.3  
+exenum 0.6, 0.82.0  
+expect 0.0.3  
+extprot 1.3.0, 1.4.0  
+ezjsonm-lwt 0.5.0  
+ezxmlm 1.0.0, 1.0.1  
+fat-filesystem 0.12.0 - 0.12.2  
+fd-send-recv 1.0.0 - 1.0.4  
+flow_parser 0.32.0 - 0.44.0  
+flowcaml 1.07  
+flowtype 0.49.1 - 0.58.0  
+fluent-logger 1.0.1, 1.0.2  
+forkwork 0.3.1, 0.3.2  
+frag 0.1.0  
+fstar 0.9.0 - 0.9.3.0-beta1  
+ftp 0.1.0  
+functory 0.5  
+fury-puyo 0.5  
+gapi-ocaml 0.2 - 0.3.4  
+gdal 0.3.0 - 0.6.1  
+gdbprofiler 0.1  
+gen 0.2, 0.2.1, 0.2.3, 0.2.4, 0.3, 0.4  
 genspir 0.1  
 geoip 0.0.2  
 gg 0.9.0, 0.9.1  
