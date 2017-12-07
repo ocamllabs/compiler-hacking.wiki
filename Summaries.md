@@ -1,6 +1,6 @@
 ## Compiler Hacking @ Pembroke December 7 2017
 
-Using [obi](http://obi.ocamllabs.io/triage.html) to fix opam packages following the 4.06 release: 
+Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
 
 
