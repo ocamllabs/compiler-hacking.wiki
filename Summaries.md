@@ -2,8 +2,14 @@
 
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
-
-
+opam-devel 2.0.0~beta - 2.0.0~beta3.1  
+opam-lib 0.9.4, 0.9.6, 1.3.1  
+opam-package-upgrade 0.1  
+opam-query 1.3  
+opam-solver 2.0~alpha5 - 2.0.0~beta3.1  
+opam-sync-github-prs 1.1.0  
+opasswd 0.9.1  
+operf-micro 0.1 - 1.1  
 oplay 1.0.0  
 optimization1d 0.5.1  
 orakuda 1.0.1 - 1.2.2  
