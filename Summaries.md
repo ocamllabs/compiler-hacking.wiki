@@ -2,7 +2,50 @@
 
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
+...more...
 
+aws-sdb 0.1.0  
+aws-ssm 0.1.0  
+aws-sts 0.1.0  
+bddapron 2.2.3 - 2.3.1  
+benchmark 1.3.1  
+bencode 0.2  
+bencode_rpc 0.1, 0.2.1  
+bes 0.9.3, 0.9.4.2
+bibtex2html 1.97, 1.98  
+bigbro 2.0.4-rev3  
+bin_prot 113.24.00  
+biocaml 0.6.0  
+bitmasks 1.0.0  
+bitv 1.0 - 1.2  
+blahcaml 2.1  
+bolt 1.4  
+bson 0.89.0 - 0.89.3  
+cairo 0.4.2  
+camllib 1.3.1  
+camlpdf 2.1.1, 2.2.1  
+camltc 0.9.3 - 0.9.4  
+camltemplate 1.0.2  
+camlzip 1.05  
+caradoc 0.3  
+cbor 0.1  
+cconv 0.1  
+ccss 1.4, 1.5  
+cfg 2.0.1 - 2.0.4 
+cgi 0.8  
+charrua-unix 0.6, 0.9  
+cil 1.7.3  
+combine 0.55  
+~containers 0.3.3 - 0.11~  
+coq 8.5.0camlp4 - 8.6.1  
+coqide 8.5.0 - 8.6.1  
+cpdf 2.2.1  
+crc 0.9.0  
+crunch 1.0.1 - 1.3.0  
+cry 0.2.2 - 0.5.0  
+crypt 1.0, 1.1  
+cryptgps 0.2.1  
+csv 1.2.4 - 1.3.4  
 cubicle 1.0.2  
 datakit 0.10.0, 0.10.1  
 datakit-bridge-local-git 0.10.0 - 0.12.0  
@@ -116,7 +159,7 @@ mpp 0.1.0 - 0.3.1
 mpris 0.1.0  
 ~~mqtt 0.0.2~~  
 mqtt_client 0.0.1  
-msgpack 1.0.0 - 1.2.1  
+~msgpack 1.0.0 - 1.2.1~  
 nlopt-ocaml 0.4 - 0.5.1  
 nocrypto 0.5.3  
 npy 0.0.5  
