@@ -3,6 +3,21 @@
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
 
+cubicle 1.0.2  
+datakit 0.10.0, 0.10.1  
+datakit-bridge-local-git 0.10.0 - 0.12.0  
+datalog 0.5, 0.5.1  
+devkit 0.4, 0.5  
+dlist 0.0.1. 0.0.2  
+dockerfile 1.3.0 - 1.7.1  
+dolog 0.1 - 1.0  
+dose 3.12, 3.2.2+opam  
+dose3 4.3, 5.0  
+duppy 0.5.0 - 0.6.1  
+dypgen 20120619  
+earley 1.0.0  
+edn 0.1.1 - 0.1.5  
+elasticsearch-clo 0.1, 0.2  
 elf2json 1.0.0  
 erm_xml 0.3  
 erm_xmpp 0.2  
