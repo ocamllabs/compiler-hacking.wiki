@@ -59,7 +59,7 @@ simple-bmc 0.0.1
 skkserv-lite 2.0, 2.0.1  
 slacko 0.9.0, 0.9.1, 0.10.0   
 snappy 0.1.0   
-socketcan 0.8.7-0 - 0.8.11-0   
+~socketcan 0.8.7-0 - 0.8.11-0~    
 sonet 0.1.1, 0.1.2   
 sosa 0.0.1, 0.1.0   
 space-search 0.9, 0.9.1   
