@@ -2,6 +2,16 @@
 
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
+
+ocs 1.0.3  
+odate 0.5  
+odb-server 0.1  
+odepack 0.6.5, 0.6.6  
+odiff-gtk 1.0  
+odisco 0.1.2, 0.1.3  
+odoc-depgraph 1.0  
+omd 0.2 - 1.3.0  
+oml 0.0.1 - 0.0.5  
 opam-bundle 0.1 - 0.2  
 opam-client 2.0.0beta - 2.0.0beta3.1  
 opam-devel 2.0.0beta - 2.0.0beta3.1  
@@ -28,7 +38,7 @@ pci 0.2.0, 1.0.0
 pci-db 0.3.0   
 pcre 7.0.2 - 7.1.2   
 pgocaml 1.7, 1.7.1, 2.0, 2.1  
-pipebang 109.09.00 - 109.11.00, 109.13.00 - 110.01.00  
+~pipebang 109.09.00 - 109.11.00, 109.13.00 - 110.01.00~  
 plist 1.0.0  
 podge 0.4, 0.5, 0.7.0, 0.8.0  
 portia 0.1, 1.0  
