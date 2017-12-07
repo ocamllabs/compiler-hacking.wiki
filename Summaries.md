@@ -99,7 +99,7 @@ xenctrl 0.9.32, 0.10.0
 xstr 0.2.1   
 xstrp4 1.8   
 yajl-extra 0.7.3   
-~~yojson 1.2.0~~
+~~yojson 1.2.0~~  
 yurt 0.1, 0.3   
 zbar 0.9  
 zed 1.2, 1.3, 1.4, 1.5, 1.6   
