@@ -2,6 +2,21 @@
 
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
+
+github 1.0.0, 1.1.0  
+glical 0.0.1, 0.0.2  
+glsurf 3.3, 3.3.1  
+google-drive-ocamlfuse 0.3 - 0.5.5, 0.5.25 - 0.6.21  
+gperftools 0.2  
+graphicspdf 1.1, 2.2.1  
+grenier 0.5  
+gtktop 2.0  
+hardcaml-affirm 0.1.0  
+hardcaml-examples 0.3.0  
+hardcaml-framework 0.3.0  
+hardcaml-waveterm 0.2.0  
+hdf5 0.1.2, 0.1.3  
+headache 1.03  
 heptagon 1.01.00 - 1.03.02  
 hevea 2.01  
 higlo 0.3  
