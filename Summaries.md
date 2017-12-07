@@ -2,7 +2,39 @@
 
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
-
+heptagon 1.01.00 - 1.03.02  
+hevea 2.01  
+higlo 0.3  
+hmap 0.8.0  
+humane-re 0.0.3  
+hvsock 0.4, 0.5  
+i3ipc 0.1, 0.1.1  
+imagelib 20160413, 20170118  
+indexmap 0.0.3  
+inotify 1.4, 1.5, 2.0  
+integration1d 0.4, 0.4.1  
+irc-client 0.1.1 - 0.3.2  
+irmin 1.0.0 - 1.1.0  
+irmin-git 1.0.0  
+irmin-http 1.0.0, 1.2.0, 1.3.0  
+irmin-unix 1.0.1, 1.0.2, 1.2.0, 1.3.0  
+itv-tree 0.1, 2.0  
+javalib 2.3.3  
+jekyll-format 0.1.0  
+jingoo 1.2.9 - 1.2.15  
+json-pointer 0.1.1-0  
+json-predicate 0.1.0-0, 0.2.0-0  
+kaputt 1.2 
+lablgtk 2.18.5  
+lacc 0.1, 0.2  
+lastfm 0.3.0 - 0.3.1  
+lazy-trie 1.0.0  
+lbfgs 0.8.6 - 0.8.8  
+ledit 2.03  
+leveldb 1.0.3 - 1.1.2  
+libvhd 0.9.0  
+lilis 0.2.1  
+liquidsoap 1.2.0 - 1.3.3  
 liquidsoap-daemon 0.3.0, 0.3.1  
 logtk 0.8.1  
 lpd 1.2, 1.2.1  
