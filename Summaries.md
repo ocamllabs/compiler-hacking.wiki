@@ -3,6 +3,29 @@
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
 
+oasis2debian 0.1.3  
+oasis2opam 0.4.4 - 0.6.0  
+obus 1.1.7  
+ocaml-arg 0.1, 0.2, 0.3  
+ocaml-data-notation 0.0.10, 0.0.11  
+ocaml-http 0.1.5  
+ocaml-r 0.0.1  
+ocaml-top 1.1.4  
+ocaml-xdg-basedir 0.0.2  
+ocaml9p 0.4  
+ocamldap 2.2  
+ocamldbi 0.9.11  
+ocamldiff 1.0  
+ocamldot 1.0  
+ocamlgraph 1.8.1, 1.8.2, 1.8.5, 1.8.6, 1.8.7  
+ocamlmod 0.0.3, 0.0.4, 0.0.7  
+ocamlviz 1.01  
+ocamlweb 1.38, 1.39   
+ocephes 0.8.1  
+ocp-indent 0.1.0 - 1.5.1, 1.6.0  
+ocp-ocamlres 0.3  
+ocplib-concur 0.1  
+ocplib-endian 0.8  
 ocs 1.0.3  
 odate 0.5  
 odb-server 0.1  
