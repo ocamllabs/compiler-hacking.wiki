@@ -33,7 +33,7 @@ odepack 0.6.5, 0.6.6
 odiff-gtk 1.0  
 odisco 0.1.2, 0.1.3  
 odoc-depgraph 1.0  
-omd 0.2 - 1.3.0  
+~omd 0.2 - 1.3.0~  
 oml 0.0.1 - 0.0.5  
 opam-bundle 0.1 - 0.2  
 opam-client 2.0.0beta - 2.0.0beta3.1  
