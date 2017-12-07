@@ -2,10 +2,28 @@
 
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
-
+skkserv-lite 2.0, 2.0.1  
+slacko 0.9.0, 0.9.1, 0.10.0   
+snappy 0.1.0   
+socketcan 0.8.7-0 - 0.8.11-0   
+sonet 0.1.1, 0.1.2   
+sosa 0.0.1, 0.1.0   
+space-search 0.9, 0.9.1   
+spelll 0.1   
+spf 1.0.1   
+spotify-cli 0.2.0, 0.3.0   
+spotinstall 1.0.0 - 1.2.1   
+spotlib 2.0.1 - 4.0.0   
+sqlexpr 0.5.5, 0.6.1  
+sqlite3EZ 0.1.0   
+stemming 0.2.0  
+stog-writing 0.11.0  
+stringext 0.0.1, 1.0.0, 1.1.0   
+swdogen 0.1.0   
+syndic 1.0, 1.1   
 syslog 1.4  
 tdk 0.1.0   
-tensorflow 0.0.10   
+~tensorflow 0.0.10~  
 testsimple 0.3.1   
 textwrap 0.1   
 tgls 0.8.3   
@@ -23,7 +41,7 @@ usbmux 1.3.2
 vector3 0.2   
 vg 0.8.0. 0.8.1, 0.8.2   
 vhd-format 0.8.0   
-vpnkit 0.1.1   
+~vpnkit 0.1.1~   
 wasm 0.13   
 weberizer 0.7.2, 0.7.7   
 webidl 0.1   
