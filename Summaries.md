@@ -3,6 +3,28 @@
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
 
+osbx 1.0.0 - 1.2.3  
+osc 0.1.0, 0.1.1  
+osdp 0.5.4  
+ospec 0.3.1, 0.3.2  
+owebl 0.1  
+owl 0.1.0  
+pa_ovisitor 1.0.0  
+pareto 0.2  
+parmap 0.9.1 - 1.0-rc8  
+pci 0.2.0, 1.0.0   
+pci-db 0.3.0   
+pcre 7.0.2 - 7.1.2   
+pgocaml 1.7, 1.7.1, 2.0, 2.1  
+pipebang 109.09.00 - 109.11.00, 109.13.00 - 110.01.00  
+plist 1.0.0  
+podge 0.4, 0.5, 0.7.0, 0.8.0  
+portia 0.1, 1.0  
+ppx_orakuda 3.1.1, 3.2.0  
+procord 0.1.0, 0.2.0   
+promela 0.4.2   
+proverif 1.96pl1, 0.197, 1.97pl1  
+qcheck 0.1, 0.1.1, 0.1.2, 0.1.3, 0.2, 0.5, 0.5.1  
 qrencode 0.1  
 radare2 0.0.1  
 ranger 0.0.1  
