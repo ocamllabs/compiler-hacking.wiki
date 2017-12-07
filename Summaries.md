@@ -3,6 +3,34 @@
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
 
+liquidsoap-daemon 0.3.0, 0.3.1  
+logtk 0.8.1  
+lpd 1.2, 1.2.1  
+lutils 1.8, 1.9  
+lwt-binio 0.2.1  
+lymp 0.1 - 0.2.3  
+lzo 0.0.1  
+macaque 0.7, 0.7.1  
+macaque_lwt 0.1  
+merlin-acme 0.1  
+mezzo 0.0.m8  
+mikmatch 1.0.8  
+missinglib 0.4.1  
+mldonkey 3.1.6  
+mlgmp 20120224  
+mm 0.3.0  
+mongo 0.67.0 - 0.67.2  
+monomorphic 1.0, 1.1  
+mparser 1.0 - 1.1  
+mpp 0.1.0 - 0.3.1  
+mpris 0.1.0  
+mqtt 0.0.2  
+mqtt_client 0.0.1  
+msgpack 1.0.0 - 1.2.1  
+nlopt-ocaml 0.4 - 0.5.1  
+nocrypto 0.5.3  
+npy 0.0.5  
+nsq 0.1  
 oasis2debian 0.1.3  
 oasis2opam 0.4.4 - 0.6.0  
 obus 1.1.7  
