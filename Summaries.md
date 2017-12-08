@@ -2,8 +2,26 @@
 
 Using [obi](http://obi.ocamllabs.io/triage.html) to find broken packages following the 4.06 release: 
 
-...more...
+All packages that work on 4.06.0 but fail on 4.06.0+default-unsafe-string
 
+CamlGI 0.6  
+FrontC 3.4  
+KaSim 3.5.150925  
+acme 0.1  
+acpc 1.0 - 1.2.2  
+agrep 1.0  
+alphaCaml 20061214  
+amqp-client 1.0.1  
+annexlib 0.13.5  
+apalogetreieve 0.9.6-4  
+argon2 0.1, 0.2  
+atdj 20101001.01, 20151001.01.2  
+aws 1.0.0 - 1.0.2  
+aws-autoscaling 0.1.0  
+aws-cloudformation 0.1.0  
+aws-cloudtrail 0.1.0  
+aws-ec2 0.1.0  
+aws-elasticloadbalancing 0.1.0  
 aws-sdb 0.1.0  
 aws-ssm 0.1.0  
 aws-sts 0.1.0  
